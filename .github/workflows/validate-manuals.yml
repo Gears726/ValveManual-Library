@@ -1,0 +1,157 @@
+name: Validate Valve Manuals
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: validate-manuals
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install PDF tools
+        run: pip install requests pymupdf
+
+      - name: Validate candidate manuals
+        run: |
+          python <<'PY'
+          import json
+          import requests
+          import pymupdf
+          import hashlib
+          import re
+          from concurrent.futures import ThreadPoolExecutor
+
+          with open("manual-candidates.json") as f:
+              candidates = json.load(f)
+
+          with open("manuals.json") as f:
+              existing = json.load(f)
+
+          known = {r[4] for r in existing}
+          seen = set()
+          review = []
+          rejected = []
+
+          def check(row):
+              try:
+                  brand, model, category, number, url = row
+
+                  if not url.startswith("https://"):
+                      return None, [url, "Invalid URL"]
+
+                  if url in known:
+                      return None, None
+
+                  with requests.get(
+                      url, timeout=(10, 20),
+                      stream=True
+                  ) as response:
+                      response.raise_for_status()
+                      data = bytearray()
+
+                      for chunk in response.iter_content(65536):
+                          data.extend(chunk)
+                          if len(data) > 30000000:
+                              return None, [url, "PDF too large"]
+
+                  if b"%PDF-" not in data[:1024]:
+                      return None, [url, "Not a PDF"]
+
+                  digest = hashlib.sha256(data).hexdigest()
+
+                  with pymupdf.open(
+                      stream=bytes(data), filetype="pdf"
+                  ) as pdf:
+                      pages = len(pdf)
+                      text = "\n".join(
+                          pdf[i].get_text()
+                          for i in range(min(8, pages))
+                      )
+                      title = pdf.metadata.get("title", "")
+
+                  lower = text.lower()
+
+                  if not lower.strip():
+                      return None, [url, "Scanned PDF - review manually"]
+
+                  keywords = [
+                      "installation",
+                      "operation",
+                      "maintenance",
+                      "instruction manual",
+                      "service manual",
+                      "disassembly",
+                      "reassembly"
+                  ]
+
+                  matches = [
+                      word for word in keywords
+                      if word in lower
+                  ]
+
+                  if len(matches) < 2:
+                      return None, [url, "Insufficient IOM evidence"]
+
+                  return {
+                      "manufacturer": brand,
+                      "candidate_model": model,
+                      "title": title,
+                      "pages": pages,
+                      "url": url,
+                      "keywords": matches,
+                      "sha256": digest,
+                      "status": "Model verification required",
+                      "text_excerpt": text[:3500]
+                  }, None
+
+              except Exception as e:
+                  return None, [str(row), str(e)]
+
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              for result, error in pool.map(check, candidates):
+                  if result:
+                      digest = result["sha256"]
+                      if digest not in seen:
+                          seen.add(digest)
+                          review.append(result)
+
+                  if error:
+                      rejected.append(error)
+
+          with open("manual-review.json", "w") as f:
+              json.dump(review, f, indent=2)
+
+          with open("manual-rejected.json", "w") as f:
+              json.dump(rejected, f, indent=2)
+
+          print("Candidates:", len(candidates))
+          print("Potential IOM PDFs:", len(review))
+          print("Rejected or unresolved:", len(rejected))
+          print("Existing library preserved:", len(existing))
+          PY
+
+      - name: Save validation results
+        run: |
+          git config user.name "ValveManual Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add manual-review.json manual-rejected.json
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Validate candidate valve manuals"
+            git push
+          fi
