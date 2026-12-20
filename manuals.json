@@ -1,1 +1,23 @@
-[]
+[
+  [
+    "Fisher",
+    "Large ET/EWT and ED/EWD",
+    "Control",
+    "D103553X012 - February 2022",
+    "https://www.emerson.com/is/content/emerson/en/final-control/flow-controls/documents/d103553x012.pdf"
+  ],
+  [
+    "Fisher",
+    "DVC6200 HW1",
+    "Positioner",
+    "D103409X012 - Retired product",
+    "https://www.emerson.com/is/content/emerson/en/final-control/flow-controls/documents/im-fieldvue-dvc6200-hw1-digital-valve-controller-retired-product-d103409x012.pdf"
+  ],
+  [
+    "Fisher",
+    "DVC6200 SIS",
+    "Positioner",
+    "D103557X012 - December 2024",
+    "https://www.emerson.com/is/content/emerson/en/final-control/flow-controls/documents/instruction-manual-fisher-fieldvue-dvc6200-sis-digital-valve-controller-en.pdf"
+  ]
+]
