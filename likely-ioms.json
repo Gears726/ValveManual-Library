@@ -1,0 +1,411 @@
+[
+  {
+    "manufacturer": "Bray",
+    "title": "Download",
+    "possible_models": [
+      "Series ball",
+      "Series valves",
+      "SERIES SOFT",
+      "Series is",
+      "type lock",
+      "Model FP/SP"
+    ],
+    "pages": 8,
+    "status": "Likely IOM",
+    "matched_terms": [
+      "operation",
+      "maintenance",
+      "assembly"
+    ],
+    "url": "https://www.bray.com/docs/default-source/brochures/product-brochures/f-2300-en-triad-web.pdf?sfvrsn=daf6f6f8_25"
+  },
+  {
+    "manufacturer": "Bray",
+    "title": "Series 1B Trunnion Mounted Ball Valve",
+    "possible_models": [
+      "SERIES 1B",
+      "Series 1B"
+    ],
+    "pages": 9,
+    "status": "Likely IOM",
+    "matched_terms": [
+      "installation",
+      "operation",
+      "maintenance",
+      "assembly"
+    ],
+    "url": "https://www.bray.com/docs/default-source/manuals-guides/safety-manuals/en_sm_series-1b-tmbv.pdf"
+  },
+  {
+    "manufacturer": "Bray",
+    "title": "Series 70 Electric Actuators",
+    "possible_models": [
+      "SERIES 70",
+      "Series 70"
+    ],
+    "pages": 21,
+    "status": "Likely IOM",
+    "matched_terms": [
+      "operation",
+      "maintenance",
+      "assembly"
+    ],
+    "url": "https://www.bray.com/docs/default-source/manuals-guides/technical-manuals/en-br-tsm-s70-electric-actuator.pdf"
+  },
+  {
+    "manufacturer": "Bray",
+    "title": "Multi-port Ball Valves Series MPC, MPT, MPS, MPB 130/230/240",
+    "possible_models": [
+      "type valves",
+      "type valve",
+      "Type End"
+    ],
+    "pages": 5,
+    "status": "Likely IOM",
+    "matched_terms": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "assembly"
+    ],
+    "url": "https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/multiport-ball-valves-mpt-om-en-us.pdf"
+  },
+  {
+    "manufacturer": "Bray",
+    "title": "Flow-Tek\u00ae Three Piece Ball Valves Series 5000/6000",
+    "possible_models": [
+      "SERIES 5000/6000"
+    ],
+    "pages": 5,
+    "status": "Likely IOM",
+    "matched_terms": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "assembly"
+    ],
+    "url": "https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/5k-6k-iom.pdf"
+  },
+  {
+    "manufacturer": "Bray",
+    "title": "Linear Position Sensor Series KCA",
+    "possible_models": [
+      "SERIES KCA",
+      "SERIES 6A"
+    ],
+    "pages": 22,
+    "status": "Likely IOM",
+    "matched_terms": [
+      "installation",
+      "operation",
+      "maintenance",
+      "assembly"
+    ],
+    "url": "https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/en_iom_kca-linear-position-sensor.pdf"
+  },
+  {
+    "manufacturer": "Bray",
+    "title": "Severe Service Ball Valves Series M4",
+    "possible_models": [
+      "SERIES M4",
+      "Series M4"
+    ],
+    "pages": 27,
+    "status": "Likely IOM",
+    "matched_terms": [
+      "installation",
+      "operation",
+      "maintenance",
+      "troubleshooting"
+    ],
+    "url": "https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/en-iom-2806-m4-severe-service.pdf"
+  },
+  {
+    "manufacturer": "Bray",
+    "title": "Bray/Rite\u00ae Dual Door Wafer Type Check Valves",
+    "possible_models": [
+      "TYPE\nCHECK"
+    ],
+    "pages": 25,
+    "status": "Likely IOM",
+    "matched_terms": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "assembly",
+      "troubleshooting",
+      "operating instructions"
+    ],
+    "url": "https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/en_iom_ddcv.pdf"
+  },
+  {
+    "manufacturer": "Bray",
+    "title": "Threaded Ball Valves Series S85",
+    "possible_models": [
+      "Series 85",
+      "SERIES 85"
+    ],
+    "pages": 3,
+    "status": "Likely IOM",
+    "matched_terms": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "assembly"
+    ],
+    "url": "https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/threaded-ball-valves-s85-om-en-us.pdf"
+  },
+  {
+    "manufacturer": "Bray",
+    "title": "Manual Operators Series 05",
+    "possible_models": [
+      "Series 05",
+      "Series 92",
+      "Series 93"
+    ],
+    "pages": 3,
+    "status": "Likely IOM",
+    "matched_terms": [
+      "installation",
+      "operation",
+      "maintenance",
+      "assembly"
+    ],
+    "url": "https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/manual-operators-series-05-om-en-us.pdf"
+  },
+  {
+    "manufacturer": "Bray",
+    "title": "Triple Offset Butterfly Valve Tri Lok\u00ae-Cx",
+    "possible_models": [],
+    "pages": 23,
+    "status": "Likely IOM",
+    "matched_terms": [
+      "installation",
+      "operation",
+      "maintenance",
+      "assembly",
+      "operating instructions"
+    ],
+    "url": "https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/en_eu_iom_trilok_cx.pdf"
+  },
+  {
+    "manufacturer": "Bray",
+    "title": "Triple Offset Cryogenic Butterfly Valve Tri Lok\u00ae",
+    "possible_models": [],
+    "pages": 17,
+    "status": "Likely IOM",
+    "matched_terms": [
+      "installation",
+      "operation",
+      "maintenance",
+      "assembly"
+    ],
+    "url": "https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/iom_trilok-cryogenic.pdf"
+  },
+  {
+    "manufacturer": "AUMA",
+    "title": "CORALINK Getting Started guide",
+    "possible_models": [],
+    "pages": 16,
+    "status": "Likely IOM",
+    "matched_terms": [
+      "operation",
+      "maintenance",
+      "troubleshooting"
+    ],
+    "url": "https://www.auma.com/documents/sites/aumanet-services-internetdokumente/AUMA%20Pre%20und%20Aftersales%20Dokumente/prospekte/br_coralink_getting_started_en.pdf"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "title": "Download Bulletin",
+    "possible_models": [],
+    "pages": 2,
+    "status": "Likely IOM",
+    "matched_terms": [
+      "operation",
+      "maintenance",
+      "disassembly",
+      "assembly"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2025/01/DeZURIK-Marietta-Service-Center_10.00-7.5_Aug21.pdf"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "title": "Download Guide",
+    "possible_models": [],
+    "pages": 8,
+    "status": "Likely IOM",
+    "matched_terms": [
+      "installation",
+      "maintenance",
+      "assembly"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2025/01/Hilton-Fabricated-and-Custom-Valves-Bulletin-10.00-11_Feb24-1.pdf"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "title": "Download Bulletin",
+    "possible_models": [],
+    "pages": 12,
+    "status": "Likely IOM",
+    "matched_terms": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "assembly"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/dezurik-eccentric-plug-valves-pec-pef-pec-.5-3-eccentric-plug-valves-12_00_1a.pdf"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "title": "DeZURIK Eccentric Plug Valves 3 Inch and Larger",
+    "possible_models": [],
+    "pages": 8,
+    "status": "Likely IOM",
+    "matched_terms": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "assembly"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-PEC-Eccentric-Plug-Valves-3-Inch-and-Larger_Bulletin-12.00-1C_Feb2024.pdf"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "title": "Download Bulletin",
+    "possible_models": [],
+    "pages": 18,
+    "status": "Likely IOM",
+    "matched_terms": [
+      "operation",
+      "disassembly",
+      "assembly"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-PTW-PFW-3-Way-4-Way-Plug-Valves-20.00-1_NOV25.pdf"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "title": "Download Bulletin",
+    "possible_models": [],
+    "pages": 2,
+    "status": "Likely IOM",
+    "matched_terms": [
+      "installation",
+      "operation",
+      "maintenance",
+      "assembly"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-PTW-PFW_3-WAY-4-WAY_Bulletin-20.01-4_OCT21.pdf"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "title": "DeZURIK Pump Check Valves",
+    "possible_models": [],
+    "pages": 10,
+    "status": "Likely IOM",
+    "matched_terms": [
+      "installation",
+      "operation",
+      "disassembly",
+      "assembly"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-Pump-Check-Valves_Bulletin-12.00-3_JUL25.pdf"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "title": "Download Bulletin",
+    "possible_models": [],
+    "pages": 2,
+    "status": "Likely IOM",
+    "matched_terms": [
+      "operation",
+      "maintenance",
+      "disassembly",
+      "assembly"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/dezurik-balancing-valves-for-hvac-dezurik-hvac-balancing-valves-bulletin-12_30_1.pdf"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "title": "DeZURIK BOS-US 24-36\" Uninterrupted Seat Resilient Seated Butterfly Valves",
+    "possible_models": [
+      "series gear-drive"
+    ],
+    "pages": 6,
+    "status": "Likely IOM",
+    "matched_terms": [
+      "installation",
+      "operation",
+      "disassembly",
+      "assembly"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-BOS-US-24-36-Uninterrupted-Seat-Resilient-Seated-Butterfly-Valves-Bulletin-40.00-1_JUL2024.pdf"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "title": "Download Bulletin",
+    "possible_models": [
+      "Series Cylinder",
+      "Series Manual",
+      "Series \nactuators"
+    ],
+    "pages": 12,
+    "status": "Likely IOM",
+    "matched_terms": [
+      "operation",
+      "maintenance",
+      "assembly"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/dezurik-bos-cl-on-center-resilient-seated-butterfly-valves.pdf"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "title": "Download Bulletin",
+    "possible_models": [
+      "Series cylinder",
+      "Series Cylinder"
+    ],
+    "pages": 3,
+    "status": "Likely IOM",
+    "matched_terms": [
+      "installation",
+      "operation",
+      "assembly"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/dezurik-tail-gas-high-performance-butterfly-valve-btg-dezurik-btg-tail-gas-butterfly-valves-45_00_3.pdf"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "title": "Download Bulletin",
+    "possible_models": [],
+    "pages": 13,
+    "status": "Likely IOM",
+    "matched_terms": [
+      "operation",
+      "maintenance",
+      "disassembly",
+      "assembly"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/dezurik-v-port-ball-control-valves-vpb-vpb-v-port-ball-valves-bulletin-15_00_1.pdf"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "title": "DeZURIK RCV Rotary Control Valves",
+    "possible_models": [],
+    "pages": 14,
+    "status": "Likely IOM",
+    "matched_terms": [
+      "operation",
+      "maintenance",
+      "disassembly",
+      "assembly"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-Rotary-Control-Valves_Bulletin-16.00-1_JUL25.pdf"
+  }
+]
