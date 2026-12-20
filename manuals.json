@@ -1,23 +1,18 @@
 [
-  [
-    "Fisher",
-    "Large ET/EWT and ED/EWD",
-    "Control",
-    "D103553X012",
-    "https://www.emerson.com/is/content/emerson/en/final-control/flow-controls/documents/d103553x012.pdf"
-  ],
-  [
-    "Fisher",
-    "DVC6200 HW1",
-    "Positioner",
-    "D103409X012",
-    "https://www.emerson.com/is/content/emerson/en/final-control/flow-controls/documents/im-fieldvue-dvc6200-hw1-digital-valve-controller-retired-product-d103409x012.pdf"
-  ],
-  [
-    "Fisher",
-    "DVC6200 SIS",
-    "Positioner",
-    "D103557X012",
-    "https://www.emerson.com/is/content/emerson/en/final-control/flow-controls/documents/instruction-manual-fisher-fieldvue-dvc6200-sis-digital-valve-controller-en.pdf"
-  ]
+["Fisher","Large ET/EWT and ED/EWD","Control","D103553X012","https://www.emerson.com/is/content/emerson/en/final-control/flow-controls/documents/d103553x012.pdf"],
+["Fisher","DVC6200 HW1","Positioner","D103409X012","https://www.emerson.com/is/content/emerson/en/final-control/flow-controls/documents/im-fieldvue-dvc6200-hw1-digital-valve-controller-retired-product-d103409x012.pdf"],
+["Fisher","DVC6200 SIS","Positioner","D103557X012","https://www.emerson.com/is/content/emerson/en/final-control/flow-controls/documents/instruction-manual-fisher-fieldvue-dvc6200-sis-digital-valve-controller-en.pdf"],
+["DeZURIK","PEC 1/2-3 inch","Isolation","D10095","https://www.dezurik.com/wp-content/uploads/2024/10/D10095.pdf"],
+["DeZURIK","PEC 4-20 inch","Isolation","D10021","https://www.dezurik.com/wp-content/uploads/2024/10/D10021.pdf"],
+["DeZURIK","PEC 20.5-36 inch","Isolation","D10032","https://www.dezurik.com/wp-content/uploads/2024/10/D10032.pdf"],
+["DeZURIK","PEF 3-36 inch","Isolation","D10453","https://www.dezurik.com/wp-content/uploads/2024/10/D10453.pdf"],
+["DeZURIK","PEC 36.5-72 inch","Isolation","D10019","https://www.dezurik.com/wp-content/uploads/2024/10/D10019.pdf"],
+["DeZURIK","PTW and PFW 2-16 inch","Isolation","D10188","https://www.dezurik.com/wp-content/uploads/2024/10/D10188.pdf"],
+["DeZURIK","BAW 3-20 inch","Isolation","D10386","https://www.dezurik.com/wp-content/uploads/2024/08/D10386.pdf"],
+["DeZURIK","BAW 20-168 inch","Isolation","D10373","https://www.dezurik.com/wp-content/uploads/2024/08/D10373.pdf"],
+["DeZURIK","Manual Gear Actuator","Actuator","D10408","https://www.dezurik.com/wp-content/uploads/2024/10/D10408.pdf"],
+["APCO","CSD-800","Check","D12012","https://www.dezurik.com/wp-content/uploads/2024/10/D12012.pdf"],
+["APCO","CSC-300A and CSC-600A","Check","D12045","https://www.dezurik.com/wp-content/uploads/2024/10/D12045.pdf"],
+["APCO","AVV-1800 and 1800K","Air Valve","D12024","https://www.dezurik.com/wp-content/uploads/2024/10/D12024.pdf"],
+["APCO","ARV Clean Water Air Release","Air Valve","D12013","https://www.dezurik.com/wp-content/uploads/2024/10/D12013.pdf"]
 ]
