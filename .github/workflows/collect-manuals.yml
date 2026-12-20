@@ -1,0 +1,173 @@
+name: Collect Valve Manuals
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 6 * * 0'
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install requests beautifulsoup4
+
+      - name: Discover IOM manuals
+        run: |
+          python <<'PY'
+          import json
+          import requests
+          import time
+          import re
+          from bs4 import BeautifulSoup
+          from urllib.parse import urljoin, urlparse
+          from urllib.robotparser import RobotFileParser
+
+          sources = {
+              "DeZURIK": "https://www.dezurik.com/",
+              "Bray": "https://www.bray.com/",
+              "Rotork": "https://www.rotork.com/",
+              "AUMA": "https://www.auma.com/",
+              "Velan": "https://www.velan.com/",
+              "Valmet": "https://www.valmet.com/",
+              "Flowserve": "https://www.flowserve.com/",
+              "Emerson": "https://www.emerson.com/",
+              "KITZ": "https://www.kitz.com/",
+              "AVK": "https://www.avkvalves.com/"
+          }
+
+          with open("manuals.json") as f:
+              existing = json.load(f)
+
+          known = {
+              row[4] for row in existing
+              if isinstance(row, list) and len(row) >= 5
+          }
+
+          try:
+              with open("manual-candidates.json") as f:
+                  candidates = json.load(f)
+          except FileNotFoundError:
+              candidates = []
+
+          known.update(row[4] for row in candidates)
+
+          session = requests.Session()
+          agent = "ValveManualLibraryBot"
+          session.headers["User-Agent"] = agent
+
+          keywords = re.compile(
+              r"manual|iom|installation|maintenance|"
+              r"operation|instruction|download|"
+              r"literature|resource|document|support",
+              re.I
+          )
+
+          for brand, root in sources.items():
+              host = urlparse(root).hostname
+              robots = RobotFileParser(
+                  urljoin(root, "/robots.txt")
+              )
+
+              try:
+                  robots.read()
+              except Exception:
+                  continue
+
+              queue = [root]
+              visited = set()
+
+              while queue and len(visited) < 20:
+                  page = queue.pop(0)
+
+                  if page in visited:
+                      continue
+
+                  visited.add(page)
+
+                  if not robots.can_fetch(agent, page):
+                      continue
+
+                  try:
+                      time.sleep(2)
+                      response = session.get(
+                          page, timeout=15
+                      )
+                      response.raise_for_status()
+
+                      soup = BeautifulSoup(
+                          response.text, "html.parser"
+                      )
+
+                      for link in soup.find_all(
+                          "a", href=True
+                      ):
+                          url = urljoin(
+                              response.url, link["href"]
+                          ).split("#")[0]
+
+                          label = link.get_text(
+                              " ", strip=True
+                          )
+
+                          parsed = urlparse(url)
+
+                          if parsed.scheme != "https":
+                              continue
+
+                          if parsed.hostname != host:
+                              continue
+
+                          if parsed.path.lower().endswith(
+                              ".pdf"
+                          ):
+                              if (
+                                  keywords.search(label + url)
+                                  and url not in known
+                              ):
+                                  candidates.append([
+                                      brand,
+                                      label or "Model unverified",
+                                      "Pending review",
+                                      "Unverified IOM",
+                                      url
+                                  ])
+                                  known.add(url)
+                                  print("Found:", brand, url)
+
+                          elif (
+                              keywords.search(label + url)
+                              and url not in visited
+                              and url not in queue
+                          ):
+                              queue.append(url)
+
+                  except Exception as error:
+                      print(brand, str(error))
+
+          with open("manual-candidates.json", "w") as f:
+              json.dump(candidates, f, indent=2)
+
+          print("Candidate manuals:", len(candidates))
+          PY
+
+      - name: Save discovered manuals
+        run: |
+          git config user.name "ValveManual Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add manual-candidates.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update discovered valve manuals"
+            git push
+          fi
