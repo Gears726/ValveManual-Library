@@ -1,4 +1,4 @@
-name: Collect Valve Manuals
+name: Collect Valve Manuals V2
 
 on:
   workflow_dispatch:
@@ -11,7 +11,7 @@ permissions:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
 
     steps:
       - uses: actions/checkout@v4
@@ -21,22 +21,25 @@ jobs:
           python-version: '3.12'
 
       - name: Install dependencies
-        run: pip install requests beautifulsoup4
+        run: pip install requests beautifulsoup4 pypdf
 
-      - name: Discover IOM manuals
+      - name: Discover and inspect manuals
         run: |
           python <<'PY'
           import json
           import requests
-          import time
           import re
+          import time
+          import io
+          from pathlib import Path
           from bs4 import BeautifulSoup
+          from pypdf import PdfReader
           from urllib.parse import urljoin, urlparse
           from urllib.robotparser import RobotFileParser
 
           sources = {
-              "DeZURIK": "https://www.dezurik.com/",
               "Bray": "https://www.bray.com/",
+              "DeZURIK": "https://www.dezurik.com/",
               "Rotork": "https://www.rotork.com/",
               "AUMA": "https://www.auma.com/",
               "Velan": "https://www.velan.com/",
@@ -44,51 +47,91 @@ jobs:
               "Flowserve": "https://www.flowserve.com/",
               "Emerson": "https://www.emerson.com/",
               "KITZ": "https://www.kitz.com/",
-              "AVK": "https://www.avkvalves.com/"
+              "AVK": "https://www.avkvalves.com/",
+              "Crane": "https://www.cranecpe.com/",
+              "NIBCO": "https://www.nibco.com/",
+              "Worcester": "https://www.flowserve.com/",
+              "Bettis": "https://www.emerson.com/",
+              "Fisher": "https://www.emerson.com/",
+              "SAMSON": "https://www.samsongroup.com/",
+              "BERMAD": "https://www.bermad.com/",
+              "Cla-Val": "https://www.cla-val.com/",
+              "ValvTechnologies": "https://www.valv.com/",
+              "Habonim": "https://habonim.com/",
+              "GEMU": "https://www.gemu-group.com/",
+              "Bürkert": "https://www.burkert.com/",
+              "Mueller": "https://www.muellercompany.com/",
+              "Victaulic": "https://www.victaulic.com/"
           }
 
-          with open("manuals.json") as f:
-              existing = json.load(f)
+          def load(name):
+              p = Path(name)
+              return json.loads(p.read_text()) if p.exists() else []
+
+          existing = load("manuals.json")
+          candidates = load("manual-candidates.json")
+          reviewed = load("manual-review.json")
 
           known = {
-              row[4] for row in existing
-              if isinstance(row, list) and len(row) >= 5
+              r[4] for r in existing
+              if isinstance(r, list) and len(r) >= 5
           }
 
-          try:
-              with open("manual-candidates.json") as f:
-                  candidates = json.load(f)
-          except FileNotFoundError:
-              candidates = []
+          discovered = {
+              r[4]: r for r in candidates
+              if isinstance(r, list) and len(r) >= 5
+          }
 
-          known.update(row[4] for row in candidates)
+          results = {
+              r["url"]: r for r in reviewed
+              if isinstance(r, dict) and "url" in r
+          }
 
           session = requests.Session()
           agent = "ValveManualLibraryBot"
           session.headers["User-Agent"] = agent
 
+          robots_cache = {}
+
+          def allowed(url):
+              p = urlparse(url)
+              if p.scheme != "https":
+                  return False
+              root = p.scheme + "://" + p.netloc
+              if root not in robots_cache:
+                  rp = RobotFileParser(
+                      root + "/robots.txt"
+                  )
+                  try:
+                      response = session.get(
+                          rp.url, timeout=10
+                      )
+                      if response.status_code == 404:
+                          rp.parse([])
+                      elif response.ok:
+                          rp.parse(response.text.splitlines())
+                      else:
+                          return False
+                      robots_cache[root] = rp
+                  except Exception:
+                      return False
+              return robots_cache[root].can_fetch(
+                  agent, url
+              )
+
           keywords = re.compile(
-              r"manual|iom|installation|maintenance|"
-              r"operation|instruction|download|"
-              r"literature|resource|document|support",
+              r"manual|iom|i&o|installation|maintenance|"
+              r"instruction|download|literature|"
+              r"resource|document|support|technical",
               re.I
           )
 
           for brand, root in sources.items():
-              host = urlparse(root).hostname
-              robots = RobotFileParser(
-                  urljoin(root, "/robots.txt")
-              )
-
-              try:
-                  robots.read()
-              except Exception:
-                  continue
-
               queue = [root]
               visited = set()
+              host = urlparse(root).hostname
 
-              while queue and len(visited) < 20:
+              while queue and len(visited) < 12:
                   page = queue.pop(0)
 
                   if page in visited:
@@ -96,13 +139,13 @@ jobs:
 
                   visited.add(page)
 
-                  if not robots.can_fetch(agent, page):
+                  if not allowed(page):
                       continue
 
                   try:
                       time.sleep(2)
                       response = session.get(
-                          page, timeout=15
+                          page, timeout=12
                       )
                       response.raise_for_status()
 
@@ -121,53 +164,175 @@ jobs:
                               " ", strip=True
                           )
 
-                          parsed = urlparse(url)
+                          p = urlparse(url)
 
-                          if parsed.scheme != "https":
+                          if p.scheme != "https":
                               continue
 
-                          if parsed.hostname != host:
-                              continue
-
-                          if parsed.path.lower().endswith(
-                              ".pdf"
-                          ):
+                          if p.path.lower().endswith(".pdf"):
                               if (
-                                  keywords.search(label + url)
+                                  p.hostname == host
+                                  and keywords.search(label + url)
                                   and url not in known
+                                  and url not in discovered
                               ):
-                                  candidates.append([
+                                  discovered[url] = [
                                       brand,
-                                      label or "Model unverified",
+                                      label or "Unknown model",
                                       "Pending review",
                                       "Unverified IOM",
                                       url
-                                  ])
-                                  known.add(url)
-                                  print("Found:", brand, url)
+                                  ]
+                                  print("Discovered:", url)
 
                           elif (
-                              keywords.search(label + url)
+                              p.hostname == host
+                              and keywords.search(label + url)
                               and url not in visited
                               and url not in queue
                           ):
                               queue.append(url)
 
                   except Exception as error:
-                      print(brand, str(error))
+                      print("Crawl error:", brand, error)
 
-          with open("manual-candidates.json", "w") as f:
-              json.dump(candidates, f, indent=2)
+          Path("manual-candidates.json").write_text(
+              json.dumps(
+                  list(discovered.values()),
+                  indent=2
+              )
+          )
 
-          print("Candidate manuals:", len(candidates))
+          checked = 0
+
+          for url, row in discovered.items():
+              if url in known or url in results:
+                  continue
+
+              if checked >= 80:
+                  break
+
+              if not allowed(url):
+                  continue
+
+              checked += 1
+
+              try:
+                  time.sleep(2)
+
+                  with session.get(
+                      url, timeout=20, stream=True
+                  ) as response:
+                      response.raise_for_status()
+
+                      data = bytearray()
+
+                      for chunk in response.iter_content(65536):
+                          data.extend(chunk)
+                          if len(data) > 20000000:
+                              raise ValueError("PDF too large")
+
+                  if not data.startswith(b"%PDF"):
+                      raise ValueError("Not a PDF")
+
+                  pdf = PdfReader(io.BytesIO(data))
+
+                  text = "\n".join(
+                      page.extract_text() or ""
+                      for page in pdf.pages[:5]
+                  )
+
+                  lower = text.lower()
+
+                  signals = [
+                      "installation",
+                      "operation",
+                      "maintenance",
+                      "disassembly",
+                      "assembly",
+                      "troubleshooting",
+                      "instruction manual",
+                      "operating instructions"
+                  ]
+
+                  matches = [
+                      word for word in signals
+                      if word in lower
+                  ]
+
+                  reject = re.search(
+                      r"declaration of conformity|"
+                      r"certificate of compliance|"
+                      r"sales brochure|"
+                      r"product catalog",
+                      lower[:1500]
+                  )
+
+                  if len(text.strip()) < 100:
+                      status = "Needs OCR"
+                  elif reject:
+                      status = "Possible non-IOM"
+                  elif len(matches) >= 3:
+                      status = "Likely IOM"
+                  else:
+                      status = "Needs review"
+
+                  title = ""
+                  if pdf.metadata:
+                      title = pdf.metadata.title or ""
+
+                  models = re.findall(
+                      r"(?:series|model|type)\s+"
+                      r"[A-Z0-9][A-Z0-9/-]{1,20}",
+                      text,
+                      re.I
+                  )
+
+                  results[url] = {
+                      "manufacturer": row[0],
+                      "title": title or row[1],
+                      "possible_models": list(
+                          dict.fromkeys(models)
+                      )[:15],
+                      "pages": len(pdf.pages),
+                      "status": status,
+                      "matched_terms": matches,
+                      "url": url
+                  }
+
+                  print(status, row[0], title, url)
+
+              except Exception as error:
+                  print("PDF inspection error:", url, error)
+
+          Path("manual-review.json").write_text(
+              json.dumps(
+                  list(results.values()),
+                  indent=2,
+                  ensure_ascii=False
+              )
+          )
+
+          likely = [
+              r for r in results.values()
+              if r["status"] == "Likely IOM"
+          ]
+
+          Path("likely-ioms.json").write_text(
+              json.dumps(likely, indent=2)
+          )
+
+          print("Total candidates:", len(discovered))
+          print("Inspected documents:", len(results))
+          print("Likely IOMs:", len(likely))
           PY
 
-      - name: Save discovered manuals
+      - name: Save collection results
         run: |
           git config user.name "ValveManual Bot"
           git config user.email "actions@users.noreply.github.com"
-          git add manual-candidates.json
+          git add manual-candidates.json manual-review.json likely-ioms.json
           if ! git diff --cached --quiet; then
-            git commit -m "Update discovered valve manuals"
+            git commit -m "Update valve manual collection V2"
             git push
           fi
