@@ -1,4 +1,4 @@
-name: Collect Valve Manuals V3
+name: Collect Valve Manuals V4
 
 on:
   workflow_dispatch:
@@ -15,7 +15,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 180
 
     steps:
       - uses: actions/checkout@v4
@@ -28,8 +28,11 @@ jobs:
         run: pip install requests beautifulsoup4 pypdf
 
       - name: Discover technical manuals
+        env:
+          BRAVE_SEARCH_API_KEY: ${{ secrets.BRAVE_SEARCH_API_KEY }}
         run: |
           python <<'PY'
+          import os
           import json
           import re
           import time
@@ -44,6 +47,7 @@ jobs:
 
           sources = {
               "Valmet": "https://www.valmet-imo.com/",
+              "Jamesbury": "https://www.valmet.com/flowcontrol/",
               "Neles": "https://www.valmet.com/",
               "Bray": "https://www.bray.com/",
               "DeZURIK": "https://www.dezurik.com/",
@@ -64,7 +68,11 @@ jobs:
               "GEMU": "https://www.gemu-group.com/",
               "Burkert": "https://www.burkert.com/",
               "Mueller": "https://www.muellercompany.com/",
-              "Victaulic": "https://www.victaulic.com/"
+              "Victaulic": "https://www.victaulic.com/",
+              "Independent: ManualsLib": "https://www.manualslib.com/",
+              "Independent: Manualzz": "https://manualzz.com/",
+              "Independent: Control Associates": "https://www.control-associates.com/",
+              "Independent: MRC Global": "https://www.mrcglobal.com/"
           }
 
           def load(name):
@@ -137,7 +145,8 @@ jobs:
           reject = re.compile(
               r"brochure|certificate|declaration.of.conformity|"
               r"press.release|privacy.policy|annual.report|"
-              r"sales.catalog|product.catalog",
+              r"sales.catalog|product.catalog|roadshow|investor|factsheet|"
+              r"financial.statement|quarterly.report|site.visit|presentation|sustainability.report",
               re.I
           )
 
@@ -162,20 +171,44 @@ jobs:
               return False
 
           def identify_brand(default, text):
-              if default in ("Valmet", "Neles"):
-                  for brand in ("Jamesbury", "Neles", "Metso"):
+              if default in ("Valmet", "Neles", "Jamesbury") or default.startswith("Independent:"):
+                  for brand in ("Jamesbury", "Neles", "Metso", "Bray", "DeZURIK", "Rotork", "AUMA", "Velan", "Flowserve", "Fisher", "Bettis", "Worcester", "Emerson", "KITZ", "AVK", "Crane", "NIBCO", "SAMSON", "BERMAD", "Cla-Val", "Habonim", "GEMU", "Victaulic"):
                       if re.search(r"\b" + brand + r"\b", text, re.I):
                           return brand
               return default
 
           start_count = len(discovered)
+          # Optional licensed web search for manufacturer and third-party PDF links.
+          key = os.environ.get("BRAVE_SEARCH_API_KEY", "")
+          if key:
+              for maker in list(sources) + ["Metso", "Fisher", "Bettis", "Worcester"]:
+                  if maker.startswith("Independent:"):
+                      continue
+                  try:
+                      response = requests.get(
+                          "https://api.search.brave.com/res/v1/web/search",
+                          headers={"X-Subscription-Token": key, "Accept": "application/json"},
+                          params={"q": maker + " valve actuator maintenance repair installation operation instruction manual filetype:pdf", "count": 20}, timeout=20)
+                      response.raise_for_status()
+                      for hit in response.json().get("web", {}).get("results", []):
+                          url = hit.get("url", "").split("#")[0]
+                          title = hit.get("title", "")
+                          if urlparse(url).scheme == "https" and urlparse(url).path.lower().endswith(".pdf") and not reject.search(title + " " + url) and url not in known and url not in discovered:
+                              discovered[url] = [maker, title, "Pending review", "Unverified technical manual", url]
+                      time.sleep(1)
+                  except Exception as error:
+                      print("Search API error:", maker, type(error).__name__)
+          else:
+              print("No Brave API key: using configured manufacturer and independent hosts only.")
 
           for brand, root in sources.items():
               print("Searching:", brand)
               queue = [root]
+              if brand == "Independent: ManualsLib":
+                  queue = [root + "brand/" + b + ".html" for b in ("bray", "rotork", "auma", "neles", "jamesbury", "metso", "fisher", "flowserve")] + queue
               visited = set()
               host = urlparse(root).hostname
-              limit = 80 if brand in ("Valmet", "Neles") else 25
+              limit = 60 if brand in ("Valmet", "Neles", "Jamesbury") or brand.startswith("Independent:") else 25
               before = len(discovered)
 
               while queue and len(visited) < limit:
@@ -220,7 +253,7 @@ jobs:
 
                               if (
                                   keywords.search(combined)
-                                  or brand == "Valmet"
+                                  
                               ):
                                   if url not in known and url not in discovered:
                                       maker = identify_brand(brand, combined)
@@ -235,7 +268,7 @@ jobs:
 
                           elif (
                               keywords.search(combined)
-                              or brand == "Valmet"
+                              
                           ):
                               if url not in visited and url not in queue:
                                   queue.append(url)
@@ -273,9 +306,7 @@ jobs:
 
           ordered = sorted(
               discovered.items(),
-              key=lambda item: item[1][0] not in (
-                  "Jamesbury", "Neles", "Metso", "Valmet"
-              )
+              key=lambda item: (not bool(re.search(r"iom|imo|manual|maintenance|repair|instruction", item[0] + " " + item[1][1], re.I)), item[1][0] not in ("Jamesbury", "Neles", "Metso", "Valmet"))
           )
 
           for url, row in ordered:
@@ -284,10 +315,10 @@ jobs:
 
               old = results.get(url, {})
 
-              if old.get("document_types"):
+              if old.get("classifier_version") == 4:
                   continue
 
-              if checked >= 200:
+              if checked >= 1000:
                   break
 
               if not allowed(url):
@@ -346,7 +377,7 @@ jobs:
                       status = "Needs OCR"
                   elif reject.search(title + " " + text[:1000]):
                       status = "Possible non-manual"
-                  elif len(types) >= 1:
+                  elif types and re.search(r"instruction[s]?|manual|procedure|disassembly|reassembly", title + " " + row[1] + " " + text[:2500], re.I) and re.search(r"valve|actuator|positioner", title + " " + row[1] + " " + text[:5000], re.I):
                       status = "Potential technical manual"
                   else:
                       status = "Needs review"
@@ -363,6 +394,7 @@ jobs:
                   )
 
                   results[url] = {
+                      "classifier_version": 4,
                       "manufacturer": maker,
                       "candidate_model": row[1],
                       "title": title or row[1],
@@ -383,13 +415,12 @@ jobs:
                   print("PDF error:", url, error)
 
           for url, record in results.items():
-              if record.get("status") == "Potential technical manual":
+              if record.get("classifier_version") == 4 and record.get("status") == "Potential technical manual":
                   technical[url] = record
 
           likely_ioms = [
-              r for r in results.values()
-              if r.get("status") == "Likely IOM"
-              or (
+              r for r in technical.values()
+              if (
                   r.get("status") == "Potential technical manual"
                   and all(
                       term in r.get("matched_terms", [])
@@ -434,6 +465,6 @@ jobs:
           git add technical-manual-candidates.json
 
           if ! git diff --cached --quiet; then
-            git commit -m "Update valve manual collection V3"
+            git commit -m "Update valve manual collection V4"
             git push
           fi
