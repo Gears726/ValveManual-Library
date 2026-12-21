@@ -1,0 +1,209 @@
+name: Validate Valve Manuals V2
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: valve-manual-validator-v2
+  cancel-in-progress: false
+
+jobs:
+  classify:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Classify valve manuals
+        run: |
+          python <<'PY'
+          import json
+          import re
+          from collections import Counter
+          from pathlib import Path
+
+          records = json.loads(
+              Path("manual-review.json").read_text()
+          )
+
+          results = []
+          seen = set()
+
+          for item in records:
+              fingerprint = item.get("sha256") or item.get("url")
+              if fingerprint in seen:
+                  continue
+              seen.add(fingerprint)
+
+              excerpt = item.get("text_excerpt") or ""
+              title = item.get("title") or ""
+              model = item.get("candidate_model") or ""
+              url = item.get("url") or ""
+              cover = excerpt[:1000]
+              text = re.sub(r"\s+", " ", excerpt.lower())
+              heading = re.sub(r"\s+", " ", cover.lower())
+
+              doc_type = "Needs review"
+
+              if re.search(
+                  r"technical sales manual|product brochure|"
+                  r"functional safety manual|selection guide",
+                  heading
+              ) or "/brochures/" in url.lower():
+                  doc_type = "Technical reference"
+
+              elif re.search(
+                  r"installation.{0,35}maintenance manual|"
+                  r"instruction manual|"
+                  r"operation.{0,20}maintenance manual|"
+                  r"maintenance instructions|"
+                  r"repair manual|service manual",
+                  heading
+              ):
+                  doc_type = "Potential IOM"
+
+              elif "/iom-manuals/" in url.lower():
+                  doc_type = "Potential IOM"
+
+              model_source = "Collector"
+
+              if model.lower().strip() in (
+                  "", "download", "unknown", "pdf"
+              ):
+                  match = re.search(
+                      r"\b(?:series|model|type)\s+"
+                      r"([A-Z0-9][A-Z0-9/-]{0,24})",
+                      cover, re.I
+                  )
+                  if match and any(
+                      c.isdigit() for c in match.group(1)
+                  ):
+                      model = match.group(0)
+                      model_source = "Extracted from document"
+                  else:
+                      model = "Unknown"
+                      model_source = "Unresolved"
+
+              identity = (model + " " + cover).lower()
+
+              category = "Unclassified"
+
+              if re.search(r"positioner|position sensor", identity):
+                  category = "Positioner / Instrumentation"
+              elif re.search(r"actuator|gear operator", identity):
+                  category = "Actuator"
+              elif "control valve" in identity:
+                  category = "Control"
+              elif "check valve" in identity:
+                  category = "Check"
+              elif "air valve" in identity:
+                  category = "Air Valve"
+              elif re.search(
+                  r"ball valve|butterfly valve|gate valve|"
+                  r"plug valve|knife gate",
+                  identity
+              ):
+                  category = "Isolation"
+
+              features = [
+                  word for word in [
+                      "installation",
+                      "operation",
+                      "maintenance",
+                      "disassembly",
+                      "reassembly",
+                      "repair",
+                      "torque",
+                      "troubleshooting",
+                      "calibration",
+                      "parts list"
+                  ] if word in text
+              ]
+
+              result = {
+                  "manufacturer": item.get("manufacturer"),
+                  "model": model,
+                  "model_source": model_source,
+                  "original_title": title,
+                  "display_title": (
+                      f"{item.get('manufacturer')} {model}"
+                  ),
+                  "category": category,
+                  "document_type": doc_type,
+                  "pages": item.get("pages"),
+                  "features": features,
+                  "url": url,
+                  "sha256": fingerprint,
+                  "status": "Pending human verification"
+              }
+
+              results.append(result)
+
+          results.sort(
+              key=lambda x: (
+                  x["manufacturer"] or "",
+                  x["model"]
+              )
+          )
+
+          groups = {
+              "manual-classified.json": results,
+              "manual-iom-candidates.json": [
+                  x for x in results
+                  if x["document_type"] == "Potential IOM"
+                  and x["model"] != "Unknown"
+              ],
+              "manual-technical-references.json": [
+                  x for x in results
+                  if x["document_type"] == "Technical reference"
+              ],
+              "manual-needs-review.json": [
+                  x for x in results
+                  if x["document_type"] == "Needs review"
+                  or x["model"] == "Unknown"
+              ]
+          }
+
+          for filename, data in groups.items():
+              Path(filename).write_text(
+                  json.dumps(data, indent=2, ensure_ascii=False),
+                  encoding="utf-8"
+              )
+              print(f"{filename}: {len(data)}")
+
+          print("\nDocument types:")
+          for name, count in Counter(
+              x["document_type"] for x in results
+          ).most_common():
+              print(f"{name}: {count}")
+
+          print("\nCategories:")
+          for name, count in Counter(
+              x["category"] for x in results
+          ).most_common():
+              print(f"{name}: {count}")
+
+          print("\nExisting library left untouched.")
+          PY
+
+      - name: Save classification results
+        run: |
+          git config user.name "ValveManual Bot"
+          git config user.email "valvemanual-bot@users.noreply.github.com"
+          git add manual-classified.json
+          git add manual-iom-candidates.json
+          git add manual-technical-references.json
+          git add manual-needs-review.json
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Classify valve manuals V2"
+            git push
+          fi
