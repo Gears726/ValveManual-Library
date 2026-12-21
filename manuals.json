@@ -1,22 +1,1696 @@
 [
-["Bray","Rite Dual Door Wafer Type Check Valves","Check","Unverified IOM","https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/en_iom_ddcv.pdf"],
-["Bray","Flow-Tek Series 5000/6000","Isolation","Unverified IOM","https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/5k-6k-iom.pdf"],
-["Bray","Linear Position Sensor Series KCA","Positioner / Instrumentation","Unverified IOM","https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/en_iom_kca-linear-position-sensor.pdf"],
-["Bray","Manual Operators Series 05","Actuator","Unverified IOM","https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/manual-operators-series-05-om-en-us.pdf"],
-["Bray","Multi-port Ball Valves MPC MPT MPS MPB 130/230/240","Isolation","Unverified IOM","https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/multiport-ball-valves-mpt-om-en-us.pdf"],["Fisher","Large ET/EWT and ED/EWD","Control","D103553X012","https://www.emerson.com/is/content/emerson/en/final-control/flow-controls/documents/d103553x012.pdf"],
-["Fisher","DVC6200 HW1","Positioner","D103409X012","https://www.emerson.com/is/content/emerson/en/final-control/flow-controls/documents/im-fieldvue-dvc6200-hw1-digital-valve-controller-retired-product-d103409x012.pdf"],
-["Fisher","DVC6200 SIS","Positioner","D103557X012","https://www.emerson.com/is/content/emerson/en/final-control/flow-controls/documents/instruction-manual-fisher-fieldvue-dvc6200-sis-digital-valve-controller-en.pdf"],
-["DeZURIK","PEC 1/2-3 inch","Isolation","D10095","https://www.dezurik.com/wp-content/uploads/2024/10/D10095.pdf"],
-["DeZURIK","PEC 4-20 inch","Isolation","D10021","https://www.dezurik.com/wp-content/uploads/2024/10/D10021.pdf"],
-["DeZURIK","PEC 20.5-36 inch","Isolation","D10032","https://www.dezurik.com/wp-content/uploads/2024/10/D10032.pdf"],
-["DeZURIK","PEF 3-36 inch","Isolation","D10453","https://www.dezurik.com/wp-content/uploads/2024/10/D10453.pdf"],
-["DeZURIK","PEC 36.5-72 inch","Isolation","D10019","https://www.dezurik.com/wp-content/uploads/2024/10/D10019.pdf"],
-["DeZURIK","PTW and PFW 2-16 inch","Isolation","D10188","https://www.dezurik.com/wp-content/uploads/2024/10/D10188.pdf"],
-["DeZURIK","BAW 3-20 inch","Isolation","D10386","https://www.dezurik.com/wp-content/uploads/2024/08/D10386.pdf"],
-["DeZURIK","BAW 20-168 inch","Isolation","D10373","https://www.dezurik.com/wp-content/uploads/2024/08/D10373.pdf"],
-["DeZURIK","Manual Gear Actuator","Actuator","D10408","https://www.dezurik.com/wp-content/uploads/2024/10/D10408.pdf"],
-["APCO","CSD-800","Check","D12012","https://www.dezurik.com/wp-content/uploads/2024/10/D12012.pdf"],
-["APCO","CSC-300A and CSC-600A","Check","D12045","https://www.dezurik.com/wp-content/uploads/2024/10/D12045.pdf"],
-["APCO","AVV-1800 and 1800K","Air Valve","D12024","https://www.dezurik.com/wp-content/uploads/2024/10/D12024.pdf"],
-["APCO","ARV Clean Water Air Release","Air Valve","D12013","https://www.dezurik.com/wp-content/uploads/2024/10/D12013.pdf"]
+  [
+    "Bray",
+    "Rite Dual Door Wafer Type Check Valves",
+    "Check",
+    "Unverified IOM",
+    "https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/en_iom_ddcv.pdf"
+  ],
+  [
+    "Bray",
+    "Flow-Tek Series 5000/6000",
+    "Isolation",
+    "Unverified IOM",
+    "https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/5k-6k-iom.pdf"
+  ],
+  [
+    "Bray",
+    "Linear Position Sensor Series KCA",
+    "Positioner / Instrumentation",
+    "Unverified IOM",
+    "https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/en_iom_kca-linear-position-sensor.pdf"
+  ],
+  [
+    "Bray",
+    "Manual Operators Series 05",
+    "Actuator",
+    "Unverified IOM",
+    "https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/manual-operators-series-05-om-en-us.pdf"
+  ],
+  [
+    "Bray",
+    "Multi-port Ball Valves MPC MPT MPS MPB 130/230/240",
+    "Isolation",
+    "Unverified IOM",
+    "https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/multiport-ball-valves-mpt-om-en-us.pdf"
+  ],
+  [
+    "Fisher",
+    "Large ET/EWT and ED/EWD",
+    "Control",
+    "D103553X012",
+    "https://www.emerson.com/is/content/emerson/en/final-control/flow-controls/documents/d103553x012.pdf"
+  ],
+  [
+    "Fisher",
+    "DVC6200 HW1",
+    "Positioner",
+    "D103409X012",
+    "https://www.emerson.com/is/content/emerson/en/final-control/flow-controls/documents/im-fieldvue-dvc6200-hw1-digital-valve-controller-retired-product-d103409x012.pdf"
+  ],
+  [
+    "Fisher",
+    "DVC6200 SIS",
+    "Positioner",
+    "D103557X012",
+    "https://www.emerson.com/is/content/emerson/en/final-control/flow-controls/documents/instruction-manual-fisher-fieldvue-dvc6200-sis-digital-valve-controller-en.pdf"
+  ],
+  [
+    "DeZURIK",
+    "PEC 1/2-3 inch",
+    "Isolation",
+    "D10095",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10095.pdf"
+  ],
+  [
+    "DeZURIK",
+    "PEC 4-20 inch",
+    "Isolation",
+    "D10021",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10021.pdf"
+  ],
+  [
+    "DeZURIK",
+    "PEC 20.5-36 inch",
+    "Isolation",
+    "D10032",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10032.pdf"
+  ],
+  [
+    "DeZURIK",
+    "PEF 3-36 inch",
+    "Isolation",
+    "D10453",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10453.pdf"
+  ],
+  [
+    "DeZURIK",
+    "PEC 36.5-72 inch",
+    "Isolation",
+    "D10019",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10019.pdf"
+  ],
+  [
+    "DeZURIK",
+    "PTW and PFW 2-16 inch",
+    "Isolation",
+    "D10188",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10188.pdf"
+  ],
+  [
+    "DeZURIK",
+    "BAW 3-20 inch",
+    "Isolation",
+    "D10386",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10386.pdf"
+  ],
+  [
+    "DeZURIK",
+    "BAW 20-168 inch",
+    "Isolation",
+    "D10373",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10373.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Manual Gear Actuator",
+    "Actuator",
+    "D10408",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10408.pdf"
+  ],
+  [
+    "APCO",
+    "CSD-800",
+    "Check",
+    "D12012",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D12012.pdf"
+  ],
+  [
+    "APCO",
+    "CSC-300A and CSC-600A",
+    "Check",
+    "D12045",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D12045.pdf"
+  ],
+  [
+    "APCO",
+    "AVV-1800 and 1800K",
+    "Air Valve",
+    "D12024",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D12024.pdf"
+  ],
+  [
+    "APCO",
+    "ARV Clean Water Air Release",
+    "Air Valve",
+    "D12013",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D12013.pdf"
+  ],
+  [
+    "Bray",
+    "Severe Service Ball Valves Series M4",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/en-iom-2806-m4-severe-service.pdf"
+  ],
+  [
+    "Bray",
+    "Threaded Ball Valves Series S85",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/threaded-ball-valves-s85-om-en-us.pdf"
+  ],
+  [
+    "Bray",
+    "Triple Offset Butterfly Valve Tri Lok®-Cx",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/en_eu_iom_trilok_cx.pdf"
+  ],
+  [
+    "Bray",
+    "Triple Offset Cryogenic Butterfly Valve Tri Lok®",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/iom_trilok-cryogenic.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10024.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10389.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10061.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/DP00226.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10512.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10455.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10022.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10456.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10063.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10381.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10191.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10189.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10192.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10190.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10047.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10487.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10503.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10496.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10322.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10497.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2025/02/D10459.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10348.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10500.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10017.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10016.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10018.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10006.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10047.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10293.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10295.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10048.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10023.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10294.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10296.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10516.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10308.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10505.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10082.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10480.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10135.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10368.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10506.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10512.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10083.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10408.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10268.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10359.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10251.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10501-1.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10465.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10475.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10461.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10324.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Control",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10361.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Control",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D11014.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10359.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10268.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10408-3.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10512-2.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10506.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10368.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10507.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10411.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D11015.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D11050.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D11061.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D11032.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D11060.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D11000.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D11023.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10523.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D11021.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D11025.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D11039.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D11046.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D11049.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10380.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10107.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10079.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D11040.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10435.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/DP00263.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D11066.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D11045.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/DP11004.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/DP11006.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D11041.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D11047.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D11048.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10320.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10317.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D11038.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D11036.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D11035.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D11044.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D11037.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10384.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D11033.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10392.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Positioner",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10327.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Positioner",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10112.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10279.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Positioner",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10350.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10397.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D11058.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D11043.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D11042.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Resource",
+    "Check",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2025/09/D12059.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Check",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2025/03/D12046.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Check",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2025/03/D12060.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2025/03/D12057.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D12041.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D12054.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Control",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10504.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D12039.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D12014.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Check",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D12021.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Check",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D12025.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D12008.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D12005.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D12019.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D12027.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D12026.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D12056.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D12029.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Check",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D12050.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D12037.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D12002.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D12001.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10501.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10114.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10075.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10076.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Positioner",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10471.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Positioner",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10509.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Positioner",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/DP00230.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Positioner",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10447.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10205.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/DP00128.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Instruction Manual",
+    "Control",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2025/01/Instruction-Manual.pdf"
+  ],
+  [
+    "SAMSON",
+    "Valve Series 82, 72, 73",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.samsongroup.com/document/EB005.022en.pdf"
+  ],
+  [
+    "SAMSON",
+    "Valve Series 72, 73, 82 in combination with actuator Type MZ",
+    "Actuator",
+    "Unverified - automatic classification",
+    "https://www.samsongroup.com/document/EB005.031en.pdf"
+  ],
+  [
+    "SAMSON",
+    "Valve Series 72, 73, 82 in combination with actuator Type MD",
+    "Actuator",
+    "Unverified - automatic classification",
+    "https://www.samsongroup.com/document/EB005.032en.pdf"
+  ],
+  [
+    "SAMSON",
+    "Valve Series 82, 72, 73",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.samsongroup.com/document/EB005.035en.pdf"
+  ],
+  [
+    "SAMSON",
+    "Rotary Plug Valve Type 62.7",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.samsongroup.com/document/EB005.043en.pdf"
+  ],
+  [
+    "SAMSON",
+    "Storage of VETEC products Rotary Plug Valves Series 62, 72, 73, 82 with Actuators e.g. Type R, M",
+    "Actuator",
+    "Unverified - automatic classification",
+    "https://www.samsongroup.com/document/EB005.045en.pdf"
+  ],
+  [
+    "SAMSON",
+    "Pneumatic Actuator Type R",
+    "Actuator",
+    "Unverified - automatic classification",
+    "https://www.samsongroup.com/document/EB019.075en.pdf"
+  ],
+  [
+    "SAMSON",
+    "Control valve BR 01a",
+    "Control",
+    "Unverified - automatic classification",
+    "https://www.samsongroup.com/document/EB01a_EN.pdf"
+  ],
+  [
+    "SAMSON",
+    "Control valve BR 01b",
+    "Control",
+    "Unverified - automatic classification",
+    "https://www.samsongroup.com/document/EB01b_EN.pdf"
+  ],
+  [
+    "SAMSON",
+    "Micro-flow valve BR 06a",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.samsongroup.com/document/EB06a_EN.pdf"
+  ],
+  [
+    "SAMSON",
+    "Control and shut-off valve BR 10a",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.samsongroup.com/document/EB10a_EN.pdf"
+  ],
+  [
+    "SAMSON",
+    "Control and shut-off valve BR 10e",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.samsongroup.com/document/EB10e_EN.pdf"
+  ],
+  [
+    "SAMSON",
+    "Centric Control and shut-off valve BR 11e",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.samsongroup.com/document/EB11e_EN.pdf"
+  ],
+  [
+    "SAMSON",
+    "Control and shut-off valve BR 14b and BR 14c",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.samsongroup.com/document/EB14b_EN.pdf"
+  ],
+  [
+    "SAMSON",
+    "High-Performance Control and Shut-off Butterfly valve BR 14p - Type PSA",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.samsongroup.com/document/EB14p_EN.pdf"
+  ],
+  [
+    "SAMSON",
+    "Control and shut-off valve type BR 14t - LTR 43",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.samsongroup.com/document/EB14t_EN.pdf"
+  ],
+  [
+    "SAMSON",
+    "KMD 188 2/2 Way Diaphragm Valve",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.samsongroup.com/document/e188de_en.pdf"
+  ],
+  [
+    "SAMSON",
+    "KMD 190 2/2 Way Diaphragm Valve",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.samsongroup.com/document/e190de_en.pdf"
+  ],
+  [
+    "SAMSON",
+    "Safety Temperature Limiters (STL) with Type 2212 Safety Thermostat",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.samsongroup.com/document/e20460en.pdf"
+  ],
+  [
+    "Mueller",
+    "Modern Centurion® Fire Hydrant Operating Manual (form10642)",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/10642_-_revised-web.pdf"
+  ],
+  [
+    "Mueller",
+    "Mueller® Super Centurion® Fire Hydrant Operating Manual (form11929-rev 9/17)",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/11929CentManFW_small.pdf"
+  ],
+  [
+    "Mueller",
+    "A-403 Super Centurion® Fire Hydrant (form 13968)",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/13968_a403_series_centurion_manual-websm.pdf"
+  ],
+  [
+    "Mueller",
+    "Hymax Grip® Restraint End Type Sizes 4\"-12\" for: A-2361 Resilient Wedge Gate Valve and Super Centurion® 250 Fire Hydrant (form 14454)",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/14454_mueller_rwgv_and_hydrant_with_grip_installation-guide.pdf"
+  ],
+  [
+    "Mueller",
+    "Mueller® Super Centurion® 350 Fire Hydrant Operating Manual (form12860)",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/12860centurion350man-web.pdf"
+  ],
+  [
+    "Mueller",
+    "Mueller® Super Centurion® Inserting Extension Screen (form10923 rev 9/17)",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/10923InsertFHyManual.pdf"
+  ],
+  [
+    "Mueller",
+    "PermaSeal Installation Instructions - H-2361 Resilient Wedge Gate Valve (4” - 12”) - form 14262",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/14262_insertion_valve_installation_manual-web.pdf"
+  ],
+  [
+    "Mueller",
+    "2300 Series Resilient Wedge Gate Valve Operating Instructions Manual (form12661- rev 10/18)",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/var/www/mueller-sites/public_html/sites/muellercompany.com/files/uploads/media//12661RWGVOperManRev.pdf"
+  ],
+  [
+    "Mueller",
+    "Installation/Operation/Maintenance Resilient Wedge Gate Valves (form 10896 - rev 7/06)",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/10896.pdf"
+  ],
+  [
+    "Mueller",
+    "TAG - Resilient Wedge Gate Valves Installation Preparation Checklist (form 11624)",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/11624_mueller_product_tag-web.pdf"
+  ],
+  [
+    "Mueller",
+    "Parts & Repair 3\"-20\" Lineseal ® III & XPII, 3\"-4\" XP Valves (form 11987 - rev 02/16)",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/11987LinesealManualpg10.pdf"
+  ],
+  [
+    "Mueller",
+    "Installation/Operation/Maintenance AWWA Swing Check Valve (form12534 - rev 2/16)",
+    "Check",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/12534SwingCheckManual216.pdf"
+  ],
+  [
+    "Mueller",
+    "Double Disc Gate Valve Operating Instructions Manual form (10896 - rev 5/18)",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/10896ddgvman.pdf"
+  ],
+  [
+    "Mueller",
+    "A-2122 UL/FM Swing Check Valve Operating Instructions Manual (form 14012)",
+    "Check",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/14012ulfmswingv.pdf"
+  ],
+  [
+    "Mueller",
+    "A-20806/A-20807 Shallow Bury Adjustable Vertical Indicator Post (form 12970- rev 11/14)",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/A-20806-20807_ShallowBury_Adjustable_IndiatorPost_InstallManual_Form12970.pdf"
+  ],
+  [
+    "Mueller",
+    "A-20814 Wall Type Indicator Post (form 12541- rev 10/17)",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/12541Wallmanual.pdf"
+  ],
+  [
+    "Mueller",
+    "Installation - M98 Dual Check Valve (form 12061 - rev 5/16)",
+    "Check",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/12061InInsMue.pdf"
+  ],
+  [
+    "Mueller",
+    "Installation - Insta-tite® 2.0 Connections",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/mueller_insta-tite_2.0_installation_instructions_10174_v2_web_4_1.pdf"
+  ],
+  [
+    "Mueller",
+    "TAG - Q-Line Compression Joint Installation Instructions (form12471 - rev 4/16)",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/12471.pdf"
+  ],
+  [
+    "Mueller",
+    "TAG - Installation Insta-Tite® Connections-(form10174)",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/mueller_insta-tite_2.0_installation_instructions_10174_v2_web_5.pdf"
+  ],
+  [
+    "Mueller",
+    "Mueller ® EZ-TAP TM Drilling Machine-Operating Instructions (form 14511)",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/mueller_ez-tap_operating_instructions_14511.pdf"
+  ],
+  [
+    "Mueller",
+    "Mueller H-604 - Model - 6 - Operating Instructions ( Form 14818)",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/mueller_h-604_operating_instructions_water_14818.pdf"
+  ],
+  [
+    "Mueller",
+    "Hydro-Guard BSS-01 / BSS-02 Owners’ Manual_14044",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/14044-hydro_guard_bbs01-02_manual.pdf"
+  ],
+  [
+    "Mueller",
+    "Hydro-Guard_100 Series Cold_Operating Instructions Manual_12774",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/hydro-guard_100_series_cold_operating_instructions_manual_12774.pdf"
+  ],
+  [
+    "Mueller",
+    "Hydro-Guard_200 Series Cold_Operating Instructions Manual_12775",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/hydro-guard_200_series_cold_operating_instructions_manual_12775.pdf"
+  ],
+  [
+    "Mueller",
+    "Hydro-Guard_200 Series Warm_High Profile_Operating Instructions Manual_12772",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/hydro-guard_200_series_warm_high_profile_operating_instructions_manual_12772.pdf"
+  ],
+  [
+    "Mueller",
+    "Hydro-Guard_200 Series Warm_Low Profile_Operating Instructions Manual_12771",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/hydro-guard_200_series_warm_low_profile_operating_instructions_manual_12771.pdf"
+  ],
+  [
+    "Mueller",
+    "Hydro-Guard_600 Series_Operating Instructions Manual_12777",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/hydro-guard_600_series_operating_instructions_manual_12777.pdf"
+  ],
+  [
+    "Mueller",
+    "Hydro-Guard_1200 Series SMART_Operating Instructions Manual_14660",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/hydro-guard_1200_series_smart_operating_instructions_manual_14660.pdf"
+  ],
+  [
+    "Mueller",
+    "Remote Pressure Monitoring System User Operation & Installation Manual_12942",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/12942_mueller_remote_pressure_monitor-web_1.pdf"
+  ],
+  [
+    "Mueller",
+    "Remote Pressure Monitoring Value Box and Bracket Installation_12971",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/12971_hydro-guard-flyer-remote_pressure_monitoring-web_1.pdf"
+  ],
+  [
+    "Mueller",
+    "Hydro-Guard® Remote Pressure Monitoring Wet Barrel Fire Hydrant Installation Manual_14048",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/14048_hgwetbarrelinins_web_1_1.pdf"
+  ],
+  [
+    "Bray",
+    "Ball Valves Actuator Selection Guide",
+    "Actuator",
+    "Unverified - automatic classification",
+    "https://www.bray.com/docs/default-source/technical-bulletin/en_tb-1005_act-selectguide-ball-valves.pdf"
+  ],
+  [
+    "Mueller",
+    "Mueller® Centurion® Spin-In Fire Hydrant Bonnet Removal and Assembly Instructions (form12417 - rev 5/17)",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/12417_Spin_In_FH_9.05.pdf"
+  ],
+  [
+    "Mueller",
+    "Non-Geared to Gear Conversion Instructions (form 12723 - rev 2/16)",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/12723.pdf"
+  ],
+  [
+    "Mueller",
+    "Resilient Wedge Gate Valve Application & Maintenance Manual (Spanish)(form 12661S - rev 4/14)",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/SpanishManual12661.pdf"
+  ],
+  [
+    "Mueller",
+    "Installation - H-304 Stainless Steel Tapping Sleeve Installation Instructions (form 11980)",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/11980-web.pdf"
+  ],
+  [
+    "Mueller",
+    "OS&Y Resilient Wedge Gate Valves Installation Instructions (form12694 - rev 3/16)",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/12694.pdf"
+  ],
+  [
+    "Mueller",
+    "Installation - Meter Box Installation Instruction",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/meter_box_installation_instructions.pdf"
+  ],
+  [
+    "Mueller",
+    "Installation - Mueller Max Install Instructions ( form 14919)",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/14919_mueller_max_install_instructions-web_1_0.pdf"
+  ],
+  [
+    "Mueller",
+    "Infinex TM Adapters - Installation Instructions (Form 14887)",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/mueller_infinex_adapters_installation_instructions_14887.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10316.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10082-1.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/08/D10047-1.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manuals",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10082.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manuals",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10083.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manuals",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10408-4.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manuals",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10047-1.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10475-1.pdf"
+  ],
+  [
+    "DeZURIK",
+    "Download Instruction Manual",
+    "Isolation",
+    "Unverified - automatic classification",
+    "https://www.dezurik.com/wp-content/uploads/2024/10/D10461-1.pdf"
+  ],
+  [
+    "SAMSON",
+    "Rotary Plug Control Valves Series 62, 72, 73, 82",
+    "Control",
+    "Unverified - automatic classification",
+    "https://www.samsongroup.com/document/EB005.069en.pdf"
+  ],
+  [
+    "SAMSON",
+    "KMA 195 2/2 Way Diaphragm Valve",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.samsongroup.com/document/e195de_en.pdf"
+  ],
+  [
+    "Cla-Val",
+    "Click here to download Cla-Val Company Customer Terms & Conditions",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.cla-val.com/wp-content/uploads/2021/11/Customer_terms.pdf"
+  ],
+  [
+    "Mueller",
+    "TAG - Installation - H-304 Stainless Steel MJ Tapping Sleeve (form 12505)",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/12505-16306_muellertags_muellerco_12505_final-web-web.pdf"
+  ],
+  [
+    "Mueller",
+    "TAG - Installation - H-306 Fabricated Steel Tapping Sleeve (form 13862)",
+    "Unclassified",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/13862_16306_muellertags_muellerco_v4-web.pdf"
+  ],
+  [
+    "Mueller",
+    "Installation - ASSE Inline Angle Meter Dual Check Valve (form 11515 - rev 8/14)",
+    "Check",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/ASSE_Inline_Angle_Meter_Dual_Check_Valve_Installation_Form_11515.pdf"
+  ],
+  [
+    "Mueller",
+    "Installation - Meter Yoke Box Dual Check Valve (form 11271 - rev 4/17)",
+    "Check",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/11271YokeInInsMue.pdf"
+  ],
+  [
+    "Mueller",
+    "Installation - Angle Meter Dual Check Valve ( form 12936)",
+    "Check",
+    "Unverified - automatic classification",
+    "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/form_12936_5-14_dual_check_valve.pdf"
+  ]
 ]
