@@ -1,0 +1,5142 @@
+[
+  {
+    "manufacturer": "AUMA",
+    "model": "CORALINK Getting Started guide",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "AUMA CORALINK Getting Started guide",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 16,
+    "features": [
+      "operation",
+      "maintenance",
+      "troubleshooting"
+    ],
+    "url": "https://www.auma.com/documents/sites/aumanet-services-internetdokumente/AUMA%20Pre%20und%20Aftersales%20Dokumente/prospekte/br_coralink_getting_started_en.pdf",
+    "sha256": "9ac69d59981a6708d57954074f0d5ab01d2ca7227ab7c0ae4074aa6ca5419118",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Bray",
+    "model": "Unknown",
+    "model_source": "Unresolved",
+    "original_title": "",
+    "display_title": "Bray Unknown",
+    "category": "Actuator",
+    "document_type": "Technical reference",
+    "pages": 8,
+    "features": [
+      "maintenance",
+      "torque"
+    ],
+    "url": "https://www.bray.com/docs/default-source/brochures/product-brochures/f-2300-en-triad-web.pdf?sfvrsn=daf6f6f8_25",
+    "sha256": "7635c4c45f114e6b4475f78bc6525d63d4f725cf4d25c32312101a56d06e5418",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Bürkert",
+    "model": "Download Documents Download Documents",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Bürkert Download Documents Download Documents",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 24,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.burkert.com/en/content/download/434099/file/flyer_00006_2025_Industry-brochure-hydrogen_pdf-web_en-GB.pdf?inLanguage=eng-INT&version=28",
+    "sha256": "bcc728c2f607d3b0f3f2644be940198f43b338c5e3d00c5528d63802861193a0",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "Corporate Capabilities Bulletin",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 8,
+    "features": [
+      "operation"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2025/03/DeZURIK-Corporate-Capabilities-Bulletin_NOV25-1.pdf",
+    "sha256": "97152a097f63fed623206e04fef94cde31cb0c437fed596e25b4b0339a6a3797",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 2,
+    "features": [
+      "operation",
+      "maintenance",
+      "disassembly",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2025/01/DeZURIK-Marietta-Service-Center_10.00-7.5_Aug21.pdf",
+    "sha256": "c17d000a71feb2195957b8a6aee9d5e9f5916c8307586f6e5b3b8854915782ee",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Control",
+    "document_type": "Needs review",
+    "pages": 12,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/dezurik-eccentric-plug-valves-pec-pef-pec-.5-3-eccentric-plug-valves-12_00_1a.pdf",
+    "sha256": "551f32e3a2d2ff3537fa7f02526f8da75d102725d377af1b3a1648044b77cf36",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "DeZURIK Eccentric Plug Valves 3 Inch and Larger",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 8,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-PEC-Eccentric-Plug-Valves-3-Inch-and-Larger_Bulletin-12.00-1C_Feb2024.pdf",
+    "sha256": "2872ad6034122df9d0a11b30b662a37d6ee3f70942feda776de4f319f8069ad1",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 24,
+    "features": [
+      "operation"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK_PEC-4-Inch-and-Larger-Eccentric-Plug-Valve-Bulletin-12.00-1D-JUL26.pdf",
+    "sha256": "01d770198e4ba1b119dc31ca9e26fe91cb334d09437ef9b0e750fed51595ffe3",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 23,
+    "features": [
+      "operation"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-100-Port-Eccentric-Plug-Valve-PEF-Bulletin-12.60-1B_NOV25-1.pdf",
+    "sha256": "2e495c04238bc9a68677d65ec1a6fffec227f7b10083b32807fb863b1ef274eb",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 18,
+    "features": [
+      "operation",
+      "disassembly"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-PTW-PFW-3-Way-4-Way-Plug-Valves-20.00-1_NOV25.pdf",
+    "sha256": "a1a77436b23e0b67ec37a29ee5104b5d01d7cd32ea01b22983cdcc5002083cf8",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 2,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-PTW-PFW_3-WAY-4-WAY_Bulletin-20.01-4_OCT21.pdf",
+    "sha256": "f36d13af8829f07beb515e17a753255fa2275094972d40f641b0308d0394fbf8",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "DeZURIK Pump Check Valves",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Check",
+    "document_type": "Needs review",
+    "pages": 10,
+    "features": [
+      "installation",
+      "operation"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-Pump-Check-Valves_Bulletin-12.00-3_JUL25.pdf",
+    "sha256": "c044ad92ae29f5dcb38a37d77e08170ffade8f0b809815bb87a5a3720d8bc326",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 2,
+    "features": [
+      "operation",
+      "maintenance",
+      "disassembly"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/dezurik-balancing-valves-for-hvac-dezurik-hvac-balancing-valves-bulletin-12_30_1.pdf",
+    "sha256": "63433df30eb18ba1c0fd0c7da0a1f67956b47db0f6c543a62a18fed5bed7189c",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "DeZURIK BAW AWWA Butterfly Valves",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 32,
+    "features": [
+      "operation",
+      "maintenance",
+      "torque"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-BAW-AWWA-Butterfly-Valves_Bulletin_43.00-1_NOV25-1.pdf",
+    "sha256": "812d3786daf7ba4c44e5772ecbf16893b77c6172035e938de043965289819f51",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "BHP High Performance Butterfly Bulletin",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 20,
+    "features": [
+      "installation"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK_BHP_HighPerformanceButterfly_Bulletin-45.00-1_SEP26.pdf",
+    "sha256": "68ed88d20f9803e5e333db049bc2a75e21a227f8a6306fe9cd830a6a732289d6",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "BOS-US 2-20 Uninterrupted Seat Resilient Seated Butterfly Valve",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 10,
+    "features": [
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-BOS-US-2-20-Uninterrupted-Seat-Resilient-Seated-Butterfly-Valve-Bulletin-46.00-1A_FEB25.pdf",
+    "sha256": "deafc8bd9cd2fc81a97179525382183c13ccd5ec3151f66ceff22f0c5fe838c5",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "DeZURIK BOS-US 24-36\" Uninterrupted Seat Resilient Seated Butterfly Valves",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 6,
+    "features": [
+      "installation",
+      "operation",
+      "disassembly"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-BOS-US-24-36-Uninterrupted-Seat-Resilient-Seated-Butterfly-Valves-Bulletin-40.00-1_JUL2024.pdf",
+    "sha256": "350e5a440838799dd5a5e07b751163ebd35f348244bfa1fab3bdceecb31a2c2d",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 12,
+    "features": [
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/dezurik-bos-cl-on-center-resilient-seated-butterfly-valves.pdf",
+    "sha256": "b5cca52c867469e886a9a214e384e7bed2aaac3dd694bd5c2b669cb1b2b1b594",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 3,
+    "features": [
+      "installation",
+      "operation",
+      "torque"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/dezurik-tail-gas-high-performance-butterfly-valve-btg-dezurik-btg-tail-gas-butterfly-valves-45_00_3.pdf",
+    "sha256": "bcbd81784533f61afe28509584efa91ab9f1a84d7387bc449b20c7850c559ea5",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Control",
+    "document_type": "Needs review",
+    "pages": 13,
+    "features": [
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/dezurik-v-port-ball-control-valves-vpb-vpb-v-port-ball-valves-bulletin-15_00_1.pdf",
+    "sha256": "0e6988e19bccba7a2fce7738a9dd6050c95463aba2d8f3c944cd7663d7a3b17e",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "DeZURIK RCV Rotary Control Valves",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Control",
+    "document_type": "Needs review",
+    "pages": 14,
+    "features": [
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-Rotary-Control-Valves_Bulletin-16.00-1_JUL25.pdf",
+    "sha256": "c528f0a2fee197a9d8e76c56e7a7c7606d85df561b562af4c962cab3239e5ec1",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "DeZURIK Precision Electric Control Valves",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Control",
+    "document_type": "Needs review",
+    "pages": 12,
+    "features": [
+      "operation",
+      "torque"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-PPE-Precision-Electric-Control-Valves-Bulletin_14.00-1_JUL25.pdf",
+    "sha256": "d1597ea95883cbe525da22d7bde659ec5b3f2062282768eb1ceef8af41cb421e",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "KGC-BD AIS Compliant Bi-Directional Knife Gate Bulletin 35.00-1H",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 12,
+    "features": [
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK_KGC-BD-AIS-Compliant-Bi-Directional-Knife-Gate_Bulletin-35.00-1H_NOV25.pdf",
+    "sha256": "6929935760792d59280b955d23f36cf9044286b32bdbe8f7a90f043beb09c987",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "DeZURIK KGC_BD Bi-Directional Knife Gate Valve",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 16,
+    "features": [
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-KGC-BD-Bi-Directional-Knife-Gate-Valve_Bulletin-35.00-1G_JUL26.pdf",
+    "sha256": "7d7ac68529b33a5053be27d15955dcc49e12c468565ee92bd405ff623c9626fe",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 8,
+    "features": [
+      "operation",
+      "torque"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/hilton-bonneted-knife-gate-valves-h-200-b-hilton-bonneted-knife-gate-valves-65_00_1.pdf",
+    "sha256": "ee143e9042227878a6df894d1fa0a7ca9270c0afd6dbcbbc790b5ccc58873ad4",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "KGC-BD AIS Compliant Bi-Directional Knife Gate Bulletin 35.00-1H",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 5,
+    "features": [
+      "operation",
+      "maintenance",
+      "disassembly",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK_KGI-Iron-Knife-Gate-Valves_Bulletin-27.00-1_NOV25-1.pdf",
+    "sha256": "8f4a58afe8f9c4a6039f25933393cbe90a8c275d0f25ffa209423d3f01b8d3e8",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "DeZURIK KSV Severe Service Knife Gate Valves",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 23,
+    "features": [
+      "installation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-KSV-Severe-Service-Knife-Gate-Valves-Bulletin-51.00-1A_SEP172026.pdf",
+    "sha256": "2553d75b45ff49bd43fe8e6a7060539852d17ec4b0fc0c2969298fcebad48d9c",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 34,
+    "features": [],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-KUL-Urethane-Lined-Knife-Gate-Valves_32.00-1_July-2023.pdf",
+    "sha256": "f0010c2c946f73e1e7a8a05c9dbcb21010a8fc9a42d02b72d7e6c577fa84405a",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 15,
+    "features": [
+      "installation",
+      "operation",
+      "repair",
+      "torque"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-KSL-LA-Slurry-Knife-Gate-Valve-Bulletin-52.00-1A_DEC2025-1.pdf",
+    "sha256": "93139ca194483dfc442d3f6c9e8cee6588140d6addbc2586245a9255f5fdf8f2",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 15,
+    "features": [
+      "installation",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/dezurik-slurry-knife-gate-valves-ksl-sd-short-body-design-slurry-knife-gate-valves-ksl-sd-short-body-design-52_00_1c.pdf",
+    "sha256": "08c92416f33386417c903cb4257784ecd37f67ea37bd0ec332e4b091711fe2a0",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 10,
+    "features": [
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/dezurik-ported-gate-valves-pgv-dezurik-pgv-unival-ported-gate-valve-38_00_1.pdf",
+    "sha256": "83f4d06813660827eecadcaf9979d59cda7422854afcd7bc1ec20dae29fd5011",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 2,
+    "features": [
+      "operation",
+      "maintenance",
+      "torque"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/dezurik-coal-burner-isolation-knife-gate-valve-kci-kci-coal-burner-isolation-knife-gate-valve-sales-36_00_1.pdf",
+    "sha256": "37bbc99b1c2b94be541059afa4b266716933d2cf2214d7657e8bb6542eceeea1",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "APCO CVS 6000/6000A Swing Check Valves ",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Check",
+    "document_type": "Needs review",
+    "pages": 25,
+    "features": [
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2025/09/DeZURIK-APCO-CVS-6000_Swing-Check-Valves_Bulletin-6000_JUL26.pdf",
+    "sha256": "365760fc364749ee3c0b242df832cdbabcf8d58f4f0c8a293904e1abe6729488",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "APCO CRF Rubber Flapper Swing Check Valve Bulletin 100C",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Check",
+    "document_type": "Needs review",
+    "pages": 13,
+    "features": [
+      "installation"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-APCO-CRF-Rubber-Flapper-Swing-Check-Valve-Bulletin-100_NOV25-1.pdf",
+    "sha256": "f6d0167616e6718a55b56c2b436169f408b40b62edc539ba11a39b1c141ef803",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "APCO CPC Pump Control Valve SMARKCHECK",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 7,
+    "features": [
+      "maintenance",
+      "torque"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-APCO-CPC-Pump-Control-Valve-SMARTCHECK_Bulletin-6300.00-1_APR25.pdf",
+    "sha256": "cd9d77e1214ad73632dfc0fd20e7245c2826a4f9ca3d50b380b9493130ae1111",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "APCO CSC Slient Check Valves",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Check",
+    "document_type": "Needs review",
+    "pages": 9,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK_APCO-CSC-Silent-Check-Valves_Bulletin_640_APR25.pdf",
+    "sha256": "f693654d16727ef4a5cdc7c552f54716e215bc71db94d4c3cbbb5e51b553b2ab",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Check",
+    "document_type": "Needs review",
+    "pages": 12,
+    "features": [
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-APCO-CSD-Slanting-Disc-Check-Valves-Bulletin-800_JAN2026.pdf",
+    "sha256": "a1f5845e240c6ec4788c004f518054b266ad107b8972235f48399261f678f8f3",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "APCO Full Flow Foot Valve ",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 5,
+    "features": [
+      "installation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK_APCO-Full-Flow-Foot-Valve-FFF-Bulletin-1400A_MAR25-1.pdf",
+    "sha256": "7bc3625cbfb00d216e0b1f21d48fdff9810948431c6f490ee8e696bc7fdd57d8",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "APCO High Performance Combination Air Valve (ASU)",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Air Valve",
+    "document_type": "Needs review",
+    "pages": 15,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/APCO-ASU-Combination-Air-Valve-Bulletin-300.00-1_SEP2026.pdf",
+    "sha256": "6aaa1ef8fc0b043c180bfcd851d989b7b5834eb8a0de1c1b464025988f7d47d9",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "APCO Air Valves Bulletin 601",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Check",
+    "document_type": "Needs review",
+    "pages": 18,
+    "features": [
+      "operation"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/APCO-AVV-AIr-Vacuum-Valves-Bulletin-601_SEP2026.pdf",
+    "sha256": "8a91a423bbdc08d04c042e1feed3dc316b2c93fce27b37bb316427ce9ab6a0da",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Air Valve",
+    "document_type": "Needs review",
+    "pages": 4,
+    "features": [
+      "installation",
+      "operation"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/12/APCO-Valves-for-Vertical-Turbine-Pumps_Bulletin-586_March-2023.pdf",
+    "sha256": "066aaeb682023a6073641f27229d0ef941cfbb2d63feba2ecb5199a7c497fc4c",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "ASR Sewage Air Release Valves Bulletin",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 8,
+    "features": [
+      "installation"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/APCO-ASR-Sewage-Air-Release-Valves-Bulletin-400-1_SEP24.pdf",
+    "sha256": "372c6b61991065222ffeb2cf904b376b70ec91fd6c0b4fe3c750aeb150ab8504",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Check",
+    "document_type": "Needs review",
+    "pages": 6,
+    "features": [
+      "installation",
+      "operation"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/APCO-Surge-Check-Valve_Bulletin_613_-SEP2026.pdf",
+    "sha256": "1767134133cb9285ae36cb056d540c1336a4fa0858cd1e168cb3934c90399ed5",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 8,
+    "features": [],
+    "url": "https://www.dezurik.com/wp-content/uploads/2025/02/Surge-Relief-Angle-Valves-Bulletin-3000_Nov-2023.pdf",
+    "sha256": "326f86306c5b7e52181090f31f4bc46da61e4c362d42090807e0b06b3b1d2663",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "Willamette VMC Metal Seated Cone Valve ",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 13,
+    "features": [
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-Willamette-VMC-Cone-Valve-Bulletin-2200_JUN26.pdf",
+    "sha256": "e5bc1593aa7ca5bc763f376ed3a2d6cb00d0caa25e51c1e70e39f2b29afa07f0",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "DeZURIK Willamette VBL AWWA Metal Seated Ball Valve ",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Control",
+    "document_type": "Needs review",
+    "pages": 15,
+    "features": [
+      "torque"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-Willamette-VBL-AWWA-Metal-Seated-Ball-Valve-Bulletin-2600_FEB26.pdf",
+    "sha256": "effe33872d1c2f9bb747ff0a069d8e3e4e1faf8e3a670e97f776adeb913189e2",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Positioner / Instrumentation",
+    "document_type": "Needs review",
+    "pages": 12,
+    "features": [
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-Rotary-Diaphragm-Actuators-Bulletin-70.00-1_JUL25.pdf",
+    "sha256": "9f6f73034ea4f7c727c2044bb98e46be0369243607d352a6cb6897e30bd02fe2",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "PowerRac Cylinder Actuator ",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 10,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "torque",
+      "calibration"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2025/02/PowerRac-Cylinder-Actuator-Bulletin_74.00-1_DEC24-1.pdf",
+    "sha256": "1fedbf851fb3a724de7f60b4b386f0483498c6f8f56584d6e71c3e55b9f037fc",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Positioner / Instrumentation",
+    "document_type": "Needs review",
+    "pages": 4,
+    "features": [
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-KGV-Cylinder-Bulletin-Draft-9-14-22-Final.pdf",
+    "sha256": "4a959545c4736f9ea9d4c334eb6beb0ad4c2158b707b63c76195af14f1b36fa8",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Bulletin",
+    "model_source": "Collector",
+    "original_title": "DeZURIK 3V & 4V Solenoid Valves ",
+    "display_title": "DeZURIK Download Bulletin",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 2,
+    "features": [
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-3V-and-4V-Solenoid-Valves-Bulletin-84.00-1_JUN25-1.pdf",
+    "sha256": "d5e192737d0da1beafb8d9cdeb1d83d13d278cd022b058fe1421cab8c1aee82b",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Guide",
+    "model_source": "Collector",
+    "original_title": "Valve Solutions Guide",
+    "display_title": "DeZURIK Download Guide",
+    "category": "Check",
+    "document_type": "Needs review",
+    "pages": 48,
+    "features": [],
+    "url": "https://www.dezurik.com/wp-content/uploads/2025/01/DeZURIK-Valve-Solutions-Guide-10.00-1_APR2026.pdf",
+    "sha256": "85df3d6a35b46d428ed711dbf95ad333017165a4b55137339ef9dabe9ef06dab",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Guide",
+    "model_source": "Collector",
+    "original_title": "Valve Solutions for Mining Applications Bulletin 10.00-12",
+    "display_title": "DeZURIK Download Guide",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 20,
+    "features": [
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2025/01/DeZURIK-Valve-Solutions-for-the-Mining-Industry_10.00-12_Oct24.pdf",
+    "sha256": "193700415293153c8fbb31c00a96076d813d1dad50b953b9a0e26f3ed7ec8786",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Guide",
+    "model_source": "Collector",
+    "original_title": "Valve Guide for Pulp and Paper Industry",
+    "display_title": "DeZURIK Download Guide",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 28,
+    "features": [
+      "operation"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2025/01/DeZURIK-Valve-Solutions-Guide-for-the-Pulp-and-Paper-Industry_97.01-1_Apr21.pdf",
+    "sha256": "8266f2e62a9b7e85f695b6416edf9b9cb104b67c78abfdb5fcad2a3f6aad134b",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Guide",
+    "model_source": "Collector",
+    "original_title": "Valve Solutions for Pump Stations",
+    "display_title": "DeZURIK Download Guide",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 12,
+    "features": [
+      "operation"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2025/01/DeZURIK-Valve-Solutions-for-Pump-Stations-Bulletin-12.50-1_OCT25-Online-1.pdf",
+    "sha256": "c09235092838dc1ada25f07ff60483837586d30895d68cfdb4d5df922b847582",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Guide",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Guide",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 8,
+    "features": [
+      "installation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2025/01/Hilton-Fabricated-and-Custom-Valves-Bulletin-10.00-11_Feb24-1.pdf",
+    "sha256": "8d66a2e26f714d5dbc4aa23dd7987068d440b1b838154790b3656261792d745d",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 12,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10024.pdf",
+    "sha256": "55dff6e32d3dd7237484669778567c6d6430c447a65b76e0049174c286ba9b5c",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D10389",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 20,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10389.pdf",
+    "sha256": "1e8fb90dfbbc3bc8bfefb2e56223ab30001d4bc086aa79e5168e3f30c70fd6b1",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D10061",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 7,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10061.pdf",
+    "sha256": "4a818ba33ce20c2402a041c3e4673d33dee56d361504577577f904b763e2aede",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D10512",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 19,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10512.pdf",
+    "sha256": "f949b261f8364e8b8c849a002c306547829bca22171ab1b7cb0f048f69217c88",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D10455",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 17,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10455.pdf",
+    "sha256": "6c95cf5da54169cf0b2509ae66f3f921953c71f3a1bae0604183965563d89a95",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 19,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10022.pdf",
+    "sha256": "1a9b9619699fb42eaed03d0924a28b658942cd9d18a5059f54c2129bcd248b9e",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D10456",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 17,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10456.pdf",
+    "sha256": "87b37a76477ffef265734295810b83309f452edf9ca2714429b79b8c46f86973",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "D10063",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 17,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10063.pdf",
+    "sha256": "d117e9d9af32fa33fd346beb00defc519ee94d347e91b7f9ef2319cf0c50a346",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D10381",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 24,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10381.pdf",
+    "sha256": "7f9ac64a9d41a3c1da2390198ddc10b1f627201a6f15305579a9b2344cef31da",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D10191",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 15,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10191.pdf",
+    "sha256": "3b1186892a4936e68ff299c90433e4d84436d1e13b7d9fe32210d38c1cc420e3",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 9,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10189.pdf",
+    "sha256": "ff9ff29d50da6c6ff7dbffac53a65bb0fc2691f1f18da488af02f3863105fa17",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D10192",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 9,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10192.pdf",
+    "sha256": "321bc9da851162966ea41d695a5fcf8060e1cb982f5506398139fc8c603b380c",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 6,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10190.pdf",
+    "sha256": "cd70038c1053a21a46b710cca981e865002bae309d5310afffae041a82bcbbb4",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 8,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "reassembly",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10047.pdf",
+    "sha256": "812dda0bd5fd202af3e1cb59141026c0df2f7e01cfc6eeb7f28e6930d3adf036",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 32,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10487.pdf",
+    "sha256": "74efeddfba5f9c1f2822edf19c9f80a1af98a7c28aa3376d00e8ffc30e700426",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "D10503",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 31,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10503.pdf",
+    "sha256": "1a077063c2c2f2de9f6f4ed3a5c5ab8699b591751084902780aeadc0e05e2b9c",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 20,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10496.pdf",
+    "sha256": "832f0f1b5517cc6cee075b92796456cd37a693dabb11e7f697c2be5cf506e8b4",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 33,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10322.pdf",
+    "sha256": "e244b079bb21738f25fa651e78eab05f9ffffa8f3b9daff570fe1a2a1f6504bd",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 18,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10497.pdf",
+    "sha256": "1a2140e1931d7264087ab83aa9ed9a55e4e9c6874eb5a73e66a043c5b39d7bd7",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D10459",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 13,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2025/02/D10459.pdf",
+    "sha256": "1e15f14f924ecc847bb40a3cbbbde538ab154b02b4f0fed2fba1c352c1461449",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 14,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10348.pdf",
+    "sha256": "1f36c66b87f823e2277c2368051cc939d3964d3709176b3b0d1a5d338c270dde",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 7,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair",
+      "troubleshooting"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10500.pdf",
+    "sha256": "656d26a71db3a2aaedae233a0cffb440d6d341daf9f0d86dfa8d44588e523aad",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 7,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "reassembly",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10017.pdf",
+    "sha256": "3372d1f38a3ee258827c155e3936c02e0ef670c1ba923bc0190cf5a5995a963a",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 8,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10016.pdf",
+    "sha256": "cccb34dd741138ab686543c41732b3a3e61f4bc623024f6c9954060ef341756b",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D10018",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 5,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "reassembly",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10018.pdf",
+    "sha256": "934364bd0ef907f0f08e506a3cbafa765f5ddcd5e25d9afbf87f78972f739aef",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 7,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "reassembly",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10006.pdf",
+    "sha256": "d3cc7d51dd1283caff6fb0f74ddf19b1ee92bf43173f0013d721059bace2c118",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 8,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "reassembly",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10047.pdf",
+    "sha256": "1b671596fc4938d09a411895011597b0fa1e6a29525e6155014f71f6a88dbdcc",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 8,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10293.pdf",
+    "sha256": "c73c501ef0095dbe85dd889483996a9fe263ce888f8d3856b354bdb3f63803bc",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 9,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10295.pdf",
+    "sha256": "62a0ad37e2f7683f7e42e8f5d605908da1a8b5cb13179da2b687f11f5aedd242",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 9,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10048.pdf",
+    "sha256": "6001fee7c3ce53fc00c8c14809433566a0ef3293330cad27b91adaf00c0f96a0",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 8,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "reassembly",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10023.pdf",
+    "sha256": "62f71e0772ce0f540f314fb0683e93c0e5ce15146b616583008465ced5c093e2",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 8,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10294.pdf",
+    "sha256": "4be831939c58e85e99bc007645977bbf87c4c095adbbbaec992ccc2de4e3e3ab",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 9,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10296.pdf",
+    "sha256": "b570fe91c31b0b66fba64ec52deafc8b60b740d7a9458da3da7730a54dc86f2b",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D10516",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 7,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10516.pdf",
+    "sha256": "f2dca45f6db950964cc62bf00a323faa756dab2f2080c015f240529f18094b0c",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 10,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10308.pdf",
+    "sha256": "945c4788d0f7fe3205bdb0b4dda90f9d93a8ef855e945322aa594780ea933adb",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 22,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10505.pdf",
+    "sha256": "fb1b3760746158de2e77a702a42ff3f557e75a9c180af3ebab898e047d92f4c4",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 12,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10082.pdf",
+    "sha256": "0a947d08b1c841fc4e5c2a7d1fe38b7d91bf5d7a99bd64eeb1f882814ef358a4",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 13,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10480.pdf",
+    "sha256": "4e020dcbf7abe147713c6ce3090063bb3a19fde5102a9a89bd9936199c84387e",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 9,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10135.pdf",
+    "sha256": "25c5f38299f566ffc5337a16a7a446edae49df60408aed0ae35d94a87712a1a6",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 13,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10368.pdf",
+    "sha256": "6c6a0d0b4e0f698aa281bc95bff66e412392e25fb50b238759d076a86f4de49e",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 15,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10506.pdf",
+    "sha256": "ef8ff827d01c355a81d42a240d4052a389d4efd759e4bebb85d2b48c9e31be47",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D10512",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 19,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10512.pdf",
+    "sha256": "3c641caf289652a5d88b08d74f8541b7243a68228fb639c0149982a85d3ca9f5",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 8,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10083.pdf",
+    "sha256": "939f8639598dbdc2f0383088c67a79b021aea2c148eb2b84623339edfcac90f8",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D10408",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 14,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10408.pdf",
+    "sha256": "798b3756aeea1dd52eea74da38ca0750e10f952d21fbca2dc28aea1b7adc5fc6",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 29,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10268.pdf",
+    "sha256": "5aace4bb16d92f2c2512be047ebb98e89971a53769c09c3418647efd94d23494",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 16,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10359.pdf",
+    "sha256": "5c8049280d52286591b97a5c71d5d479476279c434b3cdb685fb20db88618c8f",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 5,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/08/D10251.pdf",
+    "sha256": "9cf581ff97475b0d2a8d072be9d98b9f52296244a14fc258e018d6782b399e82",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 8,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10501-1.pdf",
+    "sha256": "2f214c562d2efb41de363c0285a41f6e44072de1a36738fd2663e9168a3a5a4c",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 14,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10465.pdf",
+    "sha256": "2cf138ea66db502a2c617971492ac8d89aacd1115bbbe5edc97defcebfea261f",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 13,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10475.pdf",
+    "sha256": "a4e868a766c5c5191a902dbb8e47b9ba63bfcfd3907fe1142e0cddea8c583631",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 7,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10461.pdf",
+    "sha256": "1f80888938f41cef0786c810f52b383a2bcacf0d70f099420c91bfe5cf130513",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D10324",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 18,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10324.pdf",
+    "sha256": "254f74e5c2af66aa4c32181e7d31c5defa4595aff846c50d50844897a791c805",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D10361",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 17,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10361.pdf",
+    "sha256": "712c9ccf7207e9a4eea97f06ec7d7c236d68217c004c0a137e8e231fec399b19",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "D11014",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 41,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D11014.pdf",
+    "sha256": "fc9c1e4d589257b5a5663232e9c54f21835ecfb19c52d427eee14355fc96a699",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 16,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10359.pdf",
+    "sha256": "e6e7105f9aefb28cd4f3fd415e706ff8e1a9770d06c8bda3e9abbf19ce9bf59d",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 29,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10268.pdf",
+    "sha256": "4ebb4d55a8c62deab74638c3980a601adacb258cee0fef640d9bfb8e6903c3ca",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D10408",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 14,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10408-3.pdf",
+    "sha256": "510459d733994f23a99149d8cb6c9980e661fd07828de14484a511d055a0dfa3",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D10512",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 19,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10512-2.pdf",
+    "sha256": "a090c3db3038f508a1163207f92d8e27bc9ca4dc804a6d22ffd20cc8608abd21",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 15,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10506.pdf",
+    "sha256": "fc560097e9703e1fe2c5c89463d5c6e34b24ad168d0e1675446f7df35793d609",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 13,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10368.pdf",
+    "sha256": "105d2ab6311b5954db77def3c366bf47509fd30c7fb392424a65e0ec058f3ffb",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 16,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10507.pdf",
+    "sha256": "33fc4442a30f77779d901ddb15a9055ec717810df8fa81fc774a94b5b4e25493",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 16,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair",
+      "troubleshooting"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10411.pdf",
+    "sha256": "3ee91351ffee15800fb5ce09614a28ea10c06c01cc5f52381499a6d193a702f1",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 16,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair",
+      "troubleshooting"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D11015.pdf",
+    "sha256": "6df2a9995fa4eff2a36a19f612e81b32dc60c88149b7e63d4791f69d9d282e08",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "D11050",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 13,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair",
+      "troubleshooting"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D11050.pdf",
+    "sha256": "6a91ab4326d84f4c1c9b1b5426e6cdb84f5d428ff516cd60d6df5e33cbd876a1",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 18,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair",
+      "troubleshooting"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D11061.pdf",
+    "sha256": "5c2745a4a0bd101818afe26cee82749f21fdb4b3cb78fba47966eaa7e88e83bd",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "D11032",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 17,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair",
+      "troubleshooting"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D11032.pdf",
+    "sha256": "555c7f5c497c1caf39d68bc0cd046f8025fc4c3b0927c1d75dcd2c091016e62a",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 17,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D11060.pdf",
+    "sha256": "72103111859cb3101794720d739a07b4a53f071ef3f191f6c7847cbeee2b23a0",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "D11000.pub",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 9,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair",
+      "troubleshooting"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D11000.pdf",
+    "sha256": "e19c034df66d4432d83f3dbf242219781fc55c84d8901e92492a7bb61da65e1e",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "D11023.pub",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 9,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair",
+      "troubleshooting"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D11023.pdf",
+    "sha256": "a5f8cc0b3f163ae13a8f47c7192336544963a596533e540e68cbd47579aa8ba4",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " DeZURIK KGI Iron Knife Gate Valve",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 12,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10523.pdf",
+    "sha256": "fd9dfd5228ce0f006b2a207d81cf196ffb76d3267a0ba5276e5ffa31210a4c4c",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "D11021",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 17,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D11021.pdf",
+    "sha256": "361ed2ec04e16734a03df29dd1bd5e43e1c34187738cb36f7a949efbf09b0965",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 14,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D11025.pdf",
+    "sha256": "784b547a0996d66e9eed5e4ada4bd5fff607df6962d5f131279e650d9b1b3ebb",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 12,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D11039.pdf",
+    "sha256": "806217020aa8bce3d2a646300dadad4bed28dec5fd9d4ccbe32d0048d5919afd",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 12,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D11046.pdf",
+    "sha256": "e9cf4489d7f916afd42dc92fd1c88a41692ee254f89597730ca304969c597f9c",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 9,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D11049.pdf",
+    "sha256": "ed3f5003457f164b4ee96833cae3a4953f2146796be5cb117450058c86c423c1",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "D10380.pub",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 14,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair",
+      "troubleshooting"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10380.pdf",
+    "sha256": "56dda36623f7095685a309b6f47704d2707c7d4aa17e69ed8d4550eea2e46d1a",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "D10107.pub",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 6,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10107.pdf",
+    "sha256": "a2a6b5fd687d7fbcf46607329eafa98617b2e1539795bc2420c9c184c9200dd3",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D10079",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 7,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10079.pdf",
+    "sha256": "dddc2589cb202e5df3d239c3cf899158f579c47b8d14f5f9e57d8d1dd85d02f6",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "D11040",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 12,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D11040.pdf",
+    "sha256": "b9d53e51af9e7693015dbaa84a0aae2e9e65d62878628de80e423f7edc22d71f",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "D10435.pub",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 5,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10435.pdf",
+    "sha256": "79d8903ab87c5f13e475ba3994ea11e78e0695101915b913e9ad17214ae2e5d0",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "D11066",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 12,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D11066.pdf",
+    "sha256": "5000cc1f92c70f04b4c8b5ecf7f69ec2226642a02d823c6982385eb86dbc4cb0",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D11045",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 18,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D11045.pdf",
+    "sha256": "f3c5a8b56f8418a270f6a140f09cf7ba03405d292e5484c7e316925f55c5d5b4",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "D11041.pub",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 8,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D11041.pdf",
+    "sha256": "74ec47a4e6cddc3676bf870eabe62b47812b4fc0804d9685911ae8e9ccf4ca19",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "D11047.pub",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 7,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D11047.pdf",
+    "sha256": "d54da8fe4996e4470a4f5f8fa498b4718750fc516933feb666ba04ba18f1db3e",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "D11048.pub",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 4,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D11048.pdf",
+    "sha256": "c855e09eb8c4e222df65a6cd71947b49ff32a85ac6a244e706d850a25742ebd9",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "D10320.pub",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 5,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10320.pdf",
+    "sha256": "d1010a6d85286bebff3e3a7c45bfe8e65299b27e5fb4f2e8154b8e81c08a2717",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "D10317.pub",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 4,
+    "features": [
+      "installation",
+      "maintenance",
+      "reassembly",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10317.pdf",
+    "sha256": "f18651071cdeeaee48074950ac6b550feeb87cda8ba6e34ef27f8d4bef70db5c",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 10,
+    "features": [
+      "installation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D11038.pdf",
+    "sha256": "aafc1e73d96af719e431052bfe7c9a052bffdad068bf9b03b40c9bbc1ef7b593",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "<Project Document>",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 10,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D11036.pdf",
+    "sha256": "3212692745370d5368c821b9a75ae339db7269dfdf410ce55a248f8c3111aedd",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "<Project Document>",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 10,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D11035.pdf",
+    "sha256": "3defe8c8c7f8081c1cf4044fce34a03348a2b5c82cb51016f1e5886c6d370b67",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "<Project Document>",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 10,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D11044.pdf",
+    "sha256": "1580d5d5cbd488ebb7acb7b4b2247b491c53ee88e7d45934da30bd77537a5158",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "D11037",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 10,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D11037.pdf",
+    "sha256": "8c4ba550ef9b1eb6389d7370945d609d4af9e4b0d61c905d6fc8cc768ba9047b",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 6,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10384.pdf",
+    "sha256": "bf881336fe48948cb248634911edc90be17e06303814854736c8387d5765ceb4",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "D11033.pub",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 6,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D11033.pdf",
+    "sha256": "860ca70c4e57b8bebfb161be8cbcb5a53f8f565359e89f44ae7908b656f14777",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 9,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10392.pdf",
+    "sha256": "6949179a5d794584da2b96b5ec4b33cf4c91a0966d260e9c4c399433ba7319f7",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Positioner / Instrumentation",
+    "document_type": "Needs review",
+    "pages": 20,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10327.pdf",
+    "sha256": "a97a33d76bbaed736bcaa558080092f403462ff5ac897d5616b490f1f01af5e7",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Positioner / Instrumentation",
+    "document_type": "Needs review",
+    "pages": 11,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10112.pdf",
+    "sha256": "7f23a3d5f16f331240e5366eeac9c0acb83a91c2f1d1181280bb38f7b5ee5fbf",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 5,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10279.pdf",
+    "sha256": "6347a4e753297001158536458ee36633ed7f0ba36b72d695043269c46db2b0ca",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Positioner / Instrumentation",
+    "document_type": "Needs review",
+    "pages": 9,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10350.pdf",
+    "sha256": "54393e782e937850f3f02a8191f1b8fd61126c783746f76e956a61ee0fabcb63",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "D10397.fm",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 4,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10397.pdf",
+    "sha256": "5fb229cf22e1bb979c64db5ba7fca47df938b176f46d832a9dcd39435cea83cd",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 4,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D11058.pdf",
+    "sha256": "5601f881349ade02a8c56bf3a4f54abfe441036eb80687e3d36d50f5d5bc4eb7",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "D11043.pub",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 4,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D11043.pdf",
+    "sha256": "2243dfdf7871259e2284546d6ead62aa2f84e4eee91507db5b67955ac3b9774b",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "D11042.pub",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 4,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D11042.pdf",
+    "sha256": "bfd368fcd6e81665888b05633e843b57821a34e0fe294b719206c2c832180620",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "D12046",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 19,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2025/03/D12046.pdf",
+    "sha256": "6dec9bcb9e108088767204b71e12956db0dbbe001ca82193422473a53bd576ab",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D12060",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 16,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2025/03/D12060.pdf",
+    "sha256": "bc08623644020f2cfa4ddaad0845e8f99e7c9f7850bb95693576cf9bce129923",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D12057",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 9,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2025/03/D12057.pdf",
+    "sha256": "a1c41d9068e80a7f2cea8b4803890831e1864d8c6c89384847c9f9c0655cec5d",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 9,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D12041.pdf",
+    "sha256": "f980c16c82e93314dcd26c8f15a6387d9a7a907d60820694b11fe62e4c249331",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D12054",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 8,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D12054.pdf",
+    "sha256": "a6b4103671645fdf8d0824f5f3b8a326dd37c5629d7025971768a497d1da5d20",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 38,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10504.pdf",
+    "sha256": "83a61ebf1fc17304d7ec138cf631add13ec8abdfa71ce220bf2fe3e7519cd8bf",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 16,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D12039.pdf",
+    "sha256": "ab9627163105e121a0827bcfb6899ade67983968b0447945eeec9d7f1d935f87",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D12014",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 16,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D12014.pdf",
+    "sha256": "bcdceabb1c49b578cd5875c6b167e6addf79f52804c38720d072118b42724db1",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D12021",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 17,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D12021.pdf",
+    "sha256": "990fb2404952f27e266178a8d9f661f8daa1d21e522786a72a3a836877d4d27c",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D12025",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 22,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D12025.pdf",
+    "sha256": "7bee8a8995d4df844bc75a8a0c1ad694a7d2e49878fa9c7e0a6c507538dbf26b",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 10,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D12008.pdf",
+    "sha256": "4d4b4df242181d71d672dc7c6ee88f7f0ca41cb037a13d7a6c9530dcb1c6fdc5",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D12005",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 13,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D12005.pdf",
+    "sha256": "139a10c02b1cb70873b6f86d3bf212fa9279fd3e28896869dd514b26039bd0df",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 12,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D12019.pdf",
+    "sha256": "5ff280e103d47073acb7993cd0539b5d2c985f578b0d6f40072e9385b2159b34",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 13,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D12027.pdf",
+    "sha256": "e3971969b34e45ed12e2c49d102c8f3c1c7e7a839531fb2ab75c0a51fa08d7ba",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 21,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D12026.pdf",
+    "sha256": "7c8b33138407cf16363506e25684e6711bbe1ab212f99111e4beab08e57fc591",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D12056",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 16,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D12056.pdf",
+    "sha256": "cf7e6c8064ed933a8395aa10317e660b572efaa24b2262d21afb3434ed6c02b3",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 6,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D12029.pdf",
+    "sha256": "c9fe3cba45dd18780ec51fbdd02a0fa5b8fb719351e4c11488ff497c39e170e4",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D12050",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 11,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D12050.pdf",
+    "sha256": "c1f2c292c0a4ecd7f44575a7da62f5a103cd66158a1ffba410899648baa312fd",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 18,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D12037.pdf",
+    "sha256": "aa72f491144dd24a4f507688b6df3dc1a6892dd84a06d70ac6b20e5a22429d72",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 13,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D12002.pdf",
+    "sha256": "19c94d96610c1ccdf4ced05ebcea6dc4078cb53648558471ecdffbbb990b1b94",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " D12001",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 15,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair",
+      "torque"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D12001.pdf",
+    "sha256": "373956f18b28b55d44cf0363eab51c68e42e8f9ffa2dd0a257730392c9ed25cd",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 8,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10501.pdf",
+    "sha256": "10905e3615edd40e77a03fb8b6ee768ff022bd5262edf7577cc9124428b112c5",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 8,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10114.pdf",
+    "sha256": "b6db8ca2aa80f12c35448e56c64f96d902e46c95a753e1095cfb3b6c270b14ea",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 5,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10075.pdf",
+    "sha256": "c9414a82c7a415b494c524903b1143ad5db2e338971fa26afe8c2c4b5869a8f2",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 11,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10076.pdf",
+    "sha256": "73a1d32db08831a144a1b299407e6f5fcf53c5363436b0460b05e551d7c59900",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "V200 Positioner IOM r3.p65",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Positioner / Instrumentation",
+    "document_type": "Needs review",
+    "pages": 27,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10471.pdf",
+    "sha256": "4b6dd0092477f3eadeaf2b5f746922eecb2bd4ffa067ea6cd8d89d86aa59cbb5",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Positioner / Instrumentation",
+    "document_type": "Needs review",
+    "pages": 38,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10509.pdf",
+    "sha256": "3cc856addb21c5990ffbfc55d55c538d1de7d7cf441d89b4adc0b2902585df8b",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "Microsoft Word - DP00230_Cover.doc",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Positioner / Instrumentation",
+    "document_type": "Needs review",
+    "pages": 190,
+    "features": [
+      "operation"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DP00230.pdf",
+    "sha256": "646f37c868ca75a9459cf90af223e29422ae7d18bf0262cabed8abc42bc2df55",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "S1-2",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Positioner / Instrumentation",
+    "document_type": "Needs review",
+    "pages": 73,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10447.pdf",
+    "sha256": "f8cb213bb8756e8d30deb3fc82ccb60cb7bb625d30f137473325624c009ac3e2",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 4,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/D10205.pdf",
+    "sha256": "07646cb501ff07889be83838d20a079aa2fcbaa6cc24ab5f821ad171372985dd",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 22,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DP00128.pdf",
+    "sha256": "3e0aa1525654c273ed66086b6191cffa91377d81c77ef832b26058aa8390b51c",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Resource",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Resource",
+    "category": "Air Valve",
+    "document_type": "Needs review",
+    "pages": 14,
+    "features": [],
+    "url": "https://www.dezurik.com/wp-content/uploads/2025/01/DeZURIK-APCO-Air-Valve-Selection-and-Sizing-Guide_Bulletin-610_MAR26-1.pdf",
+    "sha256": "c09bdacdb2d6cacc4ff19875027a7ccfc47b4db51c9f721d80f3232174b4d757",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Resource",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Resource",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 4,
+    "features": [
+      "operation",
+      "torque"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2026/09/DeZURIK-Electro-Hydraulic-Actuator-System-Bulletin-78.00-1-SEP26.pdf",
+    "sha256": "df5485739c921f52d61134c1f9e64a0a5567cfb238b48cf336dcc56c3146cbe3",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Resource",
+    "model_source": "Collector",
+    "original_title": "DeZURIK Smart Control for Electro-Hydraulic Actuators",
+    "display_title": "DeZURIK Download Resource",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 3,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2026/09/DeZURIK-Smart-Control-for-Electro-Hydraulic-Actuator-Bulletin-85.00-2_SEP26.pdf",
+    "sha256": "dd84fdafd24b4327625e3cac6248c85ae96658099670663aba8beffe1451c7c0",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Resource",
+    "model_source": "Collector",
+    "original_title": " D12059",
+    "display_title": "DeZURIK Download Resource",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 40,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2025/09/D12059.pdf",
+    "sha256": "75f9130b9220b05a4524d38b7ad5eede3e43e8377d606319d8aca66726c66aeb",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Resource",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Resource",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 4,
+    "features": [
+      "operation"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2025/02/1-Defining_Expectations_During_Valve_Selection_DeZURIK_1022.pdf",
+    "sha256": "6485ec7a29e7cfb9c555acd6ace71c4468c0cd8304585e50e3e50c94497f0dac",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Resource",
+    "model_source": "Collector",
+    "original_title": "Knife Gate Valve Selection Industry Paper",
+    "display_title": "DeZURIK Download Resource",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 4,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2025/02/2-Knife_Gate_Valve_Selection_White_Paper_DeZURIK_Oct24.pdf",
+    "sha256": "12de4ed297f86fce86f3fc3d9f85e75135373ca35436f56a0fad4cffca2110e2",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Resource",
+    "model_source": "Collector",
+    "original_title": "Valve Selection in Pulp and Paper ",
+    "display_title": "DeZURIK Download Resource",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 6,
+    "features": [
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2025/02/DeZURIK-Valve-Selection-in-Pulp-and-Paper-Industry-Paper_JUN25.pdf",
+    "sha256": "cf4d72640cda76b54d1f4c76c2bc617a248308bff9c750241518e27896e7ffa9",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Resource",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Resource",
+    "category": "Control",
+    "document_type": "Needs review",
+    "pages": 3,
+    "features": [
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2025/02/4-Valve_Selection_for_Pump_Stations_DeZURIK_0122.pdf",
+    "sha256": "3cfd798976a7fc2dcf95397a3bb3762bda2e37ce775a6b9feacb95df6ac92163",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Resource",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Resource",
+    "category": "Air Valve",
+    "document_type": "Needs review",
+    "pages": 2,
+    "features": [
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2025/02/6-APCO_ASU_Combination_Air_Valves_Solve_Problems_Caused_by_Pipeline_Grease_0822.pdf",
+    "sha256": "4063ecf079a8af294de9c5cc07f782eb1e63b67e50f9cbb721021b48753615bf",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Resource",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Resource",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 4,
+    "features": [
+      "operation"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2025/02/7-Valve_Solutions_for_Mine_Dewatering_DeZURIK_1221.pdf",
+    "sha256": "853dde01b0a70ccc794a270ac0779a3455b437dbd39de766ccb9ffa8ffb45a53",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Resource",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Resource",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 85,
+    "features": [],
+    "url": "https://www.dezurik.com/wp-content/uploads/2025/02/4-DeZURIK_Industrial_Water_ebook_0422.pdf",
+    "sha256": "1c06434a514452741f60fd21ee83f21e54e9c8a7c24ad1ec6de12a6c86e17625",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Resource",
+    "model_source": "Collector",
+    "original_title": "Plug Valve Basics ",
+    "display_title": "DeZURIK Download Resource",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 6,
+    "features": [
+      "operation",
+      "torque"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/Plug-Valve-Basics_Dec2024-V2.pdf",
+    "sha256": "9119f88eebe7dae8fad28ce7ed65bc8e3126b25afe9bdbff63c8e0cba1c8a835",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Resource",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Resource",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 6,
+    "features": [
+      "installation",
+      "operation"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2025/02/Todays_Outlet_Valve_Not_Your_Grandfathers_Sluice_Gate_-_Doug_Hartsock.pdf",
+    "sha256": "8f2ae6f2a2344bf92634f6a8b8cdeb8bf9ba0049f4741120ca97867f442869ef",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Resource",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Resource",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 2,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/dezurik-eccentric-plug-valves-for-acid-rock-drainage-low-ph-mine-slurry-pdf.pdf",
+    "sha256": "ab45c6a1fb5b931621f16e1c54481588344c44fa8ecb146055734f0a9d3200e7",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Resource",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Resource",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 2,
+    "features": [
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/dezurik-pec-eccentric-plug-valve-pulp-mill-green-liquor-isolation-pdf.pdf",
+    "sha256": "245673fe0d4d78cde5163715e6d28f9053bd9465ff160686cc08357769846aac",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Resource",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Resource",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 2,
+    "features": [
+      "installation",
+      "operation"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/dezurik-eccentric-plug-valves-for-digester-gas-service-pdf.pdf",
+    "sha256": "cf8f714470ea99fa2f65926bd08b775c88902d08db4bc26f5f3a544f6712798e",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Resource",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Resource",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 2,
+    "features": [
+      "installation",
+      "operation"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/dezurik-ptw-3-way-plug-valves-pdf.pdf",
+    "sha256": "4d1a5dc3786a1a9513e4f1188180ead4b660dca0e8ca35966f48467e5f7e4279",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Resource",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Resource",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 2,
+    "features": [
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/12/Application-Solution-101_DeZURIK-BHP-Butterfly-Valve-for-Fly-Ash-Slurry.pdf",
+    "sha256": "1c198a5585f19d1cc3fb2794d36c4f1851384a4099609010c6a65bd1d570b432",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Resource",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Resource",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 2,
+    "features": [
+      "installation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/dezurik-rotary-control-valves-for-raffinate-flow-control-in-heap-leach-pad-pdf.pdf",
+    "sha256": "b16a67c1274505295331b79930fcea082b2f62bb7cfea2ac1fcb81b89185f59b",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Resource",
+    "model_source": "Collector",
+    "original_title": "DeZURIK KNIFE GATE VALVE SOLUTIONS FOR CARBON BLACK PROCESSING",
+    "display_title": "DeZURIK Download Resource",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 2,
+    "features": [
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2026/04/DeZURIK-CARBON-BLACK-PROCESSING_Application-Solution-237_APR26.pdf",
+    "sha256": "fee90599313bb9f483ee408a7a54afbac2a7c069395cd2cabd09beeb4ac84f86",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Resource",
+    "model_source": "Collector",
+    "original_title": "KUL Abrasive Iron Ore Slurry at Flotation Plant",
+    "display_title": "DeZURIK Download Resource",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 2,
+    "features": [
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DeZURIK-KUL-Urethane-Lined-Knife-Gate-Valve_Iron-Ore-Slurry_Flotation-Plant_Application-Solution-236_JUN25.pdf",
+    "sha256": "47f4e8adc2a7f5b1becfd5185a8eaf49c95f570c0db0b34da6e996c0dbafae4c",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Resource",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Resource",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 2,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/Hilton-Thru-Port-in-a-Molten-Plastic-Feed-Hopper-Application-Solution-203.pdf",
+    "sha256": "3b5a8cef52e613fcb50e4c742ee12480d39dd91c53e1e3e187582b13874891a5",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Resource",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Resource",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 2,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/dezurik-20-double-block-bleed-knife-gate-valves-hydro-transport-drain-isolation-pdf.pdf",
+    "sha256": "7da992a4af061be5fe5527859bbe684d3df94f1c47b5ccd568bbd371139e7024",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Resource",
+    "model_source": "Collector",
+    "original_title": "Hilton Knife Gate Valve Solves Challenges in Wastewater Filter Bypass System ",
+    "display_title": "DeZURIK Download Resource",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 2,
+    "features": [
+      "installation",
+      "operation"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/Hilton-Knife-Gate-Valve-Solves-Challenges-in-Wastewater-Filter-Bypass-System-App-Solution-235_NOV24.pdf",
+    "sha256": "e771bdc14efb559e4005fbcc14fef3b61667cc27e1370c2ac70e10ec8af676b9",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Resource",
+    "model_source": "Collector",
+    "original_title": "Cone Valves & Hydraulic Power Units Provide: Pump Protection at Wastewater Treatment Plant",
+    "display_title": "DeZURIK Download Resource",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 3,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/willamette-metal-seated-cone-valve-vmc-cone-valves-hydraulic-power-units-provide-pump-protection-at-wastewater-treatment-plant-233.pdf",
+    "sha256": "8531dda7ed6ab22b560d49dd8b6b16fc3c79e3dff9e17317c5a16a97496833c7",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Resource",
+    "model_source": "Collector",
+    "original_title": "Hilton Hydraulic Power Units",
+    "display_title": "DeZURIK Download Resource",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 2,
+    "features": [
+      "installation",
+      "operation"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/dezurik-hydraulic-power-unit-hpu-systems-hydraulic-power-units-system-solutions-application-solution-225.pdf",
+    "sha256": "d88f2edafecb5acd96296fa111a417a47f71688242c7c52d569142d48e0adf8a",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Instruction Manual",
+    "category": "Control",
+    "document_type": "Needs review",
+    "pages": 31,
+    "features": [],
+    "url": "https://www.dezurik.com/wp-content/uploads/2025/01/Instruction-Manual.pdf",
+    "sha256": "010ba4a9897ea76e4e5f371d2ca6e854e93448257af76293bb53735d22bb5292",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Unknown model",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Unknown model",
+    "category": "Control",
+    "document_type": "Needs review",
+    "pages": 2,
+    "features": [
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/dezurik-precision-electric-basis-weight-control-valves-ppe-precision-electric-valve-preventative-maintenance-program-14_01_7.pdf",
+    "sha256": "e288c0b5ec3cdc4986074221cd332d0ef818b4b1643e8c1df793195d17b817fd",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Unknown model",
+    "model_source": "Collector",
+    "original_title": "DeZURIK 4VG63 Solenoid Valves Bulletin 84.00-2",
+    "display_title": "DeZURIK Unknown model",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 2,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/dezurik-4vg63-solenoid-valves-4vg63-4-way-solenoid-valves-technical-84_00_2.pdf",
+    "sha256": "fd044c202d18be5beae058aae053500d853949779f974f867093acc80134f7da",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Unknown model",
+    "model_source": "Collector",
+    "original_title": "Performance Factors and Installation Procedures for AWWA Butterfly Valves",
+    "display_title": "DeZURIK Unknown model",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 8,
+    "features": [
+      "installation",
+      "maintenance",
+      "torque"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2025/02/Performance-Factors-and-Installation-Procedures-for-AWWA-Butterfly-Valves-Industry-Paper_MAR25.pdf",
+    "sha256": "cd17c734ebc8bf3375c4467d0f6af43bb9e8444b0c6527e9ff649c7df43be314",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "2300 Series Resilient Wedge Gate Valve Operating Instructions Manual (form12661- rev 10/18)",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller 2300 Series Resilient Wedge Gate Valve Operating Instructions Manual (form12661- rev 10/18)",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 12,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/var/www/mueller-sites/public_html/sites/muellercompany.com/files/uploads/media//12661RWGVOperManRev.pdf",
+    "sha256": "6b9ff72753a49eeab1fd35624928fa329e0f37c0122f310291a1a09901f8fa5d",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "A-20806/A-20807 Shallow Bury Adjustable Vertical Indicator Post (form 12970- rev 11/14)",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller A-20806/A-20807 Shallow Bury Adjustable Vertical Indicator Post (form 12970- rev 11/14)",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 8,
+    "features": [
+      "installation",
+      "operation"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/A-20806-20807_ShallowBury_Adjustable_IndiatorPost_InstallManual_Form12970.pdf",
+    "sha256": "0b802cb00b49b6d29799cf5701ec465593b1b8570d47c0e3ba1aee716b382bbc",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "A-20814 Wall Type Indicator Post (form 12541- rev 10/17)",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller A-20814 Wall Type Indicator Post (form 12541- rev 10/17)",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 8,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/12541Wallmanual.pdf",
+    "sha256": "2509fd7ec8abb0980be96745c9f535ce3eabff532dfd552cce918bfb90ae4a2b",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "A-2122 UL/FM Swing Check Valve Operating Instructions Manual (form 14012)",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller A-2122 UL/FM Swing Check Valve Operating Instructions Manual (form 14012)",
+    "category": "Check",
+    "document_type": "Needs review",
+    "pages": 4,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "troubleshooting"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/14012ulfmswingv.pdf",
+    "sha256": "4c88b758c686f8c42ce5b8d282fa4d6db6fb48f8c7a6360f5cb6a53b2ef2517d",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "A-3 ™ Machine (form 8541 - rev 10/16)",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller A-3 ™ Machine (form 8541 - rev 10/16)",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 12,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/8541A-3Manual.pdf",
+    "sha256": "d549806a8e4787e98e5797c7049a6c7c2cc26999457eefac36853714e65fff56",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "A-403 Super Centurion® Fire Hydrant (form 13968)",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller A-403 Super Centurion® Fire Hydrant (form 13968)",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 28,
+    "features": [
+      "installation",
+      "maintenance",
+      "disassembly",
+      "repair"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/13968_a403_series_centurion_manual-websm.pdf",
+    "sha256": "7d1bbb0c475bc1d7dc4e2f1f3385842888ca7992125094368e6ce0bd133119dc",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "Double Disc Gate Valve Operating Instructions Manual form (10896 - rev 5/18)",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller Double Disc Gate Valve Operating Instructions Manual form (10896 - rev 5/18)",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 4,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/10896ddgvman.pdf",
+    "sha256": "abbe66ef4396c9d1b9e75eb2bebe0d8e6394069d4cc5d4cadf74f2b9cd28442e",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "Hydro-Guard BSS-01 / BSS-02 Owners’ Manual_14044",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller Hydro-Guard BSS-01 / BSS-02 Owners’ Manual_14044",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 8,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/14044-hydro_guard_bbs01-02_manual.pdf",
+    "sha256": "78a78470c52a0f85762a3ecde828f65df3748f447d85702a46594a553b5b0f6b",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "Hydro-Guard_100 Series Cold_Operating Instructions Manual_12774",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller Hydro-Guard_100 Series Cold_Operating Instructions Manual_12774",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 8,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "troubleshooting"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/hydro-guard_100_series_cold_operating_instructions_manual_12774.pdf",
+    "sha256": "fe01b22619bfafb2090e21fc25eb977a9e1affb6cc8cd9e2bfbebb616e8ba2c6",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "Hydro-Guard_1200 Series SMART_Operating Instructions Manual_14660",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller Hydro-Guard_1200 Series SMART_Operating Instructions Manual_14660",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 16,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/hydro-guard_1200_series_smart_operating_instructions_manual_14660.pdf",
+    "sha256": "ffa96dfab80b12f7e87bdc1d662d20908c9c7ed326aba6c6bfa7f116bf90d43e",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "Hydro-Guard_200 Series Cold_Operating Instructions Manual_12775",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller Hydro-Guard_200 Series Cold_Operating Instructions Manual_12775",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 8,
+    "features": [
+      "installation",
+      "maintenance",
+      "disassembly",
+      "reassembly"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/hydro-guard_200_series_cold_operating_instructions_manual_12775.pdf",
+    "sha256": "e2a64ff6e595a957424e64db4c54e432c744ecbd3284183ca298c9a6d865d6bf",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "Hydro-Guard_200 Series Warm_High Profile_Operating Instructions Manual_12772",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller Hydro-Guard_200 Series Warm_High Profile_Operating Instructions Manual_12772",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 12,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "reassembly",
+      "troubleshooting"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/hydro-guard_200_series_warm_high_profile_operating_instructions_manual_12772.pdf",
+    "sha256": "7f21719f5dc260d8964dd9807b360d1fbd6356fad5ae7d3bfe81ad582d35d45f",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "Hydro-Guard_200 Series Warm_Low Profile_Operating Instructions Manual_12771",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller Hydro-Guard_200 Series Warm_Low Profile_Operating Instructions Manual_12771",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 16,
+    "features": [
+      "installation",
+      "maintenance",
+      "disassembly",
+      "reassembly",
+      "troubleshooting"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/hydro-guard_200_series_warm_low_profile_operating_instructions_manual_12771.pdf",
+    "sha256": "2a88b7781ad1c65b1e01b392c99a185eda9006686b4b6b983808adcb0980a973",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "Hydro-Guard_300 Series Cold_Operating Instructions Manual_13091",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller Hydro-Guard_300 Series Cold_Operating Instructions Manual_13091",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 12,
+    "features": [
+      "installation",
+      "maintenance",
+      "disassembly",
+      "reassembly",
+      "repair",
+      "troubleshooting"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/hydro-guard_300_series_cold_operating_instructions_manual_13091.pdf",
+    "sha256": "ac5ec73177f40f95a5cc19f99fb26b94d42bae840d63e0be46145b154734a9ca",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "Hydro-Guard_600 Series_Operating Instructions Manual_12777",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller Hydro-Guard_600 Series_Operating Instructions Manual_12777",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 12,
+    "features": [
+      "installation",
+      "maintenance",
+      "disassembly",
+      "reassembly",
+      "troubleshooting"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/hydro-guard_600_series_operating_instructions_manual_12777.pdf",
+    "sha256": "2f21b5680e60546d929c95a32b8c9512de095435c96e2276524a14b9922de262",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "Hymax Grip® Restraint End Type Sizes 4\"-12\" for: A-2361 Resilient Wedge Gate Valve and Super Centurion® 250 Fire Hydrant (form 14454)",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller Hymax Grip® Restraint End Type Sizes 4\"-12\" for: A-2361 Resilient Wedge Gate Valve and Super Centurion® 250 Fire Hydrant (form 14454)",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 4,
+    "features": [
+      "installation",
+      "disassembly",
+      "torque"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/14454_mueller_rwgv_and_hydrant_with_grip_installation-guide.pdf",
+    "sha256": "77ac0bb22202ec2db799185ff8f28537afa8d82357e76207e924229eb5e046b5",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "Installation - Insta-tite® 2.0 Connections",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller Installation - Insta-tite® 2.0 Connections",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 2,
+    "features": [
+      "installation"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/mueller_insta-tite_2.0_installation_instructions_10174_v2_web_4_1.pdf",
+    "sha256": "a48bb9cf82c8084b811cd425eb67e40536b2ecfe3561f8ba131603722718dd07",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "Installation - M98 Dual Check Valve (form 12061 - rev 5/16)",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller Installation - M98 Dual Check Valve (form 12061 - rev 5/16)",
+    "category": "Check",
+    "document_type": "Needs review",
+    "pages": 2,
+    "features": [
+      "installation",
+      "disassembly",
+      "repair"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/12061InInsMue.pdf",
+    "sha256": "f64b8d3092a1cb742eac6f5c3abc26c9b5f0a34391aedfbfa3ddbe7135bf6442",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "Installation/Operation/Maintenance AWWA Swing Check Valve (form12534 - rev 2/16)",
+    "model_source": "Collector",
+    "original_title": "Lineseal Manual",
+    "display_title": "Mueller Installation/Operation/Maintenance AWWA Swing Check Valve (form12534 - rev 2/16)",
+    "category": "Check",
+    "document_type": "Needs review",
+    "pages": 12,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair",
+      "troubleshooting"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/12534SwingCheckManual216.pdf",
+    "sha256": "6ee279c62208c8158234ec96e9951b3f8de8fa65541b6d102f0225935e9c8d4c",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "Installation/Operation/Maintenance Resilient Wedge Gate Valves (form 10896 - rev 7/06)",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller Installation/Operation/Maintenance Resilient Wedge Gate Valves (form 10896 - rev 7/06)",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 2,
+    "features": [
+      "installation",
+      "repair"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/10896.pdf",
+    "sha256": "5f6116d593ebaf2d3106a65381a65688184109d71a6069ce8bbe80d4fb15a9c9",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "J™, H™, and HW™ Machines (form 8549 - rev 8/18)",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller J™, H™, and HW™ Machines (form 8549 - rev 8/18)",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 8,
+    "features": [
+      "operation",
+      "repair"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/8549-jhhwmanual.pdf",
+    "sha256": "93db644f13fb813a5c315cafa72761733a8c195fe3ceba214bd228d38cc6b7db",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "Modern Centurion® Fire Hydrant Operating Manual (form10642)",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller Modern Centurion® Fire Hydrant Operating Manual (form10642)",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 16,
+    "features": [
+      "maintenance"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/10642_-_revised-web.pdf",
+    "sha256": "d0f59fe89b331a9d4eeb27a38b8013fc62b3db4597354eb2e640b855e23c82d4",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "Mueller H-604 - Model - 6 - Operating Instructions ( Form 14818)",
+    "model_source": "Collector",
+    "original_title": "MUELLER H-604 - MODEL 6",
+    "display_title": "Mueller Mueller H-604 - Model - 6 - Operating Instructions ( Form 14818)",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 1,
+    "features": [
+      "operation",
+      "maintenance",
+      "torque"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/mueller_h-604_operating_instructions_water_14818.pdf",
+    "sha256": "43067bb0e6db712aaedde924d41d43a10a5c2886261768571be7f00316c9b8bf",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "Mueller ® EZ-TAP TM Drilling Machine-Operating Instructions (form 14511)",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller Mueller ® EZ-TAP TM Drilling Machine-Operating Instructions (form 14511)",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 8,
+    "features": [
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/mueller_ez-tap_operating_instructions_14511.pdf",
+    "sha256": "a6120b38944e05d59e86d29ef79383050d13dcb61e707b5d02acf8168b550515",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "Mueller® Super Centurion® 350 Fire Hydrant Operating Manual (form12860)",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller Mueller® Super Centurion® 350 Fire Hydrant Operating Manual (form12860)",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 16,
+    "features": [
+      "installation",
+      "maintenance",
+      "disassembly"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/12860centurion350man-web.pdf",
+    "sha256": "ac46acec94210bd7b37b360847212152bf8cd0965c54639e8131d67b3997c5ac",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "Mueller® Super Centurion® Fire Hydrant Operating Manual (form11929-rev 9/17)",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller Mueller® Super Centurion® Fire Hydrant Operating Manual (form11929-rev 9/17)",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 20,
+    "features": [
+      "installation",
+      "maintenance",
+      "disassembly"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/11929CentManFW_small.pdf",
+    "sha256": "6c1a8ee570373a6abfd398fbd5b972b222066e290f2a1430d535851c080d301c",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "Mueller® Super Centurion® Inserting Extension Screen (form10923 rev 9/17)",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller Mueller® Super Centurion® Inserting Extension Screen (form10923 rev 9/17)",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 16,
+    "features": [
+      "disassembly"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/10923InsertFHyManual.pdf",
+    "sha256": "8d41ddc56565dd605be01430fb8398d1209ff0519db2ddbce8b35818eda24cf0",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "PermaSeal Installation Instructions - H-2361 Resilient Wedge Gate Valve (4” - 12”) - form 14262",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller PermaSeal Installation Instructions - H-2361 Resilient Wedge Gate Valve (4” - 12”) - form 14262",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 16,
+    "features": [
+      "installation",
+      "operation"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/14262_insertion_valve_installation_manual-web.pdf",
+    "sha256": "75ff023ac4d7abec768403396e4688f52f20356286200d0a998530d32e10c481",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "Remote Pressure Monitoring System User Operation & Installation Manual_12942",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller Remote Pressure Monitoring System User Operation & Installation Manual_12942",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 20,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "repair",
+      "troubleshooting",
+      "parts list"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/12942_mueller_remote_pressure_monitor-web_1.pdf",
+    "sha256": "8b1bf7c51d4dda0a0f82593960cb450a7f6a9f07d6991969eb69d0c981f9f1dd",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "Sentryx software enabled Super Centurion Installation Instructions (form14286)",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller Sentryx software enabled Super Centurion Installation Instructions (form14286)",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 8,
+    "features": [
+      "installation",
+      "operation",
+      "disassembly"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/14286_sentryx_software_enabled_super_centurion_installation_instructions.pdf",
+    "sha256": "3f277e18c1daeb08e38490d51dec0955312447784343c646e43a30fcfe6bad70",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "TAG - 10\" - 24\" MJ Tapping Materials Installation Instructions (form 9033)",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller TAG - 10\" - 24\" MJ Tapping Materials Installation Instructions (form 9033)",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 3,
+    "features": [
+      "installation",
+      "operation",
+      "repair",
+      "torque"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/9033_mueller_mechnical_joints_product_tag-web.pdf",
+    "sha256": "57d9277b740f486ec6636adb3174b5ea186518bb36f3f9ac733610d8f41f8b8f",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "TAG - Installation Insta-Tite® Connections-(form10174)",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller TAG - Installation Insta-Tite® Connections-(form10174)",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 2,
+    "features": [
+      "installation"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/mueller_insta-tite_2.0_installation_instructions_10174_v2_web_5.pdf",
+    "sha256": "18b16fd07d5e70959fad18647985928a0b43261c112caad6bb2e14f3652881ea",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "TAG - Resilient Wedge Gate Valves Installation Preparation Checklist (form 11624)",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller TAG - Resilient Wedge Gate Valves Installation Preparation Checklist (form 11624)",
+    "category": "Isolation",
+    "document_type": "Needs review",
+    "pages": 3,
+    "features": [
+      "installation",
+      "operation"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/11624_mueller_product_tag-web.pdf",
+    "sha256": "3c7d5ea681931d552d397b473388182f2a8e3c4b6c7f30de0b6eaea88d6a17c6",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "TAG - Q-Line Compression Joint Installation Instructions (form12471 - rev 4/16)",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller TAG - Q-Line Compression Joint Installation Instructions (form12471 - rev 4/16)",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 1,
+    "features": [
+      "installation",
+      "operation"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/12471.pdf",
+    "sha256": "4e7352c4a4efb0fcc4f55cf74486480fa45cc31dcc00ac670f5ff34bf28caf26",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "SAMSON",
+    "model": "Centric Control and shut-off valve BR 11e",
+    "model_source": "Collector",
+    "original_title": "EB11e_EN-2411.indb",
+    "display_title": "SAMSON Centric Control and shut-off valve BR 11e",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 52,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair",
+      "torque"
+    ],
+    "url": "https://www.samsongroup.com/document/EB11e_EN.pdf",
+    "sha256": "83f695eb99b3fbf45f8413469e1174a635413feeabc420ebaaa0f178ec4186fe",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "SAMSON",
+    "model": "Control and shut-off valve BR 10a",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "SAMSON Control and shut-off valve BR 10a",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 64,
+    "features": [
+      "installation",
+      "operation"
+    ],
+    "url": "https://www.samsongroup.com/document/EB10a_EN.pdf",
+    "sha256": "7e1f6a7f9afe8422d42a8115b8b88ff1360e0bc02364433519c52e6f2065b128",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "SAMSON",
+    "model": "Control and shut-off valve BR 10e",
+    "model_source": "Collector",
+    "original_title": "EB10e_EN-2410.indb",
+    "display_title": "SAMSON Control and shut-off valve BR 10e",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 52,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair",
+      "torque"
+    ],
+    "url": "https://www.samsongroup.com/document/EB10e_EN.pdf",
+    "sha256": "28170de6b87bef95f2b0a0bffd6b82e1d093ebf1af37b09df7dc99d43bb08a26",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "SAMSON",
+    "model": "Control and shut-off valve BR 14b and BR 14c",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "SAMSON Control and shut-off valve BR 14b and BR 14c",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 68,
+    "features": [
+      "installation",
+      "operation"
+    ],
+    "url": "https://www.samsongroup.com/document/EB14b_EN.pdf",
+    "sha256": "e64b543b8eab5a789b84dabdff706bf34368929a2b8773a0c0411bb0866e3e4c",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "SAMSON",
+    "model": "Control and shut-off valve type BR 14t - LTR 43",
+    "model_source": "Collector",
+    "original_title": "EB14t_EN-2410.indb",
+    "display_title": "SAMSON Control and shut-off valve type BR 14t - LTR 43",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 56,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.samsongroup.com/document/EB14t_EN.pdf",
+    "sha256": "16d486db28130c60088fd25e9a7e7cbda766fe310612326e237549c31f2579c2",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "SAMSON",
+    "model": "Control valve BR 01a",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "SAMSON Control valve BR 01a",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 80,
+    "features": [
+      "installation",
+      "operation"
+    ],
+    "url": "https://www.samsongroup.com/document/EB01a_EN.pdf",
+    "sha256": "9659420bdeac049ecacb0687216ec3d8cce0f57c91c71e1cb6244e28f3d1c9f2",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "SAMSON",
+    "model": "Control valve BR 01b",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "SAMSON Control valve BR 01b",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 64,
+    "features": [
+      "installation",
+      "operation"
+    ],
+    "url": "https://www.samsongroup.com/document/EB01b_EN.pdf",
+    "sha256": "2075fa77de04204d5d7837c6c17e224323026c849737f861bc331d964e6fcb50",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "SAMSON",
+    "model": "FR",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "SAMSON FR",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 80,
+    "features": [
+      "installation"
+    ],
+    "url": "https://www.samsongroup.com/document/EB01a_FR.pdf",
+    "sha256": "8dadb7ceb358dbd022f96bfdc1d836690040df46f6080f129e8ddcdad1d3d24c",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "SAMSON",
+    "model": "FR",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "SAMSON FR",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 68,
+    "features": [
+      "installation"
+    ],
+    "url": "https://www.samsongroup.com/document/EB01b_FR.pdf",
+    "sha256": "1df4b44754e9df9939a8cf5b46625310ca52134eddc81dfc89c7ea5293124cac",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "SAMSON",
+    "model": "FR",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "SAMSON FR",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 60,
+    "features": [
+      "installation"
+    ],
+    "url": "https://www.samsongroup.com/document/EB06a_FR.pdf",
+    "sha256": "ee06d04cec7c90cad17312b65d7a5a59783ee24b292fc655c941c5911976994f",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "SAMSON",
+    "model": "FR",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "SAMSON FR",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 54,
+    "features": [
+      "installation"
+    ],
+    "url": "https://www.samsongroup.com/document/EB10e_FR.pdf",
+    "sha256": "4fd56414f1a2abd1424188da56c86e19c0216b70a781d579d3fe446dd1613803",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "SAMSON",
+    "model": "FR",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "SAMSON FR",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 72,
+    "features": [
+      "installation"
+    ],
+    "url": "https://www.samsongroup.com/document/EB14b_FR.pdf",
+    "sha256": "c306c855f3965c6ecad6f180e9233cf4607b53184b771b34a2f217ff57699c4a",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "SAMSON",
+    "model": "High-Performance Control and Shut-off Butterfly valve BR 14p - Type PSA",
+    "model_source": "Collector",
+    "original_title": "EB14p_EN-2411.indb",
+    "display_title": "SAMSON High-Performance Control and Shut-off Butterfly valve BR 14p - Type PSA",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 56,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.samsongroup.com/document/EB14p_EN.pdf",
+    "sha256": "8867b05cf7c713b59a55bd4db25de213d0bcae985934dc67b8a1a1f4b7632d42",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "SAMSON",
+    "model": "KMD 188 2/2 Way Diaphragm Valve",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "SAMSON KMD 188 2/2 Way Diaphragm Valve",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 48,
+    "features": [],
+    "url": "https://www.samsongroup.com/document/e188de_en.pdf",
+    "sha256": "f96fc50961a33397fa7f6394ebbd8129d053aece44b6116e5d1027308ac707e4",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "SAMSON",
+    "model": "KMD 190 2/2 Way Diaphragm Valve",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "SAMSON KMD 190 2/2 Way Diaphragm Valve",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 46,
+    "features": [],
+    "url": "https://www.samsongroup.com/document/e190de_en.pdf",
+    "sha256": "691b5943fda41c54f180df0c7d8fa87129f52c2a4fdf8f188a3e3d7328970c9c",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "SAMSON",
+    "model": "Micro-flow valve BR 06a",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "SAMSON Micro-flow valve BR 06a",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 60,
+    "features": [
+      "installation",
+      "operation"
+    ],
+    "url": "https://www.samsongroup.com/document/EB06a_EN.pdf",
+    "sha256": "df9a3a7b24630e11ebd8abf414dd517da397aad8e295f7620976eb57c88e527f",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "SAMSON",
+    "model": "Rotary Plug Valve Type 62.7",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "SAMSON Rotary Plug Valve Type 62.7",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 54,
+    "features": [
+      "operation"
+    ],
+    "url": "https://www.samsongroup.com/document/EB005.043en.pdf",
+    "sha256": "28e5f01b6b42870aaa5016162f00d03f3b08c495df5aed83ed836c3fb5548c52",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "SAMSON",
+    "model": "Safety Temperature Limiters (STL) with Type 2212 Safety Thermostat",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "SAMSON Safety Temperature Limiters (STL) with Type 2212 Safety Thermostat",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 24,
+    "features": [
+      "installation",
+      "operation"
+    ],
+    "url": "https://www.samsongroup.com/document/e20460en.pdf",
+    "sha256": "e492b929971f99cf25185dd289c3b527b0c49a0a53f622e7985b5b02507ad893",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "SAMSON",
+    "model": "Storage of VETEC products Rotary Plug Valves Series 62, 72, 73, 82 with Actuators e.g. Type R, M",
+    "model_source": "Collector",
+    "original_title": "Betriebsnorm",
+    "display_title": "SAMSON Storage of VETEC products Rotary Plug Valves Series 62, 72, 73, 82 with Actuators e.g. Type R, M",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 9,
+    "features": [
+      "operation"
+    ],
+    "url": "https://www.samsongroup.com/document/EB005.045en.pdf",
+    "sha256": "1d2f686783b6799a7343380916f6eb01c695366f6d772181cfc8da9cbdf8aefb",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "SAMSON",
+    "model": "Type 2 N and Type 2 NI Strainers",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "SAMSON Type 2 N and Type 2 NI Strainers",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 36,
+    "features": [
+      "installation",
+      "operation"
+    ],
+    "url": "https://www.samsongroup.com/document/e10150en.pdf",
+    "sha256": "c752fa137bb7eac0bdbb56471af892bb8c48e8740cef6b1da3978beea42f740e",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "SAMSON",
+    "model": "Type 2213 Safety Temperature Monitor (STM)",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "SAMSON Type 2213 Safety Temperature Monitor (STM)",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 40,
+    "features": [
+      "installation",
+      "operation"
+    ],
+    "url": "https://www.samsongroup.com/document/e20430en.pdf",
+    "sha256": "17c2eae0a69ba8000e042e151c07c5992c4b723bf87271d04c7d481e7b36a2dc",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "SAMSON",
+    "model": "Type 2601 (Type 1 N · Type 1 NI) Strainer",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "SAMSON Type 2601 (Type 1 N · Type 1 NI) Strainer",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 28,
+    "features": [
+      "repair"
+    ],
+    "url": "https://www.samsongroup.com/document/e10100en.pdf",
+    "sha256": "c541508e1e66428712e3003d3901502e38043fe5e807eba691234340da899038",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "SAMSON",
+    "model": "Valve Series 72, 73, 82 in combination with actuator Type MD",
+    "model_source": "Collector",
+    "original_title": "Betriebsnorm",
+    "display_title": "SAMSON Valve Series 72, 73, 82 in combination with actuator Type MD",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 9,
+    "features": [
+      "installation",
+      "operation"
+    ],
+    "url": "https://www.samsongroup.com/document/EB005.032en.pdf",
+    "sha256": "cfe50d7dda7e6e9087e4e2a62d83934c73cc6ea439f2c0d0fc10faf2b6651b45",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "SAMSON",
+    "model": "Valve Series 72, 73, 82 in combination with actuator Type MZ",
+    "model_source": "Collector",
+    "original_title": "Betriebsnorm",
+    "display_title": "SAMSON Valve Series 72, 73, 82 in combination with actuator Type MZ",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 10,
+    "features": [
+      "installation",
+      "operation"
+    ],
+    "url": "https://www.samsongroup.com/document/EB005.031en.pdf",
+    "sha256": "f2ce89206187af07fa99406113ca49ea8ceb3330da4fb74a1130e575d5b210c2",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "SAMSON",
+    "model": "Valve Series 82, 72, 73",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "SAMSON Valve Series 82, 72, 73",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 61,
+    "features": [
+      "operation"
+    ],
+    "url": "https://www.samsongroup.com/document/EB005.022en.pdf",
+    "sha256": "4ea2e091d5b82dc6abf83ba76d15aa657cc57500913f45779d51b17fe5c39ccc",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "SAMSON",
+    "model": "Valve Series 82, 72, 73",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "SAMSON Valve Series 82, 72, 73",
+    "category": "Actuator",
+    "document_type": "Needs review",
+    "pages": 57,
+    "features": [
+      "operation"
+    ],
+    "url": "https://www.samsongroup.com/document/EB005.035en.pdf",
+    "sha256": "6f72d5f2653637d95a0dc1ff8f5621f6bd919028121b34f3b5f3998687dc318f",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Valmet",
+    "model": "Download the Flow control manual This content is also available in PDF format.",
+    "model_source": "Collector",
+    "original_title": "Flow control manual",
+    "display_title": "Valmet Download the Flow control manual This content is also available in PDF format.",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 170,
+    "features": [
+      "torque"
+    ],
+    "url": "https://www.valmet.com/globalassets/sharepoint/imported/flowcontrol_manual.pdf",
+    "sha256": "f8eaaa16b85d17a32268439da67da1abe3c588faa58faf84533a5c8722e383e2",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "ValvTechnologies",
+    "model": "Download PDF",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "ValvTechnologies Download PDF",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 1,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.valv.com/wp-content/uploads/ValvTechnologies-Standard-Warranty_2022.pdf",
+    "sha256": "d646bffa5c4ab6da0f4713d0d0ff4c85aacccf43fe488960f667d17d05b9b913",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "ValvTechnologies",
+    "model": "Download PDF",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "ValvTechnologies Download PDF",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 2,
+    "features": [],
+    "url": "https://www.valv.com/wp-content/uploads/ValvTechnologies-Standard-Terms-and-Conditions_2022.pdf",
+    "sha256": "6d32506553ce32912a202001af6bdd446313d70794bdb2653f9be5fd2a30eb04",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "ValvTechnologies",
+    "model": "Download PDF",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "ValvTechnologies Download PDF",
+    "category": "Unclassified",
+    "document_type": "Needs review",
+    "pages": 1,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.valv.com/wp-content/uploads/ValvTechnologies-Power-Warranty_2022.pdf",
+    "sha256": "81055a114755a95386ec7fe5870faa765b91db3c95744f5f44d23b888ecf1b3e",
+    "status": "Pending human verification"
+  }
+]

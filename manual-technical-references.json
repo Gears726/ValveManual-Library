@@ -1,0 +1,85 @@
+[
+  {
+    "manufacturer": "Bray",
+    "model": "SERIES 01",
+    "model_source": "Extracted from document",
+    "original_title": "TSM Bray Ball Valve Triad",
+    "display_title": "Bray SERIES 01",
+    "category": "Actuator",
+    "document_type": "Technical reference",
+    "pages": 14,
+    "features": [
+      "operation",
+      "torque"
+    ],
+    "url": "https://www.bray.com/docs/default-source/manuals-guides/technical-manuals/en_tsm-1025_manual-ops.pdf?sfvrsn=9c8a37a4_5",
+    "sha256": "f588599e4e14a0c0ad40abc72b9760a94bb5c8818f3bfce46f0be06b899b7583",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Bray",
+    "model": "SERIES 943/953",
+    "model_source": "Extracted from document",
+    "original_title": "",
+    "display_title": "Bray SERIES 943/953",
+    "category": "Isolation",
+    "document_type": "Technical reference",
+    "pages": 20,
+    "features": [
+      "parts list"
+    ],
+    "url": "https://www.bray.com/docs/default-source/manuals-guides/technical-manuals/en-tsm-kgv-943-953.pdf?sfvrsn=ffd462f7_14",
+    "sha256": "c9d3eba4275e30886755e2e4ec80a94a51e436d35aaffa384d182b1091432601",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Bray",
+    "model": "Series 1B Trunnion Mounted Ball Valve",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Bray Series 1B Trunnion Mounted Ball Valve",
+    "category": "Isolation",
+    "document_type": "Technical reference",
+    "pages": 9,
+    "features": [
+      "installation"
+    ],
+    "url": "https://www.bray.com/docs/default-source/manuals-guides/safety-manuals/en_sm_series-1b-tmbv.pdf",
+    "sha256": "701f741482b9a776dcef3e2debb489b3e8bd96278391045d1e1c8f213b81bb91",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Bray",
+    "model": "Series 70 Electric Actuators",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Bray Series 70 Electric Actuators",
+    "category": "Actuator",
+    "document_type": "Technical reference",
+    "pages": 21,
+    "features": [
+      "maintenance",
+      "torque"
+    ],
+    "url": "https://www.bray.com/docs/default-source/manuals-guides/technical-manuals/en-br-tsm-s70-electric-actuator.pdf",
+    "sha256": "4ec8c8d5e57cddf2234c90670d17ba221f4bf1c58dda8578bd706873e0e65b93",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Bray",
+    "model": "Unknown",
+    "model_source": "Unresolved",
+    "original_title": "",
+    "display_title": "Bray Unknown",
+    "category": "Actuator",
+    "document_type": "Technical reference",
+    "pages": 8,
+    "features": [
+      "maintenance",
+      "torque"
+    ],
+    "url": "https://www.bray.com/docs/default-source/brochures/product-brochures/f-2300-en-triad-web.pdf?sfvrsn=daf6f6f8_25",
+    "sha256": "7635c4c45f114e6b4475f78bc6525d63d4f725cf4d25c32312101a56d06e5418",
+    "status": "Pending human verification"
+  }
+]

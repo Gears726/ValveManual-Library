@@ -1,0 +1,385 @@
+[
+  {
+    "manufacturer": "Bray",
+    "model": "Bray/Rite® Dual Door Wafer Type Check Valves",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Bray Bray/Rite® Dual Door Wafer Type Check Valves",
+    "category": "Check",
+    "document_type": "Potential IOM",
+    "pages": 25,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "reassembly",
+      "repair",
+      "troubleshooting"
+    ],
+    "url": "https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/en_iom_ddcv.pdf",
+    "sha256": "2e51c5b9041e6891013ddb5289aaf7535ae50f579eaab5f093f552e34d982fd0",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Bray",
+    "model": "Flow-Tek® Three Piece Ball Valves Series 5000/6000",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Bray Flow-Tek® Three Piece Ball Valves Series 5000/6000",
+    "category": "Isolation",
+    "document_type": "Potential IOM",
+    "pages": 5,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "torque"
+    ],
+    "url": "https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/5k-6k-iom.pdf",
+    "sha256": "2720c3e12c98704889cb6d4e53441dd80bb96578ca69811415b21d1dc2814665",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Bray",
+    "model": "Linear Position Sensor Series KCA",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Bray Linear Position Sensor Series KCA",
+    "category": "Positioner / Instrumentation",
+    "document_type": "Potential IOM",
+    "pages": 22,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair",
+      "calibration"
+    ],
+    "url": "https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/en_iom_kca-linear-position-sensor.pdf",
+    "sha256": "97c8338d64d45ca2ade29e084d5072062f5d6b1cadf70ba90a1b9a999329ffec",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Bray",
+    "model": "Manual Operators Series 05",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Bray Manual Operators Series 05",
+    "category": "Actuator",
+    "document_type": "Potential IOM",
+    "pages": 3,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/manual-operators-series-05-om-en-us.pdf",
+    "sha256": "f3a71624e5b0a2c454154d17601b94f5be8cdadf416f04252f01e866da0257c2",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Bray",
+    "model": "Multi-port Ball Valves Series MPC, MPT, MPS, MPB 130/230/240",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Bray Multi-port Ball Valves Series MPC, MPT, MPS, MPB 130/230/240",
+    "category": "Isolation",
+    "document_type": "Potential IOM",
+    "pages": 5,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "torque"
+    ],
+    "url": "https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/multiport-ball-valves-mpt-om-en-us.pdf",
+    "sha256": "496c91a3627625c45c78d9132f9a44ff9637d4a95c2d9b6b13e9e738929f8e73",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Bray",
+    "model": "Severe Service Ball Valves Series M4",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Bray Severe Service Ball Valves Series M4",
+    "category": "Isolation",
+    "document_type": "Potential IOM",
+    "pages": 27,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair",
+      "parts list"
+    ],
+    "url": "https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/en-iom-2806-m4-severe-service.pdf",
+    "sha256": "616d45c073a6cf7f580b00676d25afd342bb957fa7d3d582dcac2e1bec33f94c",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Bray",
+    "model": "Threaded Ball Valves Series S85",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Bray Threaded Ball Valves Series S85",
+    "category": "Isolation",
+    "document_type": "Potential IOM",
+    "pages": 3,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "reassembly",
+      "torque"
+    ],
+    "url": "https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/threaded-ball-valves-s85-om-en-us.pdf",
+    "sha256": "0cc4ff2ea837adf285f90c1da6489f7329f68511abeb2b7e26e6fef7f0d25ac0",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Bray",
+    "model": "Triple Offset Butterfly Valve Tri Lok®-Cx",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Bray Triple Offset Butterfly Valve Tri Lok®-Cx",
+    "category": "Isolation",
+    "document_type": "Potential IOM",
+    "pages": 23,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance"
+    ],
+    "url": "https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/en_eu_iom_trilok_cx.pdf",
+    "sha256": "625afb4cd1771ca2e5c2e0cdd11ba98785b2c638ebde127c7e781d8d0fdc82de",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Bray",
+    "model": "Triple Offset Cryogenic Butterfly Valve Tri Lok®",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Bray Triple Offset Cryogenic Butterfly Valve Tri Lok®",
+    "category": "Isolation",
+    "document_type": "Potential IOM",
+    "pages": 17,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "torque"
+    ],
+    "url": "https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/iom_trilok-cryogenic.pdf",
+    "sha256": "4db6e58f23300e9059fafc6ed3c8182c9b5c68936c4086caa70b0387a5409b29",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": " ",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Potential IOM",
+    "pages": 10,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "repair",
+      "torque"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DP00226.pdf",
+    "sha256": "1bdb2853ebcae4ec3057b44d6e9e99705d130762b6f35d0d9263425a255ede73",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "Microsoft Word - DP00129_Cover.doc",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Unclassified",
+    "document_type": "Potential IOM",
+    "pages": 5,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "torque"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DP00129.pdf",
+    "sha256": "4b2e15d152fd73041994f5776275dbec3f24bcd247a695ae7dd458a4c2c723c8",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "PAMANUAL.PDF",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Potential IOM",
+    "pages": 10,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DP00263.pdf",
+    "sha256": "e526ff03858a69db8b15fb0152efd1dc4c88a725c0fe27ca94fbd7c036cd3a34",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "PAMANUAL.PDF",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Potential IOM",
+    "pages": 10,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DP11004.pdf",
+    "sha256": "f56e25d659c2b17c971d1dc6a397f29e966b974fee52d2cb338bf286c3dcb48c",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "DeZURIK",
+    "model": "Download Instruction Manual",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "DeZURIK Download Instruction Manual",
+    "category": "Actuator",
+    "document_type": "Potential IOM",
+    "pages": 12,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair",
+      "torque"
+    ],
+    "url": "https://www.dezurik.com/wp-content/uploads/2024/10/DP11006.pdf",
+    "sha256": "9010a9a88d5d223800b280e7d80ca08de023da78c4fbd63ca1361acfe02129c1",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "Hydro-Guard_100 Series Warm_Operating Instructions Manual_12769",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller Hydro-Guard_100 Series Warm_Operating Instructions Manual_12769",
+    "category": "Unclassified",
+    "document_type": "Potential IOM",
+    "pages": 12,
+    "features": [
+      "installation",
+      "operation",
+      "maintenance",
+      "disassembly",
+      "troubleshooting"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/hydro-guard_100_series_warm_operating_instructions_manual_12769.pdf",
+    "sha256": "f81db3cf4cb2b075098621f2a466c149f4b4d0a79c0f10e362146d690c23fba7",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "Hydro-Guard_300 Series Warm_Operating Instructions Manual_13827",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller Hydro-Guard_300 Series Warm_Operating Instructions Manual_13827",
+    "category": "Unclassified",
+    "document_type": "Potential IOM",
+    "pages": 8,
+    "features": [
+      "installation",
+      "maintenance",
+      "disassembly",
+      "troubleshooting"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/hydro-guard_300_series_warm_operating_instructions_manual_13827.pdf",
+    "sha256": "6abb9c9f23b8cb1d1b952c3dd44530a329c2ae6683e2ddc2cff6c23005761616",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "Hydro-Guard® Remote Pressure Monitoring Wet Barrel Fire Hydrant Installation Manual_14048",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller Hydro-Guard® Remote Pressure Monitoring Wet Barrel Fire Hydrant Installation Manual_14048",
+    "category": "Unclassified",
+    "document_type": "Potential IOM",
+    "pages": 1,
+    "features": [
+      "installation"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/14048_hgwetbarrelinins_web_1_1.pdf",
+    "sha256": "77517571a0489e1cf2b905f44d6c182ac5b3af44e2efffd5958b3157b4822fb8",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "Parts & Repair 3\"-20\" Lineseal ® III & XPII, 3\"-4\" XP Valves (form 11987 - rev 02/16)",
+    "model_source": "Collector",
+    "original_title": "Lineseal Manual",
+    "display_title": "Mueller Parts & Repair 3\"-20\" Lineseal ® III & XPII, 3\"-4\" XP Valves (form 11987 - rev 02/16)",
+    "category": "Isolation",
+    "document_type": "Potential IOM",
+    "pages": 1,
+    "features": [
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/11987LinesealManualpg10.pdf",
+    "sha256": "fab1c9854bc36d6ab83f8ed47dfb07306e72d72eb2110efb8b31851b4edffcfc",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "Mueller",
+    "model": "Remote Pressure Monitoring Value Box and Bracket Installation_12971",
+    "model_source": "Collector",
+    "original_title": "",
+    "display_title": "Mueller Remote Pressure Monitoring Value Box and Bracket Installation_12971",
+    "category": "Unclassified",
+    "document_type": "Potential IOM",
+    "pages": 4,
+    "features": [
+      "installation",
+      "operation"
+    ],
+    "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/12971_hydro-guard-flyer-remote_pressure_monitoring-web_1.pdf",
+    "sha256": "e229dc523756820c6374fec01741821311c6395138d902715394260ad61482b5",
+    "status": "Pending human verification"
+  },
+  {
+    "manufacturer": "SAMSON",
+    "model": "Pneumatic Actuator Type R",
+    "model_source": "Collector",
+    "original_title": "Company Standard",
+    "display_title": "SAMSON Pneumatic Actuator Type R",
+    "category": "Actuator",
+    "document_type": "Potential IOM",
+    "pages": 15,
+    "features": [
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "url": "https://www.samsongroup.com/document/EB019.075en.pdf",
+    "sha256": "f1adcecfb1d1c6660c56a6e4828089b58f6127bc5d8e7ca05dc8718276a022b3",
+    "status": "Pending human verification"
+  }
+]
