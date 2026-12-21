@@ -1,4 +1,4 @@
-name: Collect Valve Manuals V2
+name: Collect Valve Manuals V3
 
 on:
   workflow_dispatch:
@@ -8,10 +8,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: valve-manual-collector
+  cancel-in-progress: false
+
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
 
     steps:
       - uses: actions/checkout@v4
@@ -23,14 +27,15 @@ jobs:
       - name: Install dependencies
         run: pip install requests beautifulsoup4 pypdf
 
-      - name: Discover and inspect manuals
+      - name: Discover technical manuals
         run: |
           python <<'PY'
           import json
-          import requests
           import re
           import time
           import io
+          import hashlib
+          import requests
           from pathlib import Path
           from bs4 import BeautifulSoup
           from pypdf import PdfReader
@@ -38,28 +43,26 @@ jobs:
           from urllib.robotparser import RobotFileParser
 
           sources = {
+              "Valmet": "https://www.valmet-imo.com/",
+              "Neles": "https://www.valmet.com/",
               "Bray": "https://www.bray.com/",
               "DeZURIK": "https://www.dezurik.com/",
               "Rotork": "https://www.rotork.com/",
               "AUMA": "https://www.auma.com/",
               "Velan": "https://www.velan.com/",
-              "Valmet": "https://www.valmet.com/",
-              "Valmet IMO": "https://www.valmet-imo.com/","Flowserve": "https://www.flowserve.com/",
+              "Flowserve": "https://www.flowserve.com/",
               "Emerson": "https://www.emerson.com/",
               "KITZ": "https://www.kitz.com/",
               "AVK": "https://www.avkvalves.com/",
               "Crane": "https://www.cranecpe.com/",
               "NIBCO": "https://www.nibco.com/",
-              "Worcester": "https://www.flowserve.com/",
-              "Bettis": "https://www.emerson.com/",
-              "Fisher": "https://www.emerson.com/",
               "SAMSON": "https://www.samsongroup.com/",
               "BERMAD": "https://www.bermad.com/",
               "Cla-Val": "https://www.cla-val.com/",
               "ValvTechnologies": "https://www.valv.com/",
               "Habonim": "https://habonim.com/",
               "GEMU": "https://www.gemu-group.com/",
-              "Bürkert": "https://www.burkert.com/",
+              "Burkert": "https://www.burkert.com/",
               "Mueller": "https://www.muellercompany.com/",
               "Victaulic": "https://www.victaulic.com/"
           }
@@ -67,6 +70,11 @@ jobs:
           def load(name):
               p = Path(name)
               return json.loads(p.read_text()) if p.exists() else []
+
+          def save(name, data):
+              Path(name).write_text(
+                  json.dumps(data, indent=2, ensure_ascii=False)
+              )
 
           existing = load("manuals.json")
           candidates = load("manual-candidates.json")
@@ -90,48 +98,87 @@ jobs:
           session = requests.Session()
           agent = "ValveManualLibraryBot"
           session.headers["User-Agent"] = agent
-
-          robots_cache = {}
+          robots = {}
 
           def allowed(url):
               p = urlparse(url)
               if p.scheme != "https":
                   return False
               root = p.scheme + "://" + p.netloc
-              if root not in robots_cache:
-                  rp = RobotFileParser(
-                      root + "/robots.txt"
-                  )
+
+              if root not in robots:
+                  rp = RobotFileParser(root + "/robots.txt")
                   try:
-                      response = session.get(
-                          rp.url, timeout=10
-                      )
+                      response = session.get(rp.url, timeout=10)
                       if response.status_code == 404:
                           rp.parse([])
                       elif response.ok:
                           rp.parse(response.text.splitlines())
                       else:
                           return False
-                      robots_cache[root] = rp
+                      robots[root] = rp
                   except Exception:
                       return False
-              return robots_cache[root].can_fetch(
-                  agent, url
-              )
+
+              return robots[root].can_fetch(agent, url)
 
           keywords = re.compile(
-              r"manual|iom|i&o|installation|maintenance|"
-              r"instruction|download|literature|"
-              r"resource|document|support|technical",
+              r"manual|iom|imo|installation|operation|"
+              r"maintenance|repair|service|instruction|"
+              r"overhaul|assembly|disassembly|reassembly|"
+              r"spare.parts|parts.list|exploded|"
+              r"troubleshoot|calibration|adjustment|torque|"
+              r"bulletin|download|resource|document|"
+              r"support|technical|literature|"
+              r"jamesbury|neles|metso|valve|actuator|positioner",
               re.I
           )
 
+          reject = re.compile(
+              r"brochure|certificate|declaration.of.conformity|"
+              r"press.release|privacy.policy|annual.report|"
+              r"sales.catalog|product.catalog",
+              re.I
+          )
+
+          def trusted_host(host, root_host):
+              host = (host or "").removeprefix("www.")
+              root_host = (root_host or "").removeprefix("www.")
+
+              if host == root_host or host.endswith("." + root_host):
+                  return True
+
+              if root_host in ("valmet.com", "valmet-imo.com"):
+                  return any(
+                      host == d or host.endswith("." + d)
+                      for d in (
+                          "valmet.com",
+                          "valmet-imo.com",
+                          "neles.com",
+                          "metso.com"
+                      )
+                  )
+
+              return False
+
+          def identify_brand(default, text):
+              if default in ("Valmet", "Neles"):
+                  for brand in ("Jamesbury", "Neles", "Metso"):
+                      if re.search(r"\b" + brand + r"\b", text, re.I):
+                          return brand
+              return default
+
+          start_count = len(discovered)
+
           for brand, root in sources.items():
+              print("Searching:", brand)
               queue = [root]
               visited = set()
               host = urlparse(root).hostname
+              limit = 80 if brand in ("Valmet", "Neles") else 25
+              before = len(discovered)
 
-              while queue and len(visited) < 12:
+              while queue and len(visited) < limit:
                   page = queue.pop(0)
 
                   if page in visited:
@@ -143,73 +190,104 @@ jobs:
                       continue
 
                   try:
-                      time.sleep(2)
-                      response = session.get(
-                          page, timeout=12
-                      )
+                      time.sleep(1)
+                      response = session.get(page, timeout=12)
                       response.raise_for_status()
 
                       soup = BeautifulSoup(
                           response.text, "html.parser"
                       )
 
-                      for link in soup.find_all(
-                          "a", href=True
-                      ):
+                      for link in soup.find_all("a", href=True):
                           url = urljoin(
                               response.url, link["href"]
                           ).split("#")[0]
 
-                          label = link.get_text(
-                              " ", strip=True
-                          )
-
+                          label = link.get_text(" ", strip=True)
                           p = urlparse(url)
 
                           if p.scheme != "https":
                               continue
 
+                          if not trusted_host(p.hostname, host):
+                              continue
+
+                          combined = label + " " + url
+
                           if p.path.lower().endswith(".pdf"):
+                              if reject.search(combined):
+                                  continue
+
                               if (
-                                  p.hostname == host
-                                  and keywords.search(label + url)
-                                  and url not in known
-                                  and url not in discovered
+                                  keywords.search(combined)
+                                  or brand == "Valmet"
                               ):
-                                  discovered[url] = [
-                                      brand,
-                                      label or "Unknown model",
-                                      "Pending review",
-                                      "Unverified IOM",
-                                      url
-                                  ]
-                                  print("Discovered:", url)
+                                  if url not in known and url not in discovered:
+                                      maker = identify_brand(brand, combined)
+
+                                      discovered[url] = [
+                                          maker,
+                                          label or Path(p.path).stem,
+                                          "Pending review",
+                                          "Unverified technical manual",
+                                          url
+                                      ]
 
                           elif (
-                              p.hostname == host
-                              and keywords.search(label + url)
-                              and url not in visited
-                              and url not in queue
+                              keywords.search(combined)
+                              or brand == "Valmet"
                           ):
-                              queue.append(url)
+                              if url not in visited and url not in queue:
+                                  queue.append(url)
 
                   except Exception as error:
                       print("Crawl error:", brand, error)
 
-          Path("manual-candidates.json").write_text(
-              json.dumps(
-                  list(discovered.values()),
-                  indent=2
+              print(
+                  brand,
+                  "new candidates:",
+                  len(discovered) - before
+              )
+
+          save(
+              "manual-candidates.json",
+              list(discovered.values())
+          )
+
+          document_types = {
+              "Maintenance manual": r"maintenance|servicing",
+              "Repair manual": r"repair|overhaul",
+              "Installation manual": r"installation|mounting",
+              "Operation manual": r"operation|operating instructions",
+              "Instruction manual": r"instruction manual",
+              "Parts manual": r"spare parts|parts list|exploded view",
+              "Assembly manual": r"assembly|disassembly|reassembly",
+              "Troubleshooting guide": r"troubleshooting|fault finding",
+              "Calibration manual": r"calibration|commissioning",
+              "Torque reference": r"torque specifications|torque table",
+              "Service bulletin": r"service bulletin"
+          }
+
+          technical = {}
+          checked = 0
+
+          ordered = sorted(
+              discovered.items(),
+              key=lambda item: item[1][0] not in (
+                  "Jamesbury", "Neles", "Metso", "Valmet"
               )
           )
 
-          checked = 0
-
-          for url, row in discovered.items():
-              if url in known or url in results:
+          for url, row in ordered:
+              if url in known:
                   continue
 
-              if checked >= 80:
+              old = results.get(url, {})
+
+              if old.get("document_types"):
+                  continue
+
+              if checked >= 200:
                   break
 
               if not allowed(url):
@@ -218,68 +296,64 @@ jobs:
               checked += 1
 
               try:
-                  time.sleep(2)
+                  time.sleep(1)
 
                   with session.get(
                       url, timeout=20, stream=True
                   ) as response:
                       response.raise_for_status()
-
                       data = bytearray()
 
                       for chunk in response.iter_content(65536):
                           data.extend(chunk)
-                          if len(data) > 20000000:
+                          if len(data) > 30000000:
                               raise ValueError("PDF too large")
 
                   if not data.startswith(b"%PDF"):
-                      raise ValueError("Not a PDF")
+                      continue
 
                   pdf = PdfReader(io.BytesIO(data))
 
                   text = "\n".join(
                       page.extract_text() or ""
-                      for page in pdf.pages[:5]
+                      for page in pdf.pages[:8]
                   )
-
-                  lower = text.lower()
-
-                  signals = [
-                      "installation",
-                      "operation",
-                      "maintenance",
-                      "disassembly",
-                      "assembly",
-                      "troubleshooting",
-                      "instruction manual",
-                      "operating instructions"
-                  ]
-
-                  matches = [
-                      word for word in signals
-                      if word in lower
-                  ]
-
-                  reject = re.search(
-                      r"declaration of conformity|"
-                      r"certificate of compliance|"
-                      r"sales brochure|"
-                      r"product catalog",
-                      lower[:1500]
-                  )
-
-                  if len(text.strip()) < 100:
-                      status = "Needs OCR"
-                  elif reject:
-                      status = "Possible non-IOM"
-                  elif len(matches) >= 3:
-                      status = "Likely IOM"
-                  else:
-                      status = "Needs review"
 
                   title = ""
                   if pdf.metadata:
                       title = pdf.metadata.title or ""
+
+                  lower = text.lower()
+
+                  types = [
+                      name
+                      for name, pattern in document_types.items()
+                      if re.search(pattern, lower, re.I)
+                  ]
+
+                  signals = [
+                      word for word in (
+                          "installation", "operation",
+                          "maintenance", "repair",
+                          "assembly", "disassembly",
+                          "troubleshooting", "calibration",
+                          "instruction manual"
+                      )
+                      if word in lower
+                  ]
+
+                  if len(text.strip()) < 100:
+                      status = "Needs OCR"
+                  elif reject.search(title + " " + text[:1000]):
+                      status = "Possible non-manual"
+                  elif len(types) >= 1:
+                      status = "Potential technical manual"
+                  else:
+                      status = "Needs review"
+
+                  maker = identify_brand(
+                      row[0], title + " " + text[:2000]
+                  )
 
                   models = re.findall(
                       r"(?:series|model|type)\s+"
@@ -289,50 +363,77 @@ jobs:
                   )
 
                   results[url] = {
-                      "manufacturer": row[0],
+                      "manufacturer": maker,
+                      "candidate_model": row[1],
                       "title": title or row[1],
-                      "possible_models": list(
-                          dict.fromkeys(models)
-                      )[:15],
+                      "possible_models": list(dict.fromkeys(models))[:15],
                       "pages": len(pdf.pages),
+                      "keywords": signals,
+                      "matched_terms": signals,
+                      "document_types": types,
                       "status": status,
-                      "matched_terms": matches,
+                      "sha256": hashlib.sha256(data).hexdigest(),
+                      "text_excerpt": text[:5000],
                       "url": url
                   }
 
-                  print(status, row[0], title, url)
+                  print(status, maker, row[1])
 
               except Exception as error:
-                  print("PDF inspection error:", url, error)
+                  print("PDF error:", url, error)
 
-          Path("manual-review.json").write_text(
-              json.dumps(
-                  list(results.values()),
-                  indent=2,
-                  ensure_ascii=False
-              )
-          )
+          for url, record in results.items():
+              if record.get("status") == "Potential technical manual":
+                  technical[url] = record
 
-          likely = [
+          likely_ioms = [
               r for r in results.values()
-              if r["status"] == "Likely IOM"
+              if r.get("status") == "Likely IOM"
+              or (
+                  r.get("status") == "Potential technical manual"
+                  and all(
+                      term in r.get("matched_terms", [])
+                      for term in (
+                          "installation",
+                          "operation",
+                          "maintenance"
+                      )
+                  )
+              )
           ]
 
-          Path("likely-ioms.json").write_text(
-              json.dumps(likely, indent=2)
-          )
+          save("manual-review.json", list(results.values()))
+          save("likely-ioms.json", likely_ioms)
+          save("technical-manual-candidates.json", list(technical.values()))
 
+          print("==============================")
           print("Total candidates:", len(discovered))
-          print("Inspected documents:", len(results))
-          print("Likely IOMs:", len(likely))
+          print("New candidates:", len(discovered) - start_count)
+          print("Inspected this run:", checked)
+          print("Potential technical manuals:", len(technical))
+          print("Likely IOMs:", len(likely_ioms))
+          print("Existing library preserved:", len(existing))
+
+          for brand in ("Jamesbury", "Neles", "Metso", "Valmet"):
+              count = sum(
+                  1 for r in results.values()
+                  if r.get("manufacturer") == brand
+              )
+              print(brand, "review records:", count)
+
           PY
 
       - name: Save collection results
         run: |
           git config user.name "ValveManual Bot"
           git config user.email "actions@users.noreply.github.com"
-          git add manual-candidates.json manual-review.json likely-ioms.json
+
+          git add manual-candidates.json
+          git add manual-review.json
+          git add likely-ioms.json
+          git add technical-manual-candidates.json
+
           if ! git diff --cached --quiet; then
-            git commit -m "Update valve manual collection V2"
+            git commit -m "Update valve manual collection V3"
             git push
           fi
