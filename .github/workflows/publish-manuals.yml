@@ -1,0 +1,81 @@
+name: Publish Valve Manuals
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: [Collect Valve Manuals V4]
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: write
+concurrency:
+  group: valve-manual-collector
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Publish automatically classified manuals
+        run: |
+          python <<'PY'
+          import json, re
+          from pathlib import Path
+          from urllib.parse import urlsplit, urlunsplit, unquote
+          def load(name):
+              data = json.loads(Path(name).read_text())
+              if not isinstance(data, list):
+                  raise ValueError(name + ' must contain an array')
+              return data
+          def canonical(url):
+              p = urlsplit(url)
+              return urlunsplit((p.scheme.lower(), p.netloc.lower(), p.path, '', '')) if p.path.lower().endswith('.pdf') else url.split('#')[0]
+          library = load('manuals.json')
+          if any(not isinstance(r, list) or len(r) != 5 for r in library):
+              raise ValueError('Unexpected app library format; no changes made')
+          records = load('technical-manual-candidates.json')
+          seen = {canonical(r[4]) for r in library}
+          hashes = {r.get('sha256') for r in records if canonical(r.get('url','')) in seen and r.get('sha256')}
+          original = len(library)
+          rejected = 0
+          for r in records:
+              url = r.get('url','')
+              p = urlsplit(url)
+              title = str(r.get('title','')).strip()
+              model = str(r.get('candidate_model','')).strip()
+              maker = str(r.get('manufacturer','')).strip()
+              excerpt = str(r.get('text_excerpt',''))
+              terms = set(r.get('matched_terms',[]))
+              digest = r.get('sha256')
+              if canonical(url) in seen or (digest and digest in hashes):
+                  continue
+              label = title + ' ' + model + ' ' + unquote(p.path)
+              if (r.get('status') != 'Potential technical manual' or p.scheme != 'https' or not p.hostname or not maker or not digest or re.search(r'brochure|catalogue|catalog\b|roadshow|annual.report|factsheet|presentation|sales.manual|suggested.specification|certificate|datasheet|data.sheet', label, re.I) or not re.search(r'valve|actuator|positioner|damper', label+' '+excerpt[:2500], re.I) or not re.search(r'instructions?|\biom\b|\bimo\b|maintenance manual|repair manual|service manual|operating manual|installation manual', label+' '+excerpt[:1800], re.I) or not (terms & {'maintenance','repair','installation','operation','disassembly','calibration','troubleshooting'})):
+                  rejected += 1
+                  continue
+              if model.lower() in ('download','pdf','manual','read more',''):
+                  model = title if title.lower() not in ('download','pdf','manual','') else unquote(Path(p.path).stem)
+              if not model:
+                  rejected += 1
+                  continue
+              evidence = label+' '+excerpt[:1200]
+              category = 'Positioner' if re.search(r'positioner|digital valve controller', evidence,re.I) else 'Actuator' if re.search(r'actuator|gear operator',label,re.I) else 'Check' if re.search(r'check valve',evidence,re.I) else 'Control' if re.search(r'control valve',evidence,re.I) else 'Isolation' if re.search(r'ball valve|gate valve|butterfly valve|plug valve',evidence,re.I) else 'Unclassified'
+              library.append([maker, model, category, 'Unverified - automatic classification', url])
+              seen.add(canonical(url))
+              hashes.add(digest)
+          Path('manuals.json').write_text(json.dumps(library,ensure_ascii=False,indent=2)+'\n')
+          print('Existing manuals preserved:', original)
+          print('New manuals published:', len(library)-original)
+          print('Filtered candidates:', rejected)
+          print('Total app library:', len(library))
+          PY
+      - name: Save app library
+        run: |
+          git config user.name 'ValveManual Bot'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add manuals.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Automatically publish classified valve manuals'
+          git push origin HEAD:main
