@@ -15,7 +15,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 360
 
     steps:
       - uses: actions/checkout@v4
@@ -177,6 +177,9 @@ jobs:
                           return brand
               return default
 
+          started = time.monotonic()
+          discovery_deadline = started + 90 * 60
+          inspection_deadline = started + 340 * 60
           start_count = len(discovered)
           # Optional licensed web search for manufacturer and third-party PDF links.
           key = os.environ.get("BRAVE_SEARCH_API_KEY", "")
@@ -202,16 +205,19 @@ jobs:
               print("No Brave API key: using configured manufacturer and independent hosts only.")
 
           for brand, root in sources.items():
+              if time.monotonic() >= discovery_deadline:
+                  print("Discovery time budget reached; continuing with PDF inspection.")
+                  break
               print("Searching:", brand)
               queue = [root]
               if brand == "Independent: ManualsLib":
                   queue = [root + "brand/" + b + ".html" for b in ("bray", "rotork", "auma", "neles", "jamesbury", "metso", "fisher", "flowserve")] + queue
               visited = set()
               host = urlparse(root).hostname
-              limit = 60 if brand in ("Valmet", "Neles", "Jamesbury") or brand.startswith("Independent:") else 25
+              limit = 600 if brand in ("Valmet", "Neles", "Jamesbury") or brand.startswith("Independent:") else 250
               before = len(discovered)
 
-              while queue and len(visited) < limit:
+              while queue and len(visited) < limit and time.monotonic() < discovery_deadline:
                   page = queue.pop(0)
 
                   if page in visited:
@@ -318,7 +324,7 @@ jobs:
               if old.get("classifier_version") == 4:
                   continue
 
-              if checked >= 1000:
+              if checked >= 10000 or time.monotonic() >= inspection_deadline:
                   break
 
               if not allowed(url):
@@ -441,6 +447,8 @@ jobs:
           print("Total candidates:", len(discovered))
           print("New candidates:", len(discovered) - start_count)
           print("Inspected this run:", checked)
+          print("Inspection limit: 10000")
+          print("Inspection time budget reached:", time.monotonic() >= inspection_deadline)
           print("Potential technical manuals:", len(technical))
           print("Likely IOMs:", len(likely_ioms))
           print("Existing library preserved:", len(existing))
