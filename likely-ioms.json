@@ -1,1 +1,120 @@
-[]
+[
+  {
+    "manufacturer": "Valmet",
+    "candidate_model": "See Valmet GPC",
+    "title": "Valmet GPC",
+    "possible_models": [],
+    "pages": 7,
+    "keywords": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "matched_terms": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "document_types": [
+      "Maintenance manual",
+      "Repair manual",
+      "Installation manual",
+      "Operation manual",
+      "Parts manual"
+    ],
+    "status": "Potential technical manual",
+    "sha256": "df9c0533b744d1118a4267b257469a8514fe62b917a29a51ec7276f321505f73",
+    "text_excerpt": " \n© Valmet Oyj 2025 \n1 \n \nGENERAL PURCHASE CONDITIONS GPC 2025\n \n1 APPLICABILITY  \nThese General Purchase Conditions GPC 2025 (“GPC \n2025”) shall apply to all types of purchases of goods and/or \nservices by legal entities and business units of Valmet Group. \nIn case and to the extent of conflicts between the body of \nPurchase Contract (such as a signed Purchase Contract or \nPurchaser’s purchase order) and this GPC 2025, such body \nof Purchase Contract shall prevail. In case of several \nappendices to Purchase Contract, other appendices shall \nprevail over this GPC 2025. \n2 CERTAIN DEFINITIONS \n“Customer” means either the final end-user or the buyer of \nPurchaser’s equipment, systems, services or work.  \n“Delivery” means delivery of Goods and/or provision of \nServices, as whole or a part thereof. \n“Goods” means such equipment, materials, devices, parts, \ntools, castings, forgings, mechanical, electrical or electronic \ncomponents, accessories, supplies, markings, structures and \ninstallations, technical documentation and other deliverables \n(e.g. engineering materials, manuals, reports, permits and \ncertificates) that shall be delivered under Purchase Contract \nby or on behalf of Supplier. \n“Party” means either Purchaser or Supplier, who are jointly \nreferred to us the “Parties”.  \n“Penalty” or “liquidated damages” means Parties’ genuine \npre-estimate about actual damages that may incur in case of \nSupplier’s delay of Delivery or failure to reach performance \nwarranty. These terms are used interchangeably herein. \n“Purchaser” means the Valmet Group entity, which \npurchases Goods and/or Services under Purchase Contract, \nand any other Valmet Group entity or their nominated supply \nchain partner, who purchases Goods and/or Services from \nSupplier.  \n“Purchase Contract” means either (i) a long-form contract, \nsigned or otherwise accepted by Parties, (ii) Purchaser’s \npurchase order, or (iii) Supplier’s sales offer as accepted by \nPurchaser in its purchase order, each of (i)-(iii) with \nappendices thereto. This GPC 2025 forms always an integral \npart of Purchase Contract.  \n“Services” means such installation services, expert \nservices, training and other services, works and other things, \nother than Goods, that shall be delivered or performed under \nPurchase Contract, whether alone or in connection with \nGoods, by or on behalf of Supplier. \n“Subcontractor” means any Supplier’s supply chain partner \nparticipating in Delivery (whether or not it has a direct \nsubcontracting agreement with Supplier). Supplier shall be \nresponsible for the acts and omissions of its Subcontractors as \nthey were its own acts and omissions. \n“Supplier” means the Supplier Group entity from whom \nPurchaser purchases Goods and/or Services. \n“Valmet Group” means Valmet Oyj and companies \ncontrolled by it directly or indirectly (where “control” means \nthe direct or indirect ownership of more than 50% of all issued \nand outstanding shares of such company, or the possession, \ndirectly or indirectly, of the power to direct or cause the \ndirection of the management and policies of such company \nthrough ownership of voting securities, by contract or \notherwise). \n3 SALES AND PROCUREMENT MATERIALS \nAny information or data contained in any technical or \ncommercial sales or procurement presentation materials shall \nbecome binding only if and to the extent that such materials  \n \nare expressly agreed to be a part of Purchase Contract in \nwriting between Parties. \n4 COMPLIANCE, HSE, SANCTIONS AND EXPORT \nCONTROL  \n4.1 Such standards, quality, health, safety, environmental and \nother requirements and instructions, which are described or \nreferred to in Purchase Contract shall be applicable to Delivery.  \n4.2 If Purchase Contract fails to specify applicable technical \nstandards, quality, health, safety, environmental or other \nrequirements or instructions, then the industry standards, \nrequirements, codes of professional conduct and instructions \nreasonably required by Purchaser shall apply.  \n4.3 Applicable laws and regulations, and other requirements of \nauthorities and authorized bodies, including without limitation \napplicable anti-corruption, anti-bribery and anti-money \nlaundering laws, shall always be complied with by the Parties. \n4.4 If applicable: Supplier shall take care of necessary sorting, \nrecovery, treatment and other handling of electronic, electrical \nand other waste, chemicals and hazardous substances, as \nwell as take care of necessary registration and reporting \nobligations in these respects.  \n4.5 If applicable, Supplier shall be responsible that (i)  \nadequate radiation monitoring and inspection devices are \nused, (ii) requested certificates will be submitted confirming \nthat material is free from radioactive contamination, (iii) \nprocedures are in place as how to act and respond when \nradiation is detected (e.g. in received steel or metal material \nor in production or handling process), and (iv) “Polluter Pays” \n- principle applies",
+    "url": "https://www.valmet.com/globalassets/company/procurement/valmet-general-purchase-conditions-2025.pdf"
+  },
+  {
+    "manufacturer": "Valmet",
+    "candidate_model": "Download Supplier Handbook",
+    "title": "Download Supplier Handbook",
+    "possible_models": [],
+    "pages": 10,
+    "keywords": [
+      "installation",
+      "operation",
+      "maintenance",
+      "assembly",
+      "calibration"
+    ],
+    "matched_terms": [
+      "installation",
+      "operation",
+      "maintenance",
+      "assembly",
+      "calibration"
+    ],
+    "document_types": [
+      "Maintenance manual",
+      "Installation manual",
+      "Operation manual",
+      "Assembly manual",
+      "Calibration manual"
+    ],
+    "status": "Potential technical manual",
+    "sha256": "0e81357ef2ea90f3a255715ca8519cf16210d2feb75b0c77601784e95c850710",
+    "text_excerpt": "© Valmet Corporation EN 06/2026 ID PR-E000884 Rev 2.0                                                                                        Page 1 of 10\nSupplier QHSE Handbook\n           Quality • Health • Safety • Environment\nAbout this Handbook\nThis document is supplementary to the Valmet Supplier Code of Conduct (SCoC) and General Purchase \nConditions (GPC), setting out QHSE-specific operational requirements. In the event of any inconsistency \nbetween this Handbook, the SCoC, and the GPC, the stricter requirement shall prevail. In all cases, the GPC \ngoverns the contractual relationship between Valmet and the Supplier.\n© Valmet Corporation EN 06/2026 ID PR-E000884 Rev 2.0                                                                                        Page 2 of 10\nContents\n1.     Purpose ...................................................................................................................................................3\n2. Scope.......................................................................................................................................................3\n3. General Requirements.............................................................................................................................3\n3.1 Supplier Code of Conduct....................................................................................................................3\n3.2 Legislative Compliance........................................................................................................................3\n3.3 Management System Standard Certifications .....................................................................................3\n3.4 Supplier Performance Expectations ....................................................................................................4\n3.5 QHSE Roles and Responsibilities .......................................................................................................4\n3.6 Control of Sub-suppliers ......................................................................................................................4\n3.7 Lean & Operational Excellence (OpEx)...............................................................................................4\n3.8 Change Management ..........................................................................................................................4\n3.9 Business Continuity Planning ..............................................................................................................5\n3.10 Packing, Shipping, and Marking Requirements...................................................................................5\n3.11 Communication....................................................................................................................................5\n3.12 Control of Documented Information.....................................................................................................5\n4. Quality Requirements ..............................................................................................................................5\n4.1 Handling of Non-Conforming Products and Services ..........................................................................5\n4.2 Quality Assurance Plan .......................................................................................................................6\n4.3 Material Traceability and Raw Material Control...................................................................................6\n4.4 Control of Incoming, In-Process, and Finished Goods ........................................................................6\n4.5 Equipment and Tool Maintenance and Calibration..............................................................................6\n4.6 Welding Requirements ........................................................................................................................7\n4.7 NDE Certification .................................................................................................................................7\n5. Health, Safety & Environmental Requirements .......................................................................................7\n5.1 Handling of HSE Non-Compliance and Incidents................................................................................7\n5.2 Product Safety and Compliance ..........................................................................................................7\n5.3 Hazardous Substance Control.............................................................................................................8\n5.4 On-site Safety ......................................................................................................................................8\n5.5 Environmental Management................................................................................................................8\nA. Appendix 1: Terms and Definitions.............",
+    "url": "https://www.valmet.com/globalassets/company/procurement/supplier-qhse-handbook.pdf"
+  },
+  {
+    "manufacturer": "Valmet",
+    "candidate_model": "Valmet GPC",
+    "title": "Valmet GPC",
+    "possible_models": [],
+    "pages": 7,
+    "keywords": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "matched_terms": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair"
+    ],
+    "document_types": [
+      "Maintenance manual",
+      "Repair manual",
+      "Installation manual",
+      "Operation manual",
+      "Parts manual"
+    ],
+    "status": "Potential technical manual",
+    "sha256": "6398bebe86bd8846b2ff91dc45db9bf797204baa397197cf08d694e1584cc883",
+    "text_excerpt": " \n© Valmet Oyj 2025 \n1 \n \nGENERAL PURCHASE CONDITIONS GPC 2025\n \n1 APPLICABILITY  \nThese General Purchase Conditions GPC 2025 (“GPC \n2025”) shall apply to all types of purchases of goods and/or \nservices by legal entities and business units of Valmet Group. \nIn case and to the extent of conflicts between the body of \nPurchase Contract (such as a signed Purchase Contract or \nPurchaser’s purchase order) and this GPC 2025, such body \nof Purchase Contract shall prevail. In case of several \nappendices to Purchase Contract, other appendices shall \nprevail over this GPC 2025. \n2 CERTAIN DEFINITIONS \n“Customer” means either the final end-user or the buyer of \nPurchaser’s equipment, systems, services or work.  \n“Delivery” means delivery of Goods and/or provision of \nServices, as whole or a part thereof. \n“Goods” means such equipment, materials, devices, parts, \ntools, castings, forgings, mechanical, electrical or electronic \ncomponents, accessories, supplies, markings, structures and \ninstallations, technical documentation and other deliverables \n(e.g. engineering materials, manuals, reports, permits and \ncertificates) that shall be delivered under Purchase Contract \nby or on behalf of Supplier. \n“Party” means either Purchaser or Supplier, who are jointly \nreferred to us the “Parties”.  \n“Penalty” or “liquidated damages” means Parties’ genuine \npre-estimate about actual damages that may incur in case of \nSupplier’s delay of Delivery or failure to reach performance \nwarranty. These terms are used interchangeably herein. \n“Purchaser” means the Valmet Group entity, which \npurchases Goods and/or Services under Purchase Contract, \nand any other Valmet Group entity or their nominated supply \nchain partner, who purchases Goods and/or Services from \nSupplier.  \n“Purchase Contract” means either (i) a long-form contract, \nsigned or otherwise accepted by Parties, (ii) Purchaser’s \npurchase order, or (iii) Supplier’s sales offer as accepted by \nPurchaser in its purchase order, each of (i)-(iii) with \nappendices thereto. This GPC 2025 forms always an integral \npart of Purchase Contract.  \n“Services” means such installation services, expert \nservices, training and other services, works and other things, \nother than Goods, that shall be delivered or performed under \nPurchase Contract, whether alone or in connection with \nGoods, by or on behalf of Supplier. \n“Subcontractor” means any Supplier’s supply chain partner \nparticipating in Delivery (whether or not it has a direct \nsubcontracting agreement with Supplier). Supplier shall be \nresponsible for the acts and omissions of its Subcontractors as \nthey were its own acts and omissions. \n“Supplier” means the Supplier Group entity from whom \nPurchaser purchases Goods and/or Services. \n“Valmet Group” means Valmet Oyj and companies \ncontrolled by it directly or indirectly (where “control” means \nthe direct or indirect ownership of more than 50% of all issued \nand outstanding shares of such company, or the possession, \ndirectly or indirectly, of the power to direct or cause the \ndirection of the management and policies of such company \nthrough ownership of voting securities, by contract or \notherwise). \n3 SALES AND PROCUREMENT MATERIALS \nAny information or data contained in any technical or \ncommercial sales or procurement presentation materials shall \nbecome binding only if and to the extent that such materials  \n \nare expressly agreed to be a part of Purchase Contract in \nwriting between Parties. \n4 COMPLIANCE, HSE, SANCTIONS AND EXPORT \nCONTROL  \n4.1 Such standards, quality, health, safety, environmental and \nother requirements and instructions, which are described or \nreferred to in Purchase Contract shall be applicable to Delivery.  \n4.2 If Purchase Contract fails to specify applicable technical \nstandards, quality, health, safety, environmental or other \nrequirements or instructions, then the industry standards, \nrequirements, codes of professional conduct and instructions \nreasonably required by Purchaser shall apply.  \n4.3 Applicable laws and regulations, and other requirements of \nauthorities and authorized bodies, including without limitation \napplicable anti-corruption, anti-bribery and anti-money \nlaundering laws, shall always be complied with by the Parties. \n4.4 If applicable: Supplier shall take care of necessary sorting, \nrecovery, treatment and other handling of electronic, electrical \nand other waste, chemicals and hazardous substances, as \nwell as take care of necessary registration and reporting \nobligations in these respects.  \n4.5 If applicable, Supplier shall be responsible that (i)  \nadequate radiation monitoring and inspection devices are \nused, (ii) requested certificates will be submitted confirming \nthat material is free from radioactive contamination, (iii) \nprocedures are in place as how to act and respond when \nradiation is detected (e.g. in received steel or metal material \nor in production or handling process), and (iv) “Polluter Pays” \n- principle applies",
+    "url": "https://www.valmet.com/globalassets/about-us/procurement/valmet-general-purchase-conditions-gpc-2025.pdf"
+  },
+  {
+    "manufacturer": "Valmet",
+    "candidate_model": "presentation-q3-2026-valmet",
+    "title": "Presentation Q3 2026, Valmet",
+    "possible_models": [],
+    "pages": 30,
+    "keywords": [
+      "installation",
+      "operation",
+      "maintenance"
+    ],
+    "matched_terms": [
+      "installation",
+      "operation",
+      "maintenance"
+    ],
+    "document_types": [
+      "Maintenance manual",
+      "Installation manual",
+      "Operation manual"
+    ],
+    "status": "Potential technical manual",
+    "sha256": "6caf7e8bf629dfd1ede8ba50356f69a420906b57400e6b01c7f5a1fdf0adae2a",
+    "text_excerpt": "Strong orders received and increased Comparable \nEBITA\nInterim Review, January–September 2026\nOctober 28, 2026\nThomas Hinnerskov, President and CEO\nPekka Rouhiainen, Vice President, Investor Relations\nQ3/2026 highlights\nStrong biomaterial services growth, major project wins and record third-\nquarter Comparable EBITA\nOctober 28, 2026 © Valmet   | Interim Review, January–September 20263\nHighlights\nOrders received\nEUR 1,408 million\n+25% organically\nOrders received +3% organically, a resilient \nresult in a low-growth market \nComparable EBITA margin remained at a \nstrong level of 20.2%\nStrong orders, with 12% organic growth in \nservices and EUR 552 million in capital orders \nComparable EBITA margin increased to \n10.7%, supported by higher net sales and \ncost savings\nNet sales\nEUR 1,360 million\n+1% organically\nComparable EBITA\nEUR 169 million\nMargin stable y/y at 12.4%\nStrong order intake, with \nbiomaterial services up 12% \norganically\nRecord third-quarter Comparable \nEBITA\nYear-to-date net sales and \nComparable EBITA above last \nyear, 2026 guidance reiterated\nStrategic review progressing \naccording to plan\nProcess Performance \nSolutions\nBiomaterial Solutions and \nServices\nOctober 28, 2026 © Valmet   | Interim Review, January–September 20264\n2030 TARGETS\n5%\nOrganic growth\n15%\nComparable EBITA\n20%\nComparable ROCE\nValmet improves the performance of industrial \nassets – across their lifecycle\n• Run their operations \nmore reliably\n• Produce more efficiently\n• Use fewer resources\n• Operate with less \nmanual effort\nDelivered through lifecycle \nservices, upgrades and \nautomation \nWE HELP CUSTOMERS TO:\nDrives recurring, lifecycle \ndemand across our global \ninstalled base\nReduces dependency on \nlarge capital projects\nWHAT THIS MEANS FOR VALMET\nOrders increased 25% organically, supported by strong biomaterial \nservices growth and major project wins\nOctober 28, 2026 © Valmet   | Interim Review, January–September 20265\n• Orders received increased 25% organically to EUR 1.4 billion\n• Biomaterial services orders increased 12% organically, with growth across regions, service categories and business areas\n• Process Performance Solutions’ orders increased 3% organically\n• Major project wins supported growth and demonstrate our technological leadership and competitiveness globally\nOrders received (EUR million and organic growth y/y)\n1,041\n2,463\n1,332 1,520\n1,083\n1,281 1,092 1,373 1,408\nOrders received (LHS) Last 4 quarters (RHS)\nQ3/24 Q4/24 Q1/25 Q2/25 Q3/25 Q4/25 Q1/26 Q2/26 Q3/26\n0\n500\n1,000\n1,500\n2,000\n2,500\n3,000\n3,500\n0\n1,000\n2,000\n3,000\n4,000\n5,000\n6,000\n7,000\n>100% 7%21%23%-1% -46% -15% -9%  25%  \n322\n443 406 376 345 372 400 379 399\nQ3/24 Q4/24 Q1/25 Q2/25 Q3/25 Q4/25 Q1/26 Q2/26 Q3/26\n354\n424\n339 372 361 410 341 370 408\nQ3/24 Q4/24 Q1/25 Q2/25 Q3/25 Q4/25 Q1/26 Q2/26 Q3/26\n65\n81\n55 66\n79\n90\n63 69\n82\n18.3% 19.1% 16.2% 17.8%\n21.9% 21.9%\n18.5% 18.7% 20.2%\nQ3/24 Q4/24 Q1/25 Q2/25 Q3/25 Q4/25 Q1/26 Q2/26 Q3/26\nOrders received (EUR million and growth y/y)\nNet sales (EUR million and growth y/y)\nComparable EBITA (EUR million and % of net sales)\nOctober 28, 2026 © Valmet   | Interim Review, January–September 20266\n6%10%13%14%\nQ3 2026 performance\nOrders received increased 16% to EUR 399 million\n• Orders received increased 3% organically, with resilient development \ndespite continued geopolitical tensions\n• Engineered Severe Service, formerly Severn Group, contributed EUR 44 \nmillion to orders received, affected by geopolitical tensions and related \ncustomer decision-making during the quarter\n• The acquisition was completed at the beginning of Q3, and the \nintegration is progressing according to plan\nNet sales increased 13% to EUR 408 million \n• Net sales remained at the previous year’s level organically\n• Organic growth was 3% in Flow Control and -4% in Automation Solutions\nComparable EBITA margin remained at a strong level\n• Comparable EBITA amounted to EUR 82 million, while margin was \n20.2%\n• Comparable EBITA was impacted by the consolidation of Engineered \nSevere Service\n2%\n11% 39% 24% 7% 7% -16%\n-3%\n-2%\n1%\n1%\n0%\nSolid growth and strong Comparable EBITA margin\n16%\n13%\nPROCESS PERFORMANCE SOLUTIONS SEGMENT\n7\nHelping customers become more competitive on the path towards autonomous mills\nOctober 28, 2026 © Valmet   | Interim Review, January–September 2026\nFurther strengthens our leadership in pulp and paper \nautomation \nAdvances our offering towards autonomous mills\nby connecting production planning with real-time process control\nCreates long-term growth opportunities in process \nindustries\nby building on Valmet’s existing customer base, technology and global \nreach\n1\n2\n3\nAn established platform with recurring revenue\n~300\ninstallations worldwide\nEUR   ~32  million\nannual revenue\nSTRATEGIC RATIONALE\nRecurring aftermarket opportunity\nfrom software maintenance and support\nThe acquisition of market-leading manufacturing execution system (MES) business from Tieto\nStrong service growth, major project wins and increasing profitability\n71",
+    "url": "https://www.valmet.com/globalassets/investors/reports--presentations/interim-reviews/2026/q3/presentation-q3-2026-valmet.pdf"
+  }
+]
