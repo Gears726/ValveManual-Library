@@ -69855,5 +69855,275 @@
     "sha256": "203ee9e6172351e5521b755f3cc9a1a5c9202afabd8ea07461bbb1c215a8815f",
     "text_excerpt": "Zero-Leakage Valve Solutions\n©2016 ValvTechnologies, Inc. All rights reserved.     \n   \n7\n6\nValvXpress®\n©2016 ValvTechnologies, Inc.        \nValvXpress® Packages Available\nWhile ValvXpress® is most commonly supplied as a valve, mounting kit and actuator package, ValvTechnologies realizes different \ncustomers have different needs. Depending on their specific needs, customer’s can choose between three different packages:\n• The Total Package\n• Build-Your-Own\n• Actuator Only\nThe Total Package Build-Your-Own Actuator-Only\nThe Total ValvXpress® Package \nincludes the superior quality of the \nV1-1 valve, integral stop mounting \nkit and ValvTechnologies’ actuator, \nbacked with the best four-year \nguarantee in the industry. \nBuild-Your-Own ValvXpress® \nincludes the superior quality of any \nValvTechnologies’ valve, integral \nstop mounting kit allows customers \nto choose custom accessories \nbased on their specific needs.\nSelect your ValvXpress®  \nactuator and pair it with any \nValvTechnologies’ valve and integral \nmounting kit. \nIncluded\nThe Total Package package \nincludes:\n•\t Complete pre-engineered \nV1-1 valve, mounting kit and \nactuator fully assembled, \ntested and ready to install\n•\t Standard delivery two weeks\n•\t Four-year warranty* on the \ntotal package\nBuild-Your-Own package \nincludes:\n•\t Complete valve and integral \nstop mounting kit\n•\t Your choice of actuator (spring-\nreturn, double-acting or fast-\nacting)\n•\t Your choice of accessories. \nSelect from our standard \naccessories for us to assemble \nor specify your own make and \nmodel for us to assemble. Or \nbuy your own limit switches, \nfilter/regulators and solenoids \nand assemble to a plain \nactuator.\n•\t Standard delivery four+ weeks\n•\t Four-year warranty* on the \ntotal package \nActuator-Only package \nincludes:\n•\t Integral stop mounting kit\n•\t Your choice of actuator (spring-\nreturn, double-acting)\n•\t Buy your own limit switches, \nfilter/regulators and solenoids \nand assemble to a plain \nactuator\n•\t Standard delivery four+ weeks\n•\t Four-year warranty* on the \ntotal package, excluding \naccessories\nBenefits\nValvXpress® Total Package Benefits\n•\t Fastest leadtime - in time for \nyour outage\n•\t Quick shipment\n•\t Fully assembled, tested, ready \nto install\n•\t 100% pre-engineered for speed\nValvXpress® Build-Your-Own \nBenefits\n•\t Short leadtime\n•\t Customized to meet your \nspecific needs\n•\t Fully assembled, tested, ready \nto install\n•\t Engineered to order\nValvXpress® Actuator-Only \nBenefits\n•\t Fully customized actuator \nbased on your specifications\n•\t Pair with any ValvTechnologies’ \nvalve \n•\t Benefit from the reliability of \nthe integral stop mounting kit\n*steam and water applications",
     "url": "https://www.valv.com/wp-content/uploads/2016/05/Actuator-packages.pdf"
+  },
+  {
+    "classifier_version": 4,
+    "manufacturer": "Flowserve",
+    "candidate_model": "8.5 X 11",
+    "title": "8.5 X 11",
+    "possible_models": [],
+    "pages": 18,
+    "keywords": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair",
+      "assembly",
+      "disassembly",
+      "troubleshooting"
+    ],
+    "matched_terms": [
+      "installation",
+      "operation",
+      "maintenance",
+      "repair",
+      "assembly",
+      "disassembly",
+      "troubleshooting"
+    ],
+    "document_types": [
+      "Maintenance manual",
+      "Repair manual",
+      "Installation manual",
+      "Operation manual",
+      "Parts manual",
+      "Assembly manual",
+      "Troubleshooting guide"
+    ],
+    "status": "Potential technical manual",
+    "sha256": "0db40da70cdce9eb6720b88cadfceb4607e0fdbdd8141b4169b88e1f44960f61",
+    "text_excerpt": "Experience In Motion\nFlowserve Valtek ® \nControl Products \nMark One™ and \nMark Two™ \nControl Valves \nUSER INSTRUCTIONS\nInstallation\nOperation\nMaintenance\n\nFlowserve.com  2    \nVAIOM003148 (EN/LTR) September 2025\nFlowserve Valtek® Control Products \nMark One™ and Mark Two™ Control Valves \nContents\nGeneral Information ...........................................................................................................................   3\nUnpacking ..............................................................................................................................................   4\nInstallation .............................................................................................................................................   5\nQuick Check ..............................................................................................................................................   5\nValve Maintenance ..............................................................................................................................  6\nDisassembly and Inspection ............................................................................................................  7\nAssembly and Installation ...................................................................................................................  11\nSevere Service Trim Options ................................................................................................................  13\n CavControl .......................................................................................................................  13\n ChannelStream ...........................................................................................................................  13\n Diamondback ........................................................................................................................  15\n MegaStream ........................................................................................................................  15\n Stealth ....................................................................................................................................  15\n TigerTooth ...............................................................................................................................  15\n Sidewinder ....................................................................................................................................  16\nFigures\nFigure 1 – Mark One Control Valve Body Assembly (optional angle body) ........................................  4\nFigure 2 – Pressure Balanced Mark One Control Valve Body Assembly ............................................  6\nFigure 3 – Exploded View Mark One Body Assembly ....................................................................  8\nFigure 4 – Soft Seat Assembly ............................................................................................................  11\nFigure 5 – Actuator Stem / Stem Clamp Alignment .............................................................................  11\nFigure 6 – Mark One with CavControl Trim Body Assembly ..............................................................  13\nFigure 7 – Mark One with ChannelStream Trim Body Assembly ...........................................................  13\nFigure 8 – Diamondback Trim Body Assembly ....................................................................................  13\nFigure 9 – Mark One with MegaStream Trim Body Assembly ........................... ..................................  14\nFigure 10 – Mark One with Stealth Trim Body Assembly ..................................................................  14\nFigure 11 – Mark One with TigerTooth Trim Body Assembly ................................................................  14\nFigure 12 – Sidewinder Trim Assembly ...............................................................................................  16\nFigures\nTable I – Common Lubricants ................................................................................................  7\nTable II – Suggested Bonnet Bolting Torque Values ..........................................................................  10\nTable III – Troubleshooting Chart ............................................................................................  17\nFlowserve.com  3    \nVAIOM003148 (EN/LTR) September 2025\nFlowserve Valtek® Control Products \nMark One™ and Mark Two™ Control Valves \n1    General Information\n1.1  Using\nThe following instructions are designed to assist in \nunpacking, installing and performing maintenance as \nrequired on Flowserve products. Product users and \nmaintenance personnel should thoroughly review this \nbulletin prior to unpacking, installing, operating, or \nperforming any maintenance. In most cases, Flowserve \nvalves, actuators and accessories are designed for \nspecific applications (e.g. with regard to medium, \npressur",
+    "url": "https://www.flowserve.com/sites/default/files/dam/abvnavwjzz/vaiom003148_en_ltr.pdf"
+  },
+  {
+    "classifier_version": 4,
+    "manufacturer": "BERMAD",
+    "candidate_model": "IR-430-3W-RXZ - IOM",
+    "title": "Pressure Reducing Valve",
+    "possible_models": [
+      "Model 430-RXZ",
+      "model and"
+    ],
+    "pages": 2,
+    "keywords": [
+      "installation",
+      "maintenance",
+      "assembly",
+      "calibration"
+    ],
+    "matched_terms": [
+      "installation",
+      "maintenance",
+      "assembly",
+      "calibration"
+    ],
+    "document_types": [
+      "Maintenance manual",
+      "Installation manual",
+      "Parts manual",
+      "Assembly manual",
+      "Calibration manual"
+    ],
+    "status": "Needs review",
+    "sha256": "151e567df6a34cd750d17ca19352bada74ad622097e0751bd232a7c709e6757d",
+    "text_excerpt": " \n \n  IOM \n IR-430-RXZ \n \nPressure Sustaining Valve  \n (Sizes 6''- 16\"; DN150-400)  \n \nDescription:  \nThe BERMAD IR-430-RXZ Pressure Relief/Sustaining \nValve is a hydraulically operated diaphragm actuated \ncontrol valve that valve that it sustains minimum preset \nupstream (back) pressure regardless of fluctuating flow or \nvarying downstream pressure.  \n \n \n \n \n \n \n \n \n  \n \n \n \n \n \n \n \n \n \nInstallation:  \n1. Ensure enough space around the valve assembly for future maintenance and adjustments. \n2. Prior to valve installation, flush the pipeline to insure flow of clean fluid through the valve. \n3. For future maintenance, install Isolation gate valves upstream and downstream from Bermad control valve. \n4. Install the valve in the pipeline with the valve flow direction arrow in the actual flow direction. \n5. For best performance, it is recommended to install the valve horizontally and upright.  \n6. After installation carefully inspect/correct any damaged accessories, piping, tubing, or fittings.  \n \nCommissioning & Calibration: \n1. Confirm that the In-line filter (4A) arrow direction is in the valve flow direction.   \n2. Allow the valve to start regulation by positioning the cock valve (26) handle on port auto, confirm that the cock valve (1) is \nopen (handle is parallel to valve body). \n3. Open fully the upstream isolating valve and slowly open the downstream isolating valve, to fill-up, carefully, the consumers' \nline downstream from the Valve.                                                                                                                                             \nNote: When upstream pressure is below the 430-RXZ setting, the valve is closed. \n4. Vent air from the valve's control loop by loosening cover tube fitting at the highest point, allowing all air to bleed. Then \nRetighten the tube fitting. \n5. The Model 430-RXZ is factory set according to design definitions. The set pressure is marked on the pilot label.  \n6. If the set pressure is either different from the design or the requirements have been changed follow the steps described below:  \n6.1. Close the upstream isolating valve to reduce 430-RXZ inlet pressure. Ensure that the 430-RXZ sustains the upstream \npressure, preventing it from decreasing below setting, even when the upstream isolating valve is almost closed. \n6.2. Unlock the pilot locking nut and slowly turn the pilot adjusting screw Clock-Wise to increase set pressure and \nCounter-Clock-Wise to decrease it.  \n6.3. After the pressure is stabilized, lock the pilot locking nut and open fully the upstream isolating valve.  \n \n \n \n \n\n \n \n \n  IOM \n IR-430-RXZ \n \nTrouble-Shooting: \n \nSymptoms Cause Remedy \nValve fails to open \n \n1. Cock valve (26) is closed. \n2. Cock valve (1) is closed. \n3. Not sufficient inlet pressure \n4. Not sufficient flow. \n5. Adjusting screws. \n1. Confirm that cock valve handle is turn to auto. \n2. Confirm that cock valve (1) is open. \n3. Check for sufficient inlet pressure. \n4. Create demand/flow, confirm pilot setting. \n5. Check that the Pilot adjusting setting  \nValve fails to \nclose \n1. Cock valve (26) is open. \n2. Cock valve (1) is closed. \n3. Adjusting screws. \n4. Control circuit is clogged. \n5. Debris. \n6. Diaphragm. \n \n \n1. Confirm that cock valve handle is turn to close. \n2. Confirm that cock valve (1) is open. \n3. Check that the Pilot adjusting setting. \n4. Check for any debris trapped in the valve control circuit. \n5. Check for any debris trapped in the valve body. \n6. Check diaphragm is not leaking. \n \nValve fails to \nregulate \n \n1. Not sufficient inlet pressure. \n2. Not sufficient flow. \n3. Pilots setting. \n4. Air trapped in the control chamber. \n \n1. Check for sufficient inlet pressure. \n2. Create demand/flow, confirm pilot setting. \n3. Check Pilot setting.  \n4. Release air trapped in the control chamber by loosening cover tube \nfitting at the highest point. \n \n \nPreventive Maintenance: \n1. System operating conditions that effect on the valve should be checked periodically to determent the required preventative  \nmaintenance schedule. \n2. Maintenance instructions:  \n2.1. Tools required: \n2.1.1. Metric and imperial wrenches \n2.1.2. Anti-seize grease \n2.1.3. Visual inspection to locate leaks and external damages \n2.2. Functional inspection including: closing, opening and regulation. \n2.3. Close upstream and downstream isolating valves (and external operating pressure when used) \n2.4. Once the valve is fully isolated vent pressure by loosening a plug or a fitting. \n2.5. Open the screw nuts and remove the cover unit from the valve body. Disassemble necessary control tubs. \n2.6. It is highly recommended to stock a reserve parts assembly for each size. This allows minimum system field work.  \nAnd system down time. \n2.7. Disassemble the cover and examine the inside parts carefully for signs of wear, corrosion, or any other abnormal conditions. \n2.8. Replace worn parts and all the Elastomers. Lubricate the bolts and screws threads with Anti seize grease",
+    "url": "https://catalog.bermad.com/BERMAD-Assets/Irrigation/400-Series/IR-430-Main-Model/IR-430-RXZ/IR-430-RXZ-6-16-inch-IOM-English.pdf"
+  },
+  {
+    "classifier_version": 4,
+    "manufacturer": "DeZURIK",
+    "candidate_model": "Field-Service-White-Paper_DEC2026",
+    "title": "5 Reasons to Include DeZURIK Field Service During Startup White Paper",
+    "possible_models": [],
+    "pages": 2,
+    "keywords": [
+      "installation",
+      "operation",
+      "maintenance",
+      "troubleshooting"
+    ],
+    "matched_terms": [
+      "installation",
+      "operation",
+      "maintenance",
+      "troubleshooting"
+    ],
+    "document_types": [
+      "Maintenance manual",
+      "Installation manual",
+      "Operation manual",
+      "Troubleshooting guide"
+    ],
+    "status": "Needs review",
+    "sha256": "d358d08f2f20131f537d3d4765cd5275867bbf8b099d19c89a40527fadff51d4",
+    "text_excerpt": "© 2026 DeZURIK, Inc.DeZURIK.com 1\n5 REASONS TO INCLUDE DeZURIK FIELD \nSERVICE DURING STARTUP\nWHITE PAPER\nDECEMBER, 2026\nEvery large project eventually reaches startup, \nwhen months or years of design, procurement, \nand construction come down to a few intense \nweeks. Plant personnel, contractors, engineers, \nand vendors all compete for time while pumps are \nrun in, instruments are calibrated, and control logic \nis tested. Problems that went unnoticed during \nconstruction surface simultaneously, and focus is \nplaced on the most immediate issue.\nValves are often caught in the middle. They are \nessential to isolating, controlling, and protecting \nthe process, yet during startup, they typically \nget attention only when something goes wrong. \nDeZURIK Field Service changes that. A factory-\ntrained technician is dedicated entirely to the \nvalves, verifying installation, setting up actuators \nand accessories, and resolving issues on the spot, \nso plant and contractor teams can concentrate on \neverything else. Here are five reasons to make \nDeZURIK Field Service part of your next startup.\n1. Factory-Trained Experts\nNo one knows DeZURIK valves better than the \npeople trained by the factory that builds them. \nTechnicians understand the design, materials, and \noperating characteristics of the valves on your \nproject, so they can quickly confirm each one \nis performing as designed and make informed \ndecisions on the spot. They bring experience \nfrom a wide range of applications and industries, \nplus direct access to DeZURIK engineering for \nquestions that go beyond the field. Owners, \nengineers, and contractors can trust that the valves \nare in the hands of specialists backed by the \nmanufacturer.\n2. Actuator and Accessory Setup\nTechnicians confirm actuator and accessory \nsettings including stroke, limit switches, \npositioner configuration, and verify that each \nvalve communicates properly with the control \nsystem. Because startup is the first time a system \nruns under real conditions, actual pressures, \nflows, or control strategies may differ from the \noriginal design. When they do, technicians make \nadjustments on site, so each valve is optimized for \nthe process as it actually runs.\nA DeZURIK Field Service Technician checks actuator settings during \nstartup at a municipal wastewater treatment plant.\n\nSales and Service \nFor information about our worldwide locations, approvals, certifications and local representative: \nWeb Site: DeZURIK.com E-Mail: info@DeZURIK.com\n250 Riverside Ave. N. Sartell, Minnesota 56377 • Phone: 320-259-2000 • Fax: 320-259-2227 \nDeZURIK, Inc. reserves the right to incorporate our latest design and material changes without notice or obligation.  \nDesign features, materials of construction and dimensional data, as described in this bulletin, are provided for your information only and should not be relied upon \nunless confirmed in writing by DeZURIK, Inc. Certified drawings are available upon request. \n3. Faster Troubleshooting, Fewer \nDelays\nWhen an issue arises during startup, the clock \nis running. Diagnosing a valve problem remotely \nthrough phone calls, emails, and photos can cost \nhours or even days. With a technician on site, valve \nquestions are answered where the equipment is \ninstalled. Technicians can quickly determine whether \na problem lies with the valve itself or with the \nprocess, piping, or controls around it. That prevents \nteams from chasing the wrong cause and helps \nkeep the startup schedule on track.\n4. Ready for Project Closeout\nAs startup winds down, technicians confirm that \neach valve is fully operational and that valve-related \npunch list items have been resolved. Having been \ninvolved throughout startup, they bring a complete \npicture of the valve package to closeout. Owners \nand contractors can move toward acceptance \nknowing this part of the system has been thoroughly \nreviewed by the manufacturer’s own experts.\n5. Hands-On Training for Operators \nand Maintenance Staff\nOnce startup is complete, plant staff take over. \nTechnicians can train operators and maintenance \npersonnel directly on the installed equipment, \ncovering proper operation, basic adjustments, \nlubrication, packing maintenance, and \nrecommended replaceable wear parts. Real world \napplication is far more effective than reviewing a \nmanual after the fact.\nStartup Done Right\nStartup is the moment a project proves itself, and valves play a critical role in that success. DeZURIK Field \nService brings factory-trained expertise to the job site, matches valve settings to real operating conditions, \nresolves issues quickly, and prepares plant staff to operate and maintain the valves effectively. It is also the \nbeginning of a long-term relationship with DeZURIK: owners know who to call for service, replacement parts, \nand technical support for the life of their valves. To include DeZURIK Field Service in your next project, contact \nyour local DeZURIK representative or visit DeZURIK.com.\n",
+    "url": "https://www.dezurik.com/wp-content/uploads/2026/12/Field-Service-White-Paper_DEC2026.pdf"
+  },
+  {
+    "classifier_version": 4,
+    "manufacturer": "Flowserve",
+    "candidate_model": "A4",
+    "title": "PORTAFOLIO DE PRODUCTOS DE BOMBEO",
+    "possible_models": [],
+    "pages": 96,
+    "keywords": [],
+    "matched_terms": [],
+    "document_types": [],
+    "status": "Needs review",
+    "sha256": "2c1c69d20f3b6392c3d0787a0d5553a26554e1108f8c2cd16e538e415a77f9fb",
+    "text_excerpt": "PORTAFOLIO DE PRODUCTOS \nDE BOMBEO\nExperience in Motion\nFlowserve Corporation\n2\nTABLA DE CONTENIDOS\nExperience In Motion  . . . . . . . . . . . . . . . . . . .4\nResolviendo los desafíos de bombeo  \nmás difíciles del mundo  . . . . . . . . . . . . . . . . .6\nIndustrias  . . . . . . . . . . . . . . . . . . . . . . . . . . . . .8\nAplicaciones  . . . . . . . . . . . . . . . . . . . . . . . . .10\nServicios   . . . . . . . . . . . . . . . . . . . . . . . . . . . .12\nSellos mecánicos y sistemas   . . . . . . . . . . .14\nOtros productos de Flowserve  . . . . . . . . . .16\nCuándo y dónde nos necesita  . . . . . . . . . . .17\nBombas en voladizo\nTabla de referencia rápida   . . . . . . . . . . . . . . . .21\nProceso químico – ASME, ISO  . . . . . . . . . . . . .24\nProceso industrial  . . . . . . . . . . . . . . . . . . . . . . .26\nManejo de sólidos   . . . . . . . . . . . . . . . . . . . . . .30\nPara lodos  . . . . . . . . . . . . . . . . . . . . . . . . . . . .32\nProceso API  . . . . . . . . . . . . . . . . . . . . . . . . . . .33\nDu flujo axial  . . . . . . . . . . . . . . . . . . . . . . . . . . .36\nBombas entre rodamientos\nTabla de referencia rápida   . . . . . . . . . . . . . . . .39\nCarcasa con partición axial   . . . . . . . . . . . . . . .42\nCarcasa con partición axial, API  . . . . . . . . . . . .43\nCarcasa con Partición axial Multietapa  . . . . . . .44\nCarcasa con Partición Radial  . . . . . . . . . . . . . .44\nCarcasa Horizontal Multietapa  . . . . . . . . . . . . .46\nCarcasa de Doble Voluta —  \nHorizontal Multietapa  . . . . . . . . . . . . . . . . . . . .49\nBombas verticales\nTabla de referencia rápida   . . . . . . . . . . . . . .53\nDe fosa húmeda  . . . . . . . . . . . . . . . . . . . . . .55\nCarcasa de doble voluta .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 57\nDe pozo profundo   . . . . . . . . . . . . . . . . . . . .59\nPara manejo de lodos   . . . . . . . . . . . . . . . . .60\nDe manejo de sólidos  . . . . . . . . . . . . . . . . . .61\nDe sumidero  . . . . . . . . . . . . . . . . . . . . . . . . .62\nBomba de desplazamiento positivo\nTabla de referencia rápida   . . . . . . . . . . . . . .65\nDe diafragma  . . . . . . . . . . . . . . . . . . . . . . . .66\nDe engranaje  . . . . . . . . . . . . . . . . . . . . . . . .66\nDe doble tornillo  . . . . . . . . . . . . . . . . . . . . . .67\nMultifase de doble tornillo  . . . . . . . . . . . . . . .67\n3flowserve.com\nDe canal lateral\nTabla de referencia rápida   . . . . . . . . . . . . . . . .69\nDe canal lateral  . . . . . . . . . . . . . . . . . . . . . . . . .71 \nBombas y compresores de vacío\nTabla de referencia rápida   . . . . . . . . . . . . . . . .77\nBombas de vacío seca  . . . . . . . . . . . . . . . . . . .79\nBombas de vacío de anillo líquido   . . . . . . . . . .79\nCompresor de anillo líquido  . . . . . . . . . . . . . . .80\nSistemas de vacío, membrana  \ny compresor  . . . . . . . . . . . . . . . . . . . . . . . . . . .81\nProductos especializados\nTabla de referencia rápida   . . . . . . . . . . . . . . . .83\nBombas y sellos para centrales nucleares  . . . .85\nSistemas hidráulicos de “decoking” \n(descoquización)   . . . . . . . . . . . . . . . . . . . . . . .89\nDispositivos de recuperación de energía  . . . . .90\nDe voluta de concreto   . . . . . . . . . . . . . . . . . . .90\nPara reactor de poliolefina  . . . . . . . . . . . . . . . .91\nFuentes de referencia   . . . . . . . . . . . . . . .92\nÍndice  . . . . . . . . . . . . . . . . . . . . . . . . . . . . .93\nFlowserve Corporation\n4\nEXPERIENCE IN MOTION\nTodos los días, nuestros clientes enfrentan el desafío de llevar las \noperaciones de sus plantas al siguiente nivel . Para ello, necesitan socios \nque provean mucho más que productos .\nFlowserve está respondiendo a ese llamado . Trabajamos con los \nproveedores más importantes del sector petrolero, gas, energía, químico, \nagua y otros productos esenciales para resolver los desafíos más \nimportantes en el movimiento y control de fluidos.\nNuestro portafolio líder en la industria de bombas, sellos, válvulas y \nactuadores es solo parte de la historia . Nuestros clientes necesitan \nsoluciones que requieren conocimientos prácticos y amplia experiencia, y \nestamos en capacidad de proporcionarselos. Contamos con más de 18 000 \ncolaboradores comprometidos, que son recursos de referencia en ingeniería, \ngestión de proyectos, soporte técnico y servicio profesional en cada rincón \ndel mundo .\n5flowserve.com\nConocimiento y experiencia\nFlowserve posee una combinación única \nde conocimientos técnicos y experiencia \npráctica para ayudarlo a resolver los desafíos \nmás difíciles en el control del movimiento de \nfluidos. Amplio Portafolio\nFlowserve ofrece el portafolio más \ncompleto del mundo en materia de \nbombas, sellos, válvulas y actuadores . \nComo resultado, usted recibe la mejor \nsolución con el menor tiempo de compra \ny evaluación .\nCalidad y confiabilidad garantizadas\nLos productos de Flowserve están diseñados \npara una máxima seguridad y confiabilidad \npara ayudarlo",
+    "url": "https://www.flowserve.com/sites/default/files/dam/documents/FLS-1001_ES_A4.pdf"
+  },
+  {
+    "classifier_version": 4,
+    "manufacturer": "Flowserve",
+    "candidate_model": "8.5 X 11",
+    "title": "8.5 X 11",
+    "possible_models": [
+      "series double-acting"
+    ],
+    "pages": 12,
+    "keywords": [
+      "installation",
+      "operation",
+      "maintenance",
+      "assembly",
+      "disassembly",
+      "troubleshooting"
+    ],
+    "matched_terms": [
+      "installation",
+      "operation",
+      "maintenance",
+      "assembly",
+      "disassembly",
+      "troubleshooting"
+    ],
+    "document_types": [
+      "Maintenance manual",
+      "Installation manual",
+      "Operation manual",
+      "Parts manual",
+      "Assembly manual",
+      "Troubleshooting guide"
+    ],
+    "status": "Potential technical manual",
+    "sha256": "f6d43bef079b80cccedb89c853dfb7a570ac88b4659b6a69279ed577d972b975",
+    "text_excerpt": "Experience In Motion\nUSER INSTRUCTIONS\nInstallation\nOperation\nMaintenance\nValtek VL-C  \nSpring Cylinder Linear Actuators\nFCD VLAIM054-01 – 06/13\nContents\nGeneral Information 3\nUnpacking 3\nInstallation 3\nTable I: Overhead Clearance for Maintenance 3\nMaintenance 4\nDisassembly and Reassembly 4\nDisassembling the Actuator 4\nFigure 1: Air-to-retract Cylinder Actuator 5\nFigure 2:  Air-to-extend Cylinder Actuator 6\nFigure 3: Dual-spring Cylinder Actuator 7\nReassembling the Actuator 6\nTable II: Tie Rod Torque Values 8\nReversing the Air-action 8\nFigure 4: Exploded View, Spring Cylinder Actuator 9\nTroubleshooting 10\nValtek VL-C Spring Cylinder  \nLinear Actuator\nThe VL-C series double-acting actuator provides precise control and \nreliable performance. With decades of experience and reliability, VL-C \nactuators have been known to be in service for over 30 years. Providing \nmaximum thrust from a compact package, the VL-C cylinder has set \nthe industry standard for two generations.\nPeriodic maintenance is easy to perform. VL-C spring cylinder actua-\ntors uses standard O-rings for both static and dynamic seals, the VL-C \ncylinder actuator soft goods are lower cost and easier to find. Carbon \nsteel is the predominant material offering for this actuator.\nValtek VL-C Spring Cylinder Linear Actuators FCD VLAIM054-01 – 06/13\n2\n\nGeneral Information\nThe following instructions are designed to assist in installing, trouble-\nshooting and servicing Valtek VL-C spring cylinder linear actuators sizes \n100, 150 and 200. Separate installation, operation and maintenance \ninstructions cover 25 and 50 sizes as well as additional features (such \nas handwheels, limit stops, fail-safe systems or limit switches). Product \nusers and maintenance personnel should thoroughly review this bulletin \nprior to installing, operating or disassembling the actuator. \nThis publication does not contain information on Flowserve positioners. \nRefer to the appropriate installation operation and maintenance \ninstructions for installing, maintaining, troubleshooting, calibrating and \noperating Flowserve positioners.\nTo avoid possible injury to personnel or damage to valve parts, \nWARNING and CAUTION notes must be strictly followed. Modifying this \nproduct, substituting non-factory or inferior parts or using maintenance \nprocedures other than outlined could drastically affect performance, \nvoid product warranties and be hazardous to personnel and equipment.\n0\t WARNING: Standard industry safety practices must be \nfollowed when working on this or any process control \nproduct. Specifically, personal protection and lifting devices \nmust be used as warranted.\nUnpacking\nWhile unpacking the actuator, check packing list against materials \nreceived. Lists describing the actuator and accessories are included in \neach shipping container.\n1. Position the lifting straps and hoist to avoid damage to the tubing \nand mounted accessories when lifting the actuator from the \nshipping container. \n0\t WARNING: When lifting an actuator with lifting straps \nthrough the yoke legs, be aware the center of gravity \nmay be above the lifting point. Therefore, support \nmust be given to prevent the actuator from rotating or \ncausing serious injury to personnel or damage to nearby \nequipment.\n2. Contact your shipper immediately in the event of shipping damage.\n3. Contact your Flowserve representative with any problems.\nInstallation\nPrior to installation, make sure adequate overhead clearance for the \nactuator is provided to allow for proper removal from the valve body \nand for proper maintenance. Refer to Table I.\nTable I: Overhead Clearance for Maintenance\nActuator Size Minimum Clearance\n100, 150, 200 9 inches\nNOTE: If an actuator is attached to a valve body assembly, see the \nappropriate installation, operation, maintenance instructions.\n1. Connect the air supply and instrument signal air lines to the two \nmarked connections on the positioner. Since both the cylinder \nand positioner are suitable for 150 psi (10.3 bar) air supply, an air \nregulator should not be used unless the supply exceeds 150 psi \n(10.3 bar). \nNOTE: In some cases, air supply must be limited to 100 psi \n(6.9 bar) rather than 150 psi (10.3 bar); this will be indicated by a \nsticker found near the upper air port on the cylinder.\n0\t WARNING: To avoid personal injury or equipment \ndamage, do not exceed recommended supply pressure. \n2. Installation of an air filter on the supply line is recommended. \n3. Use a soap solution to make sure all air connections are leak-free.\n3\nValtek VL-C Spring Cylinder Linear Actuators FCD VLAIM054-01 – 06/13\nflowserve.com\nMaintenance\nAt least once every six months, check for proper operation by following \nthe preventative maintenance steps outlined below. These steps \nshould not be performed while the actuator is in service. If an internal \nproblem is suspected with the actuator, refer to the Disassembly and \nReassembly section.\n0\t WARNING: To avoid serious injury, the following steps should \nonly be",
+    "url": "https://www.flowserve.com/sites/default/files/dam/documents/VLAIM054_EN_AQ.pdf"
+  },
+  {
+    "classifier_version": 4,
+    "manufacturer": "BERMAD",
+    "candidate_model": "Download",
+    "title": "IR-430-3W-KXZ_Product-Page_Metric_English",
+    "possible_models": [
+      "Series\nPressure",
+      "Model IR",
+      "Model IR"
+    ],
+    "pages": 2,
+    "keywords": [
+      "operation",
+      "assembly"
+    ],
+    "matched_terms": [
+      "operation",
+      "assembly"
+    ],
+    "document_types": [
+      "Operation manual",
+      "Assembly manual"
+    ],
+    "status": "Potential technical manual",
+    "sha256": "4b8e002586e67d439070d2f272734c565bcd5a1b83cde59069a36490c355df75",
+    "text_excerpt": "Irrigation 400 Series\nPressure Sustaining\nModel IR‑430‑3W‑KXZ\nThe BERMAD Pressure Sustaining Valve is a \nhydraulically operated, diaphragm actuated control \nvalve that sustains minimum preset upstream \npressure and opens fully when line pressure is \nabove setting.\nBERMAD Model IR‑430‑3W‑KXZ sustains supply system \npressure preventing emptying, and controls laterals and \ndistribution line fill‑up.\n[1] \nFeatures & Benefits\nLine Pressure Driven, Hydraulically Controlled■\nProtects downstream systems■\nPrioritizes pressure zones■\nControls system fill‑up■\nAdvanced Hydro‑Efficient Globe Design■\nUnobstructed flow path■\nSingle moving part■\nHigh flow capacity■\nFully Supported & Balanced Diaphragm■\nRequires low actuation pressure■\nExcellent low flow regulation performances■\nProgressively restrains valve closing■\nPrevents diaphragm distortion■\nUser‑Friendly Design■\nEasy pressure setting■\nSimple in‑line inspection and service■\nEasy addition of control features■\nTypical Applications\nLine Fill‑Up Control Solutions■\nLine Emptying Prevention■\nPressure Reducing Systems■\nInfield Filters Backwash Pressure Sustaining■\nOperation:\nThe Pressure Sustaining Pilot [1] commands the main valve to \nthrottle closed should Upstream Pressure [P1] drop below setting, \nand to open fully when [P1] rises above setting. The Manual \nSelector [2] enables local manual closing.\nPRESSURE SUSTAINING VALVE\nAll images in this catalog are for illustration only\n\nIrrigation\nIR-430-3W-KXZ\n400 Series\nPressure Sustaining\n \n \nTechnical Data\nPressure Rating: \n10 bar\nOperating Pressure Range: \n0.5-10 bar\nMaterials\nBody & Cover: \nCast Iron\nDiaphragm: \nNR, Nylon fabric reinforced\nSpring: \nStainless Steel\n*Other materials are available on \nrequest\nControl Loop Accessories\nPS Pilot: PC-SHARP-X-P\nPilot Spring Range:\nSpring Spring Color Setting range\nJ Green & Red 0.2-1.7 bar\nK Gray 0.5-3.0 bar\nN Natural 0.8-6.5 bar\nV Blue & White 1.0-10.0 bar\nStandard spring - marked in bold\nTubing and Fittings: \nPolyethylene and \nPolypropylene\n*For other pilots please consult \nBERMAD\nTechnical Specifications\nFor other end connection types,\nPlease refer to BERMAD full engineering page.\nSize Pattern End Connection Weight (Kg) L (mm) H (mm) h (mm) W CCDV (Lit) KV\n1\" ; DN25 Globe Threaded 1.1 115 68 34 71 0.02 13\n1½\" ; DN40 Globe Threaded 2 153 87 29 98 0.06 29\n2\" ; DN50 Globe Threaded 4 180 114 39 119 0.113 57\n2\" ; DN50 Globe Flanged 9 205 155 78 155 0.113 57\n2\" ; DN50 Globe Grooved 5 205 108 31 119 0.113 57\n2\" ; DN50 Angle Threaded 4.4 86 136 61 119 0.113 71\n2\" ; DN50 Angle Flanged 9 120 160 83 155 0.113 71\n2½\" ; DN65 Globe Threaded 5.7 210 132 45 129 0.179 78\n2½\" ; DN65 Globe Flanged 10.5 205 178 89 178 0.179 78\n2½\" ; DN65 Angle Threaded 5.8 110 180 93 131 0.179 88\n3R\"- ; DN80R Globe Threaded 5.8 210 140 53 129 0.291 78\n3R\"- ; DN80R Globe Flanged 12.1 210 200 100 200 0.291 78\n3R\"- ; DN80R Angle Threaded 7 110 178 91 131 0.291 88\n3\" ; DN80 Globe Threaded 13 255 165 55 170 0.291 136\n3\" ; DN80 Globe Flanged 19 250 210 100 200 0.291 136\n3\" ; DN80 Globe Grooved 10.6 250 155 46 170 0.291 136\n3\" ; DN80 Angle Threaded 11 110 184 80 170 0.291 152\n3\" ; DN80 Angle Flanged 17 153 205 101 200 0.291 152\n3\" ; DN80 Angle Grooved 10 120 194 90 170 0.291 152\n4\" ; DN100 Globe Flanged 28 320 242 112 223 0.668 204\n4\" ; DN100 Globe Grooved 16.2 320 191 61 204 0.668 204\n4\" ; DN100 Angle Flanged 26 160 223 112 223 0.668 225\n4\" ; DN100 Angle Grooved 16 160 223 112 204 0.668 225\nCCDV = Control Chamber Displacement Volume • Threaded = BSP & NPT are available. \nFlow Chart\nDifferential Pressure & Flow Calculation\nOptional Features\nCode Description Size Range\nI Position Indicator Assembly 1½\"-4\" / DN40-100\nM Flow Stem 1½\"-4\" / DN40-100\n5 Plastic Test Point 1½\"-4\" / DN40-100\nwww.bermad.com\nThe information contained herein may be changed by BERMAD without notice. BERMAD shall not be held liable for any errors.\n© Copyright 2016-2026 BERMAD CS Ltd December 2026\n",
+    "url": "https://catalog.bermad.com/BERMAD-Assets/Irrigation/400-Series/IR-430-Main-Model/IR-430-KXZ/IR-430-3W-KXZ-Product-Page-Metric-English.pdf"
+  },
+  {
+    "classifier_version": 4,
+    "manufacturer": "BERMAD",
+    "candidate_model": "Download",
+    "title": "IR-430-3W-KXZ_Product-Page_Imperial_English",
+    "possible_models": [
+      "Series\nPressure",
+      "Model IR",
+      "Model IR"
+    ],
+    "pages": 2,
+    "keywords": [
+      "operation",
+      "assembly"
+    ],
+    "matched_terms": [
+      "operation",
+      "assembly"
+    ],
+    "document_types": [
+      "Operation manual",
+      "Assembly manual"
+    ],
+    "status": "Potential technical manual",
+    "sha256": "430911ccc8cbd3b488c23df41adb5e727d4627489b7d12fa95c4cba3c6a4cba5",
+    "text_excerpt": "Irrigation 400 Series\nPressure Sustaining\nModel IR‑430‑3W‑KXZ\nThe BERMAD Pressure Sustaining Valve is a \nhydraulically operated, diaphragm actuated control \nvalve that sustains minimum preset upstream \npressure and opens fully when line pressure is \nabove setting.\nBERMAD Model IR‑430‑3W‑KXZ sustains supply system \npressure preventing emptying, and controls laterals and \ndistribution line fill‑up.\n[1] \nFeatures & Benefits\nLine Pressure Driven, Hydraulically Controlled■\nProtects downstream systems■\nPrioritizes pressure zones■\nControls system fill‑up■\nAdvanced Hydro‑Efficient Globe Design■\nUnobstructed flow path■\nSingle moving part■\nHigh flow capacity■\nFully Supported & Balanced Diaphragm■\nRequires low actuation pressure■\nExcellent low flow regulation performances■\nProgressively restrains valve closing■\nPrevents diaphragm distortion■\nUser‑Friendly Design■\nEasy pressure setting■\nSimple in‑line inspection and service■\nEasy addition of control features■\nTypical Applications\nLine Fill‑Up Control Solutions■\nLine Emptying Prevention■\nPressure Reducing Systems■\nInfield Filters Backwash Pressure Sustaining■\nOperation:\nThe Pressure Sustaining Pilot [1] commands the main valve to \nthrottle closed should Upstream Pressure [P1] drop below setting, \nand to open fully when [P1] rises above setting. The Manual \nSelector [2] enables local manual closing.\nPRESSURE SUSTAINING VALVE\nAll images in this catalog are for illustration only\n\nIrrigation\nIR-430-3W-KXZ\n400 Series\nPressure Sustaining\n \n \nTechnical Data\nPressure Rating: \n150 psi\nOperating Pressure Range: \n7-150 psi\nMaterials\nBody & Cover: \nCast Iron\nDiaphragm: \nNR, Nylon fabric reinforced\nSpring: \nStainless Steel\n*Other materials are available on \nrequest\nControl Loop Accessories\nPS Pilot: PC-SHARP-X-P\nPilot Spring Range:\nSpring Spring Color Setting range\nJ Green & Red 3-25 psi\nK Gray 7-43 psi\nN Natural 12-95 psi\nV Blue & White 15-150 psi\nStandard spring - marked in bold\nTubing and Fittings: \nPolyethylene and \nPolypropylene\nTechnical Specifications\nFor other end connection types,\nPlease refer to BERMAD full engineering page.\nSize Pattern End Connection Weight (Lb) L (In) H (In) h (In) W CCDV (Gal) CV\n1\" ; DN25 Globe Threaded 2.4 4⅝ 2¾ 1⅜ 2⅞ 0.005 15\n1½\" ; DN40 Globe Threaded 4.4 6⅛ 3⅜ 1¼ 3⅞ 0.016 33\n2\" ; DN50 Globe Threaded 8.8 7⅛ 4½ 1½ 4¾ 0.03 66\n2\" ; DN50 Globe Flanged 19.8 8⅛ 6⅛ 3⅛ 6⅛ 0.03 66\n2\" ; DN50 Globe Grooved 11 8⅛ 4¼ 1¼ 4¾ 0.03 66\n2\" ; DN50 Angle Threaded 9.7 3½ 5⅜ 2½ 4¾ 0.03 82\n2\" ; DN50 Angle Flanged 19.8 4¾ 7⅞ 3⅜ 6⅛ 0.03 82\n2½\" ; DN65 Globe Threaded 12.6 8⅜ 5¼ 1⅞ 5⅛ 0.05 90\n2½\" ; DN65 Globe Flanged 23.1 8⅛ 7 3½ 7 0.05 90\n2½\" ; DN65 Angle Threaded 12.8 4⅜ 7⅛ 3¾ 5¼ 0.05 102\n3R\"- ; DN80R Globe Threaded 12.9 8⅜ 5½ 2⅛ 5⅛ 0.08 90\n3R\"- ; DN80R Globe Flanged 28 8⅜ 7⅞ 4 7⅞ 0.08 90\n3R\"- ; DN80R Angle Threaded 15.4 4⅜ 7 3⅝ 5¼ 0.08 102\n3\" ; DN80 Globe Threaded 28.7 10⅛ 6½ 2¼ 6¾ 0.08 157\n3\" ; DN80 Globe Flanged 41.9 9⅞ 8¼ 4 7⅞ 0.08 157\n3\" ; DN80 Globe Grooved 23.4 9⅞ 6⅛ 1⅞ 6¾ 0.08 157\n3\" ; DN80 Angle Threaded 24.3 4⅜ 7¼ 3¼ 6¾ 0.08 176\n3\" ; DN80 Angle Flanged 37.5 6⅛ 8⅛ 4 7⅞ 0.08 176\n3\" ; DN80 Angle Grooved 22.1 4¾ 11 3⅝ 6¾ 0.08 176\n4\" ; DN100 Globe Flanged 61.7 12⅝ 9⅝ 4½ 8⅞ 0.18 236\n4\" ; DN100 Globe Grooved 35.7 12⅝ 7⅝ 2½ 8 0.18 236\n4\" ; DN100 Angle Flanged 57.3 6⅜ 8¾ 4½ 8⅞ 0.18 260\n4\" ; DN100 Angle Grooved 35.3 6⅜ 8¾ 4½ 8⅞ 0.18 260\nCCDV = Control Chamber Displacement Volume • Threaded = BSP & NPT are available. \nFlow Chart\nDifferential Pressure & Flow Calculation\nOptional Features\nCode Description Size Range\nI Position Indicator Assembly 1½\"-4\"\nM Flow Stem 1½\"-4\"\n5 Plastic Test Point 1½\"-4\"\nwww.bermad.com\nThe information contained herein may be changed by BERMAD without notice. BERMAD shall not be held liable for any errors.\n© Copyright 2016-2026 BERMAD CS Ltd December 2026\n",
+    "url": "https://catalog.bermad.com/BERMAD-Assets/Irrigation/400-Series/IR-430-Main-Model/IR-430-KXZ/IR-430-3W-KXZ-Product-Page-Imperial-English.pdf"
+  },
+  {
+    "classifier_version": 4,
+    "manufacturer": "BERMAD",
+    "candidate_model": "Download",
+    "title": "IR-430-3W-RXZ_Product-Page_Metric_English",
+    "possible_models": [
+      "Series\nPressure",
+      "Model IR",
+      "Model IR",
+      "Model K10"
+    ],
+    "pages": 2,
+    "keywords": [
+      "operation",
+      "assembly"
+    ],
+    "matched_terms": [
+      "operation",
+      "assembly"
+    ],
+    "document_types": [
+      "Operation manual",
+      "Assembly manual"
+    ],
+    "status": "Potential technical manual",
+    "sha256": "3fa0031e37c5fd29fbc2d364dda05dd168933df23a3c0ad117ac913dd27910fc",
+    "text_excerpt": "Irrigation 400 Series\nPressure Sustaining\nModel IR‑430‑3W‑RXZ\nThe BERMAD Pressure Sustaining Valve is a \nhydraulically operated, diaphragm actuated control \nvalve that sustains minimum preset upstream (back) \npressure and opens fully when line pressure is in \nexcess of setting.\nBERMAD Model IR‑430‑3W‑RXZ sustains supply system \npressure preventing emptying, and controls laterals and \ndistribution line fill‑up.\n[1] \nOn/Off Valve Model IR‑405‑KZ[2] \nKinetic Air Valve Model K10[3] \nFeatures & Benefits\nLine Pressure Driven, Hydraulically Controlled■\nPrioritizes pressure zones■\nControls system fill‑up■\nOpens fully upon line pressure rise■\nMetal Control Accessories■\nDamage resistant■\nHigh pressure rating■\nAdvanced Hydro‑Efficient Globe Design■\nUnobstructed flow path■\nSingle moving part■\nHigh flow capacity■\nFully Supported & Balanced Diaphragm■\nRequires low actuation pressure■\nExcellent low flow regulation performances■\nProgressively restrains valve closing■\nPrevents diaphragm distortion■\nSimple In‑Line Inspection and Service■\nTypical Applications\nLine Fill‑Up Control Solutions■\nLine Emptying Prevention■\nInfield Filters Backwash Pressure Sustaining■\nSystems Subject to Varying Supply Pressure■\nOperation:\nThe Pressure Sustaining Pilot [1] commands the main Valve to \nthrottle closed should Upstream Pressure [P1] drop below setting, \nand to open fully when [P1] rises above setting. The Manual \nSelector [2] enables local manual closing.\nPRESSURE SUSTAINING VALVE\nAll images in this catalog are for illustration only\n\nIrrigation\nIR-430-3W-RXZ\n400 Series\nPressure Sustaining\n \n \nTechnical Data\nPressure Rating: \n16 bar\nOperating Pressure Range: \n0.5-16 bar\nMaterials\nBody & Cover: \nCast iron (up to 8”) Ductile \niron (10” & 12\")\nDiaphragm: \nNR, Nylon fabric reinforced\nSpring: \nStainless Steel\n*Other materials are available on \nrequest\nControl Loop Accessories\nPS Pilot: PC-SHARP-X-MP\nPilot Spring Range:\nSpring Spring Color Setting range\nK Gray 0.5-3.0 bar\nN Natural 0.8-6.5 bar\nV Blue & White 1.0-10.0 bar\nP White 1.0-16.0 bar\nStandard spring - marked in bold\nTubing and Fittings: \nReinforced Nylon and Brass\n*For other pilots please consult \nBERMAD\nTechnical Specifications\nFor other end connection types,\nPlease refer to BERMAD full engineering page.\nSize Pattern End Connection Weight (Kg) L (mm) H (mm) h (mm) W CCDV (Lit) KV\n1\" ; DN25 Globe Threaded 1.1 115 68 34 71 0.02 13\n1½\" ; DN40 Globe Threaded 2 153 87 29 98 0.06 29\n2\" ; DN50 Globe Threaded 4 180 114 39 119 0.113 57\n2\" ; DN50 Globe Flanged 9 205 155 78 155 0.113 57\n2\" ; DN50 Globe Grooved 5 205 108 31 119 0.113 57\n2\" ; DN50 Angle Threaded 4.4 86 136 61 119 0.113 71\n2\" ; DN50 Angle Flanged 9 120 160 83 155 0.113 71\n2½\" ; DN65 Globe Threaded 5.7 210 132 45 129 0.179 78\n2½\" ; DN65 Globe Flanged 10.5 205 178 89 178 0.179 78\n2½\" ; DN65 Angle Threaded 5.8 110 180 93 131 0.179 88\n3R\"- ; DN80R Globe Threaded 5.8 210 140 53 129 0.291 78\n3R\"- ; DN80R Globe Flanged 12.1 210 200 100 200 0.291 78\n3R\"- ; DN80R Angle Threaded 7 110 178 91 131 0.291 88\n3\" ; DN80 Globe Threaded 13 255 165 55 170 0.291 136\n3\" ; DN80 Globe Flanged 19 250 210 100 200 0.291 136\n3\" ; DN80 Globe Grooved 10.6 250 155 46 170 0.291 136\n3\" ; DN80 Angle Threaded 11 110 184 80 170 0.291 152\n3\" ; DN80 Angle Flanged 17 153 205 101 200 0.291 152\n3\" ; DN80 Angle Grooved 10 120 194 90 170 0.291 152\n4\" ; DN100 Globe Flanged 28 320 242 112 223 0.668 204\n4\" ; DN100 Globe Grooved 16.2 320 191 61 204 0.668 204\n4\" ; DN100 Angle Flanged 26 160 223 112 223 0.668 225\n4\" ; DN100 Angle Grooved 16 160 223 112 204 0.668 225\n6\" ; DN150 Globe Flanged 68 415 345 140 306 1.973 458\n6\" ; DN150 Globe Grooved 49 415 302 85 306 1.973 458\n8\" ; DN200 Globe Flanged 125 500 430 170 365 3.858 781\n10\" ; DN250 Globe Flanged 140 605 460 202 405 3.858 829\n12\" ; DN300 Globe Flanged 290 725 635 242 580 13.75 1932\nCCDV = Control Chamber Displacement Volume • Threaded = BSP & NPT are available. \nFlow Chart\nDifferential Pressure & Flow Calculation\nOptional Features\nCode Description Size Range\nF Large Control Filter 1½\"-12\" / DN40-300\nI Position Indicator Assembly 1½\"-12\" / DN40-300\nM Flow Stem 1½\"-12\" / DN40-300\nwww.bermad.com\nThe information contained herein may be changed by BERMAD without notice. BERMAD shall not be held liable for any errors.\n© Copyright 2016-2026 BERMAD CS Ltd December 2026\n",
+    "url": "https://catalog.bermad.com/BERMAD-Assets/Irrigation/400-Series/IR-430-Main-Model/IR-430-RXZ/IR-430-3W-RXZ-Product-Page-Metric-English.pdf"
+  },
+  {
+    "classifier_version": 4,
+    "manufacturer": "BERMAD",
+    "candidate_model": "Download",
+    "title": "IR-430-3W-RXZ_Product-Page_Imperial_English",
+    "possible_models": [
+      "Series\nPressure",
+      "Model IR",
+      "Model IR",
+      "Model K10"
+    ],
+    "pages": 2,
+    "keywords": [
+      "operation",
+      "assembly"
+    ],
+    "matched_terms": [
+      "operation",
+      "assembly"
+    ],
+    "document_types": [
+      "Operation manual",
+      "Assembly manual"
+    ],
+    "status": "Potential technical manual",
+    "sha256": "1ecb36131f5faf3835647cccf482577c91b8cdd869b1f9134943fae251cc1b54",
+    "text_excerpt": "Irrigation 400 Series\nPressure Sustaining\nModel IR‑430‑3W‑RXZ\nThe BERMAD Pressure Sustaining Valve is a \nhydraulically operated, diaphragm actuated control \nvalve that sustains minimum preset upstream (back) \npressure and opens fully when line pressure is in \nexcess of setting.\nBERMAD Model IR‑430‑3W‑RXZ sustains supply system \npressure preventing emptying, and controls laterals and \ndistribution line fill‑up.\n[1] \nOn/Off Valve Model IR‑405‑KZ[2] \nKinetic Air Valve Model K10[3] \nFeatures & Benefits\nLine Pressure Driven, Hydraulically Controlled■\nPrioritizes pressure zones■\nControls system fill‑up■\nOpens fully upon line pressure rise■\nMetal Control Accessories■\nDamage resistant■\nHigh pressure rating■\nAdvanced Hydro‑Efficient Globe Design■\nUnobstructed flow path■\nSingle moving part■\nHigh flow capacity■\nFully Supported & Balanced Diaphragm■\nRequires low actuation pressure■\nExcellent low flow regulation performances■\nProgressively restrains valve closing■\nPrevents diaphragm distortion■\nSimple In‑Line Inspection and Service■\nTypical Applications\nLine Fill‑Up Control Solutions■\nLine Emptying Prevention■\nInfield Filters Backwash Pressure Sustaining■\nSystems Subject to Varying Supply Pressure■\nOperation:\nThe Pressure Sustaining Pilot [1] commands the main Valve to \nthrottle closed should Upstream Pressure [P1] drop below setting, \nand to open fully when [P1] rises above setting. The Manual \nSelector [2] enables local manual closing.\nPRESSURE SUSTAINING VALVE\nAll images in this catalog are for illustration only\n\nIrrigation\nIR-430-3W-RXZ\n400 Series\nPressure Sustaining\n \n \nTechnical Data\nPressure Rating: \n250 psi\nOperating Pressure Range: \n7-250 psi\nMaterials\nBody & Cover: \nCast iron (up to 8”) Ductile \niron (10” & 12\")\nDiaphragm: \nNR, Nylon fabric reinforced\nSpring: \nStainless Steel\n*Other materials are available on \nrequest\nControl Loop Accessories\nPS Pilot: PC-SHARP-X-MP\nPilot Spring Range:\nSpring Spring Color Setting range\nK Gray 7-43 psi\nN Natural 12-95 psi\nV Blue & White 15-150 psi\nP White 15-230 psi\nStandard spring - marked in bold\nTubing and Fittings: \nReinforced Nylon and Brass\nTechnical Specifications\nFor other end connection types,\nPlease refer to BERMAD full engineering page.\nSize Pattern End Connection Weight (Lb) L (In) H (In) h (In) W CCDV (Gal) CV\n1\" ; DN25 Globe Threaded 2.4 4⅝ 2¾ 1⅜ 2⅞ 0.005 15\n1½\" ; DN40 Globe Threaded 4.4 6⅛ 3⅜ 1¼ 3⅞ 0.016 33\n2\" ; DN50 Globe Threaded 8.8 7⅛ 4½ 1½ 4¾ 0.03 66\n2\" ; DN50 Globe Flanged 19.8 8⅛ 6⅛ 3⅛ 6⅛ 0.03 66\n2\" ; DN50 Globe Grooved 11 8⅛ 4¼ 1¼ 4¾ 0.03 66\n2\" ; DN50 Angle Threaded 9.7 3½ 5⅜ 2½ 4¾ 0.03 82\n2\" ; DN50 Angle Flanged 19.8 4¾ 7⅞ 3⅜ 6⅛ 0.03 82\n2½\" ; DN65 Globe Threaded 12.6 8⅜ 5¼ 1⅞ 5⅛ 0.05 90\n2½\" ; DN65 Globe Flanged 23.1 8⅛ 7 3½ 7 0.05 90\n2½\" ; DN65 Angle Threaded 12.8 4⅜ 7⅛ 3¾ 5¼ 0.05 102\n3R\"- ; DN80R Globe Threaded 12.9 8⅜ 5½ 2⅛ 5⅛ 0.08 90\n3R\"- ; DN80R Globe Flanged 28 8⅜ 7⅞ 4 7⅞ 0.08 90\n3R\"- ; DN80R Angle Threaded 15.4 4⅜ 7 3⅝ 5¼ 0.08 102\n3\" ; DN80 Globe Threaded 28.7 10⅛ 6½ 2¼ 6¾ 0.08 157\n3\" ; DN80 Globe Flanged 41.9 9⅞ 8¼ 4 7⅞ 0.08 157\n3\" ; DN80 Globe Grooved 23.4 9⅞ 6⅛ 1⅞ 6¾ 0.08 157\n3\" ; DN80 Angle Threaded 24.3 4⅜ 7¼ 3¼ 6¾ 0.08 176\n3\" ; DN80 Angle Flanged 37.5 6⅛ 8⅛ 4 7⅞ 0.08 176\n3\" ; DN80 Angle Grooved 22.1 4¾ 11 3⅝ 6¾ 0.08 176\n4\" ; DN100 Globe Flanged 61.7 12⅝ 9⅝ 4½ 8⅞ 0.18 236\n4\" ; DN100 Globe Grooved 35.7 12⅝ 7⅝ 2½ 8 0.18 236\n4\" ; DN100 Angle Flanged 57.3 6⅜ 8¾ 4½ 8⅞ 0.18 260\n4\" ; DN100 Angle Grooved 35.3 6⅜ 8¾ 4½ 8⅞ 0.18 260\n6\" ; DN150 Globe Flanged 149.9 16⅜ 13⅝ 5½ 12⅛ 0.52 529\n6\" ; DN150 Globe Grooved 108 16⅜ 11⅞ 3⅜ 12⅛ 0.52 529\n8\" ; DN200 Globe Flanged 275.6 19¾ 17 6¾ 14⅜ 1.02 902\n10\" ; DN250 Globe Flanged 308.6 23⅞ 18⅛ 8 16 1.02 957\n12\" ; DN300 Globe Flanged 639.3 28⅝ 25 9⅝ 22⅞ 3.63 2231\nCCDV = Control Chamber Displacement Volume • Threaded = BSP & NPT are available. \nFlow Chart\nDifferential Pressure & Flow Calculation\nOptional Features\nCode Description Size Range\nF Large Control Filter 1½\"-12\"\nI Position Indicator Assembly 1½\"-12\"\nM Flow Stem 1½\"-12\"\nwww.bermad.com\nThe information contained herein may be changed by BERMAD without notice. BERMAD shall not be held liable for any errors.\n© Copyright 2016-2026 BERMAD CS Ltd December 2026\n",
+    "url": "https://catalog.bermad.com/BERMAD-Assets/Irrigation/400-Series/IR-430-Main-Model/IR-430-RXZ/IR-430-3W-RXZ-Product-Page-Imperial-English.pdf"
   }
 ]
